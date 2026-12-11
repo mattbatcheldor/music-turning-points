@@ -7,8 +7,8 @@
  "cover_image": {
   "image": "edition-08.svg",
   "kind": "Original illustration",
-  "alt": "Illustration for Edition 08: a portable player with a screen and wheel at left, a cloud shape above a row of sound bars at right, with the years 2001 and 2008 at the corners.",
-  "caption": "A player, a cloud and a row of sound bars, 2001 to 2008.",
+  "alt": "Illustration for Edition 08: a portable player with a screen and wheel at left, a cloud shape above a sound wave at right, with the years 2001 and 2008 at the corners.",
+  "caption": "A player, a cloud and a sound wave, 2001 to 2008.",
   "credit": "Drawn for this archive with AI assistance. No third party imagery."
  },
  "cases": [
@@ -223,11 +223,11 @@
    "year": "2005",
    "country": "United States",
    "image": "mus-076.svg",
-   "kind": "Original diagram",
+   "kind": "Original illustration",
    "verb": "Turning the game into a concert",
-   "alt": "Four tiles: released 8 November 2005, 47 tracks, about 1 million dollars to make and over 45 million dollars in sales in 2005.",
-   "caption": "The numbers Ultimate Classic Rock reports. The budget is one designer’s recollection.",
-   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "alt": "A generic plastic guitar with five coloured buttons beside a lane of falling coloured notes on a screen.",
+   "caption": "A generic plastic guitar and falling notes. It is not a drawing of the actual game, its controller or its screen.",
+   "credit": "Illustration drawn for this archive with AI assistance. A generic object, not a drawing of a specific product. No third party imagery.",
    "lead": "Guitar Hero reached shops on 8 November 2005 with 47 songs, and every one was a cover version.",
    "people": [
     "Rob Kay"

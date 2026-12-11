@@ -755,7 +755,7 @@ def edition05_cover():
 
 # ---------------------------------------------------------------- Edition 06
 
-def _steps(b, items, y=130, h=170, widths=None, size=29, sub=24):
+def _steps(b, items, y=130, h=170, widths=None, size=29, sub=24, arrows=True):
     n = len(items)
     gap = 28
     w = (710 - gap * (n - 1)) // n
@@ -766,7 +766,7 @@ def _steps(b, items, y=130, h=170, widths=None, size=29, sub=24):
         b += t(x + w // 2, y + 96, c, sub, PAPER, 'middle')
         if d:
             b += t(x + w // 2, y + 130, d, sub - 2, MUTED, 'middle')
-        if i < n - 1:
+        if i < n - 1 and arrows:
             b += arrow(x + w + 3, y + h // 2, x + w + gap - 3, y + h // 2)
     return b
 
@@ -1135,7 +1135,7 @@ def mus076():
 
 
 def mus077():
-    b = _steps('', [('2004', '18 demos', 'handed out free'), ('Shared online', 'by fans', 'per Far Out'), ('23 Jan 2006', 'the album', '363,735 first week')], y=110, h=180, size=25, sub=21)
+    b = _steps('', [('2004', '18 demos', 'handed out free'), ('Shared online', 'by fans', 'per Far Out'), ('23 Jan 2006', 'the album', '363,735 first week')], y=110, h=180, size=25, sub=21, arrows=False)
     b += t(375, 362, 'Called the fastest selling British debut', 29, PAPER, 'middle', SERIF, style='italic')
     b += t(375, 410, 'Paste and Far Out do not mention MySpace', 24, GOLD, 'middle')
     b += t(375, 452, 'Sales source is not named', 22, MUTED, 'middle')
@@ -1154,7 +1154,7 @@ def mus078():
 
 
 def mus079():
-    b = _steps('', [('2001', 'the iPod', 'came first'), ('29 June 2007', 'released', 'per American Songwriter'), ('Two months', 'over a million', 'Apple’s claim')], y=110, h=180, size=24, sub=20)
+    b = _steps('', [('2001', 'the iPod', 'came first'), ('29 June 2007', 'released', 'per American Songwriter'), ('Two months', 'over a million', 'Apple’s claim')], y=110, h=180, size=24, sub=20, arrows=False)
     b += t(375, 362, 'Music, calls, web and a touch screen in one', 27, PAPER, 'middle', SERIF, style='italic')
     b += t(375, 410, 'The source gives no data on listening', 24, GOLD, 'middle')
     b += t(375, 452, 'Sales claim is Apple’s own', 21, MUTED, 'middle')
@@ -1208,11 +1208,10 @@ def edition08_cover():
     b = f'<rect x="60" y="90" width="190" height="320" rx="28" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/><circle cx="155" cy="300" r="62" fill="{INKB}" stroke="{COPPER}" stroke-width="4"/><circle cx="155" cy="300" r="20" fill="{COPPER}"/><rect x="85" y="115" width="140" height="100" rx="8" fill="#12202e"/>'
     b += f'<polygon points="130,140 130,190 175,165" fill="{GOLD}"/>'
     b += f'<path d="M 330 250 q 30 -70 90 -30 q 40 -60 100 -10 q 70 0 70 50 q 0 50 -70 50 h -170 q -50 0 -50 -30 q 0 -30 30 -30" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/>'
-    for i in range(18):
-        h = 20 + (i * 37) % 60
-        b += f'<rect x="{340 + i * 20}" y="{420 - h}" width="10" height="{h}" fill="{PAPER}" fill-opacity=".8"/>'
+    pts = ' '.join(f'{340 + k * 4},{380 + 26 * math.sin(k / 5):.0f}' for k in range(88))
+    b += f'<polyline points="{pts}" fill="none" stroke="{PAPER}" stroke-width="5" stroke-linecap="round" stroke-opacity=".85"/>'
     b += t(40, 478, '2001', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2008', 52, GOLD, 'end', SERIF, style='italic')
-    return frame('Downloads to streaming, 2001 to 2008', 'A portable player at left, a cloud shape above a row of sound bars at right.', b)
+    return frame('Downloads to streaming, 2001 to 2008', 'A portable player at left, a cloud shape above a sound wave at right.', b)
 
 
 # ---------------------------------------------------------------- Edition 09
@@ -1295,12 +1294,11 @@ def mus088():
 def edition09_cover():
     b = f'<rect x="80" y="70" width="190" height="360" rx="30" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/><rect x="100" y="110" width="150" height="250" rx="8" fill="#12202e"/>'
     b += f'<polygon points="150,170 150,290 220,230" fill="{GOLD}"/><circle cx="175" cy="395" r="12" fill="{LINE}"/>'
-    for i in range(9):
-        h = 40 + i * 34
-        b += f'<rect x="{340 + i * 40}" y="{430 - h}" width="28" height="{h}" fill="{COPPER}" fill-opacity="{0.35 + i * 0.07:.2f}"/>'
+    pts = ' '.join(f'{340 + k * 4},{380 + 30 * math.sin(k / 4):.0f}' for k in range(90))
+    b += f'<polyline points="{pts}" fill="none" stroke="{COPPER}" stroke-width="5" stroke-linecap="round"/>'
     b += f'<path d="M 520 150 c -30 -45 -90 -10 -60 30 c 20 25 60 45 60 45 c 0 0 40 -20 60 -45 c 30 -40 -30 -75 -60 -30 z" fill="none" stroke="{GOLD}" stroke-width="4"/>'
     b += t(40, 478, '2012', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2019', 52, GOLD, 'end', SERIF, style='italic')
-    return frame('Platforms, fans and viral music, 2012 to 2019', 'A phone with a play button at left and rising bars with a heart outline at right.', b)
+    return frame('Platforms, fans and viral music, 2012 to 2019', 'A phone with a play button at left and a sound wave with a heart outline at right.', b)
 
 
 # ---------------------------------------------------------------- Edition 10

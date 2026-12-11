@@ -27,7 +27,7 @@ content/release.json keeps two lists. `review` editions appear in preview builds
 
 ## Edition 02 and later provenance
 
-Edition 02 uses original diagrams drawn in code with AI assistance (tools/art/diagrams.py). They use no photograph, sleeve, screenshot or third party image. content/assets.json records creator, licence basis, attribution, modifications and AI status for every image.
+Edition 02 uses original diagrams drawn in code with AI assistance (tools/art/diagrams.py). They use no photograph, sleeve, screenshot or third party image. content/assets.json records creator, licence basis, attribution, modifications and AI status for every image. Scenes and generic instruments for performer, venue and instrument cases are drawn in tools/art/scenes.py. Run diagrams.py for an edition first and scenes.py last, because scenes.py replaces the diagram for the cases it covers.
 
 ## Ordering
 
