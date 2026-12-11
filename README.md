@@ -1,10 +1,10 @@
 # Music Turning Points
 
-An independent music archive founded by Matthew Batcheldor. Edition 01 follows the origins of recorded sound through four cases, 1857–1902.
+An independent music archive founded by Matthew Batcheldor. The archive is built edition by edition. Edition 01 is published. Later editions are built under review and published only after Matthew Batcheldor approves them.
 
 ## Editorial proof
 
-Run `mkdir -p delivery`, then `python build.py --preview --out delivery/review --offline delivery/Music-Turning-Points-Edition-01.html`. Open the standalone HTML file or serve the review directory. The static site needs no runtime or paid services. Its articles and links work without JavaScript. JavaScript adds index filters.
+Run `mkdir -p delivery`, then `python build.py --preview --out delivery/review --offline delivery/Music-Turning-Points-Review.html`. Then run `python tools/check_release.py` and `python tools/check_preview.py`. Open the standalone HTML file or serve the review directory. The static site needs no runtime or paid services. Its articles and links work without JavaScript. JavaScript adds index filters.
 
 ## Production and release
 
@@ -19,3 +19,12 @@ The original Music-only CSV remains private. Import the consolidated package out
 ## Illustration provenance
 
 The four WebP plates were produced for this edition with OpenAI ImageGen in December 2026, then divided from a single four-panel original. They depict a trace on a recording surface, a foil cylinder, a record pressing and a tenor singing into an acoustic horn. All four are editorial interpretations. No archive photograph, sound recording, likeness claim or third-party image licence is used. Listening links open the source institution’s own player.
+
+
+## Release control
+
+content/release.json keeps two lists. `review` editions appear in preview builds. `published` editions appear in the public build and in docs/. A successful preview, test run or merge never changes `published`. Only a recorded editorial approval does. tools/check_release.py proves that held editions cannot reach production pages, navigation, the index, search data or copied assets.
+
+## Edition 02 and later provenance
+
+Edition 02 uses original diagrams drawn in code with AI assistance (tools/art/diagrams.py). They use no photograph, sleeve, screenshot or third party image. content/assets.json records creator, licence basis, attribution, modifications and AI status for every image.

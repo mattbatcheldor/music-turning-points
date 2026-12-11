@@ -1,0 +1,552 @@
+{
+ "number": "02",
+ "title": "Radio, electrical recording and the early industry",
+ "headline": "When the room went on air.",
+ "intro": "In 1920 a radio station sent election returns to an estimated thousand listeners, and a blues record found buyers the industry had not counted. By 1942 the industry’s own musicians had stopped it making records at all. In between, the horn gave way to the microphone, a German tape machine learned to hold a master, and one Cairo concert a month held a region by its radios.",
+ "arc": "A horn, a microphone, a tape reel, a union ban and a monthly broadcast: in twenty two years the way recorded music was made, sold and heard was renegotiated.",
+ "cover": "MUS-016",
+ "cases": [
+  {
+   "id": "MUS-014",
+   "title": "Mamie Smith records Crazy Blues",
+   "year": "1920",
+   "country": "United States",
+   "image": "mus-014.svg",
+   "kind": "Original diagram",
+   "verb": "Finding the buyers",
+   "alt": "Bar chart of three reported first sales claims for Crazy Blues: NPR 75,000 in the first month, the Henry Ford Museum more than 70,000 in the first month, and the Library of Congress reputedly more than 250,000. A note says none is audited.",
+   "caption": "Three institutions, three different sales claims, no audited count.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In August 1920 a vaudeville singer recorded a song for Okeh. What the record revealed was a market the industry had not been serving.",
+   "people": [
+    "Mamie Smith",
+    "Perry Bradford",
+    "Okeh Records"
+   ],
+   "topics": [
+    "blues",
+    "race records",
+    "record sales",
+    "vaudeville"
+   ],
+   "sections": [
+    [
+     "What nobody had tried",
+     "Until 1920, NPR reports, no Black singer had recorded a blues song. The songwriter Perry Bradford had been trying to change that. The record historian Lawrence Cohn says Bradford “sold the concept” to the labels: that Black women working in vaudeville could move into blues and make money. Mamie Smith was a dancer, singer and actress who had been on stage since about the age of ten. NPR’s sources describe a versatile entertainer rather than a classic blues singer, which matters for how we read the record."
+    ],
+    [
+     "The session and the story around it",
+     "Smith recorded Crazy Blues for Okeh in August 1920. It was issued as Okeh 4169, and Bradford published the sheet music. A familiar account says the label first booked Sophie Tucker, that she fell ill, and that Bradford then persuaded Okeh to use Smith. NPR tells it without naming a source. Its own expert, Angela Davis, calls Smith’s chance “happenstance”. The story is worth knowing, and it should be held loosely."
+    ],
+    [
+     "What buyers did",
+     "Everyone agrees the record sold, and nobody agrees by how much. NPR reports 10,000 copies in the first week and 75,000 in a month, with no source given. The Henry Ford Museum says more than 70,000 in the first month. The Library of Congress says it was “reputedly” more than 250,000 and does not say over what period. The museum adds that the record was first made for African American buyers and later reached white audiences. The Library of Congress says thousands of Black jazz and blues recordings followed, and NPR notes that “race records” became the trade term for this category from the 1920s into the 1940s."
+    ],
+    [
+     "The editorial reading",
+     "It is tempting to tell this as a breakthrough of art. The documents support a plainer reading. A label discovered customers it had been ignoring. The lesson other companies took was commercial, and it travelled quickly. That also explains the awkward vocabulary of “race records”: a sales category invented by an industry that had only just noticed who was buying."
+    ]
+   ],
+   "limit": "The sales figures conflict and none is audited. NPR gives no source for its numbers. The Library of Congress wording is “reputedly” and carries no date range. The Sophie Tucker account is unsourced. “First” is NPR’s statement; the Library of Congress words it more narrowly, as the first Black vocalist to make a commercial vaudeville blues record.",
+   "sources": [
+    [
+     "NPR · Mamie Smith and the birth of the blues market",
+     "https://www.npr.org/2006/11/11/6473116/mamie-smith-and-the-birth-of-the-blues-market"
+    ],
+    [
+     "The Henry Ford · Crazy Blues sheet music, 1920",
+     "https://www.thehenryford.org/collections/explore/artifact/292325"
+    ],
+    [
+     "Library of Congress · African Americans on the National Recording Registry",
+     "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-015",
+   "title": "KDKA broadcasts the first US commercial radio programmes",
+   "year": "1920",
+   "country": "United States",
+   "image": "mus-015.svg",
+   "kind": "Original diagram",
+   "verb": "Making an audience",
+   "alt": "Four-step diagram of the KDKA signal path: election returns phoned in, read at a microphone with records played between, sent from a 100 watt transmitter in a shed on the East Pittsburgh plant, and heard for about 18 hours by an estimated 1,000 listeners.",
+   "caption": "From telephone to transmitter. The 1,000 listener figure is an estimate.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A maker of radio receivers put election returns and phonograph records on the air from a shed in Pittsburgh. The aim was to give people something worth tuning in for.",
+   "people": [
+    "Westinghouse",
+    "Frank Conrad",
+    "Leo Rosenberg"
+   ],
+   "topics": [
+    "radio",
+    "broadcasting",
+    "election night",
+    "Pittsburgh"
+   ],
+   "sections": [
+    [
+     "The night",
+     "On 2 November 1920 Pittsburgh’s KDKA gave listeners the Harding and Cox presidential returns as they came in. The Engineering and Technology History Wiki says the figures were telephoned from the office of the Pittsburgh Post, and that a Westinghouse staff member read them into a microphone with phonograph music played in between. The History.com account has the broadcast running about 18 hours, from 6 pm until noon the next day. It went out from a 100 watt transmitter in a small shed on top of the tallest building at Westinghouse’s East Pittsburgh plant, to an estimated 1,000 listeners."
+    ],
+    [
+     "Paperwork and motive",
+     "KDKA’s licence was granted on 27 October 1920, six days before the broadcast. Westinghouse made radio receivers, and ETHW says it expected a broadcast to sell sets and publicise the brand. Frank Conrad, a Pittsburgh engineer with the amateur call sign 8XK, had already been playing records on air and answering listener requests with a regular schedule. The sources do not tie his work directly to the election night, so this case treats it as background."
+    ],
+    [
+     "The claim to be first",
+     "The Federal Communications Commission calls the broadcast “widely recognized as the first commercial radio broadcast” and the first scheduled one. The hedged wording matters, and the opened sources do not examine rival claims from other early stations. The FCC also names Leo Rosenberg as the announcer, while ETHW refers only to someone from the information office. The edition keeps the supplied title, but the safer claim is about what the night demonstrated."
+    ],
+    [
+     "The editorial reading",
+     "What KDKA demonstrated was that a schedule can make an audience. News came as it happened, and recorded music filled the gaps. History.com reports that more than 530 stations appeared within a few years, reaching an estimated 10 million people, although the page does not make clear whether those figures are its own or from the 1924 newspaper it mentions. Radio would become one of the main places where recorded music reached the home. This edition’s later cases follow that shift."
+    ]
+   ],
+   "limit": "The audience of 1,000 is an estimate. The 530 stations and 10 million listeners are repeated by History.com without a checkable primary source. The FCC gives the licence as October 1920 without a day; ETHW’s date of 27 October agrees with History.com’s “six days”. Priority is contested and is stated here only as a widely held label. Neither the FCC nor ETHW supplies an audited audience count.",
+   "sources": [
+    [
+     "History.com · Most famous historic radio broadcasts",
+     "https://www.history.com/articles/most-famous-historic-radio-broadcasts"
+    ],
+    [
+     "Engineering and Technology History Wiki · KDKA, first commercial radio station",
+     "https://ethw.org/KDKA%2C_First_Commercial_Radio_Station"
+    ],
+    [
+     "Federal Communications Commission · Celebrating 100 years of commercial radio",
+     "https://www.fcc.gov/node/241581"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-016",
+   "title": "Electrical recording replaces acoustic",
+   "year": "1925",
+   "country": "United States",
+   "image": "mus-016.svg",
+   "kind": "Original diagram",
+   "verb": "Replacing the horn",
+   "alt": "Two signal paths compared. Acoustic recording runs from voice to horn to cutting stylus. Electrical recording runs from voice to microphone to amplifier to stylus. Two Victor dates follow: first electrical test on 9 February 1925 and a contract on 18 March 1925.",
+   "caption": "Before and after 1925, with two documented Victor dates.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "For decades a performer had to sing into a horn. Around 1925 the horn gave way to the microphone, and recording had to relearn what it could hold.",
+   "people": [
+    "Victor Talking Machine Company",
+    "Western Electric",
+    "Jan Kubelík"
+   ],
+   "topics": [
+    "microphone",
+    "acoustic recording",
+    "studio",
+    "technology"
+   ],
+   "sections": [
+    [
+     "The limits of the horn",
+     "Britannica describes early recording as acoustic: singers sang into a horn, and a piano had to be placed with its open back facing it. Violins could be captured with a sound box, but lower strings could not be reproduced adequately. Bassoons often covered the cello part and a tuba the double bass. When the violinist Jan Kubelík recorded in 1904 on his own Stradivarius instead of a sound box, a London newspaper announced it. That tells us how unusual it was for a performer to bring the real instrument to the session."
+    ],
+    [
+     "The change",
+     "Acoustic recordings improved through the 1920s, Britannica says, but the core problems remained until “the introduction of the microphone and the consequent electrical recording process around 1925”. The same encyclopedia says sound quality improved greatly with microphones and electrical processes."
+    ],
+    [
+     "Inside one company",
+     "The discographic publisher Mainspring Press adds the paperwork for Victor. Western Electric had made test discs in 1924 to show that its electrical system beat the acoustic process. Victor installed the Western Electric equipment at its Camden laboratory in early February 1925, made its first electrical test recording on 9 February, and released two experimental sides by the Eight Popular Victor Artists, made on 26 February. It contracted to use the system commercially on 18 March 1925."
+    ],
+    [
+     "The editorial reading",
+     "The list of substitutions is the clearest evidence of what the horn could not do. A tuba standing in for a double bass is a recording choice, and it shaped what early records sounded like. The microphone let the studio capture performers in a more balanced way. That conclusion is ours: the opened sources document the problem and the date, and they leave the wider effect on studio practice to other histories."
+    ]
+   ],
+   "limit": "Britannica gives the change as “around 1925”. Specific Victor dates come from Mainspring Press, a specialist publication, and describe one company. The opened pages do not cover Columbia’s licensing, other firms’ adoption dates or the technical design of the Western Electric microphone and amplifier. Claims about wider effects on studio practice are an interpretation.",
+   "sources": [
+    [
+     "Britannica · The development of musical recording",
+     "https://www.britannica.com/topic/music-recording/The-development-of-musical-recording"
+    ],
+    [
+     "Britannica · Gramophone",
+     "https://www.britannica.com/technology/gramophone-phonograph"
+    ],
+    [
+     "Mainspring Press · Western Electric test recordings, Victor test pressings 1924 to 1925",
+     "https://mainspringpress.org/2024/01/23/western-electric-test-recordings-the-victor-talking-machine-company-test-pressings-1924-1925/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-017",
+   "title": "The Bristol Sessions",
+   "year": "1927",
+   "country": "United States",
+   "image": "mus-017.svg",
+   "kind": "Original diagram",
+   "verb": "Paying for songs",
+   "alt": "Counts and dates for the Bristol Sessions: 76 performances by 19 acts, a temporary studio set up on 22 July 1927, first session on 25 July, Ralph Peer leaving on 5 August. The payment model is one payment to record plus a share of profit on copyrighted songs.",
+   "caption": "The Bristol numbers and the deal Ralph Peer offered.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A Victor producer set up a temporary studio in a border town and offered local musicians a deal: a fee to record, plus a share of what their songs earned.",
+   "people": [
+    "Ralph Peer",
+    "Ernest V. Stoneman",
+    "Carter Family",
+    "Jimmie Rodgers"
+   ],
+   "topics": [
+    "country music",
+    "royalties",
+    "copyright",
+    "location recording"
+   ],
+   "sections": [
+    [
+     "The producer",
+     "Ralph Peer had worked for OKeh from 1920 to 1926. The Library of Congress says he recorded the first commercially released “hillbilly” record, by Fiddlin’ John Carson in Atlanta in June 1923. In 1927 he was working for Victor, which sponsored the trip to Bristol, on the Tennessee and Virginia line."
+    ],
+    [
+     "Two weeks in Bristol",
+     "Peer set up a temporary studio on 22 July 1927. Recording began on Monday 25 July with Ernest V. Stoneman, and Peer left on Friday 5 August. The Library of Congress counts 76 recorded performances by 19 acts. Two of those acts would matter for decades. The Carter Family, from Maces Springs, Virginia, and Jimmie Rodgers, from Meridian, Mississippi, were both “discovered” during the sessions."
+    ],
+    [
+     "The deal",
+     "Performers received a one time payment for recording. They were also promised a share of profits from the sale of copyrighted material on records and songbooks. Contracts also shared revenue from live performances of that material, and the producer, publisher and label kept their own shares. Peer was putting a price on songs themselves, not just on a day’s singing."
+    ],
+    [
+     "The editorial reading",
+     "The famous phrase is that Bristol was the “Big Bang” of country music, which the Library of Congress traces to Nolan Porterfield in 1988. Many scholars consider that hyperbolic, and Dave Samuelson has argued that the Bristol story underpins an erroneous, revisionist interpretation of how recorded country music began. Earlier sessions existed, including OKeh at Asheville in 1925 and Gennett at Birmingham in July 1927. The documented turning point is a business model: record where the musicians live and give the writers a stake in their copyright. Whether that is also a birth of a genre is a judgement, and a contested one."
+    ]
+   ],
+   "limit": "The Library of Congress essay gives the dates, the counts and the payment model, and also records the dissent over Bristol as a genre origin. It gives no sales figures, so none are used. The size of later royalty payments to performers is outside the sources.",
+   "sources": [
+    [
+     "Library of Congress · The Bristol Sessions, National Recording Registry essay",
+     "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Bristol.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-018",
+   "title": "Benny Goodman at the Palomar Ballroom",
+   "year": "1935",
+   "country": "United States",
+   "image": "mus-018.svg",
+   "kind": "Original diagram",
+   "verb": "Answering the radio",
+   "alt": "Dated spine of the Goodman story: Let’s Dance on radio in 1934 to 35, the Palomar Ballroom on 21 August 1935 broadcast nationally, Wilson, Hampton and Christian joining small groups from 1935 to 1939, and Carnegie Hall on 16 January 1938.",
+   "caption": "Four dates in the Goodman story. The Palomar night is the highlighted point.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A band that had struggled on tour played its hottest arrangements to a Los Angeles crowd that already knew it from the radio.",
+   "people": [
+    "Benny Goodman",
+    "Fletcher Henderson",
+    "John Hammond",
+    "Teddy Wilson",
+    "Lionel Hampton",
+    "Charlie Christian"
+   ],
+   "topics": [
+    "swing",
+    "jazz",
+    "radio",
+    "integration",
+    "Palomar Ballroom"
+   ],
+   "sections": [
+    [
+     "A late slot on a national show",
+     "Goodman’s band was hired for Let’s Dance, a three hour weekly programme that gave an hour each to bands of different styles. His band went on last. History.com says it often played past midnight on the East Coast, which limited its audience there. Britannica adds that the 1935 national tour began poorly and that Goodman nearly quit several times."
+    ],
+    [
+     "The Palomar",
+     "On 21 August 1935 the band played the Palomar Ballroom in Los Angeles. Britannica calls the crowd, many of them Let’s Dance listeners, “near-riotous” and says the broadcast made national headlines. The band played arrangements by Fletcher Henderson, whom John Hammond had introduced to Goodman. Britannica says Henderson’s charts gave the band its most characteristic sound. A popular retelling, repeated by History.com, says the band started with stock arrangements, lost the room, and switched to Henderson’s charts after the interval. The two accounts differ in detail."
+    ],
+    [
+     "What followed",
+     "Goodman became a national celebrity, and Britannica says he was dubbed King of Swing. In January 1938 his orchestra played Carnegie Hall, where, Britannica says, jazz had played before but never as a prestige event by a popular orchestra. In the small groups, the pianist Teddy Wilson joined in 1935, the vibraphonist Lionel Hampton in 1936 and the guitarist Charlie Christian in 1939. Britannica says Goodman worried about the consequences of including a Black musician in the trio and that the first public performance went smoothly."
+    ],
+    [
+     "The editorial reading",
+     "The useful detail is geography. The radio audience in the East was thin because of the slot, while young listeners in the West had heard enough to fill a ballroom. A broadcast had built a crowd before the band arrived. History.com is more cautious than the usual headline, saying swing “may just have been born” that night. We treat “start of the swing era” as a label that history has attached to the evening."
+    ]
+   ],
+   "limit": "Britannica and History.com give no measured attendance. History.com’s “thousands” in the ballroom and “millions” listening are reported phrases, not counts. “Beginning of the swing era” is Britannica’s wording and a commonly used label. The cited pages do not describe a surviving recording of the Palomar broadcast.",
+   "sources": [
+    [
+     "Britannica · Benny Goodman",
+     "https://www.britannica.com/biography/Benny-Goodman"
+    ],
+    [
+     "History.com · The swing era begins with Benny Goodman’s Palomar Ballroom performance",
+     "https://loki.editorial.aetnd.com/this-day-in-history/the-swing-era-begins-with-benny-goodmans-triumphant-palomar-ballroom-performance"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-019",
+   "title": "AEG demonstrates the Magnetophon tape recorder",
+   "year": "1935",
+   "country": "Germany",
+   "image": "mus-019.svg",
+   "kind": "Original diagram",
+   "verb": "Keeping the master",
+   "alt": "A tape master on the Magnetophon K1 of 1935 leads to a disc, Voices of Spring. Below, a chain: Weber adds AC bias in 1941, Mullin machines are used on Philco Radio Time in 1947 to 48, and Crosby helps fund ten Ampex 200A recorders.",
+   "caption": "Master and copy: the 1935 tape to disc step, and the chain that led to Ampex.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A tape machine shown at a Berlin radio fair in 1935 reached American studios after the Second World War, brought back from Germany by Jack Mullin.",
+   "people": [
+    "Jack Mullin",
+    "Walter Weber",
+    "Bing Crosby",
+    "Erna Sack"
+   ],
+   "topics": [
+    "magnetic tape",
+    "Ampex",
+    "AEG",
+    "studio technology"
+   ],
+   "sections": [
+    [
+     "A practical recorder",
+     "The Library of Congress says the Magnetophon K1 debuted at the Berlin Radio Show in 1935 and calls it the first practical tape recorder. The machine came from the German electrical firm AEG."
+    ],
+    [
+     "Master, then copy",
+     "In the same year, the Library of Congress says, a German record company released its first disc struck from a tape master. The title was Voices of Spring and the singer was Erna Sack. A disc made from a tape is a copy of a master recording, and that is the relationship the later industry would build on."
+    ],
+    [
+     "Improving the signal and crossing the Atlantic",
+     "In 1941, the same essay says, Walter Weber introduced high frequency AC bias, which it calls the last major breakthrough in magnetic recording quality. After the war Jack Mullin brought two Magnetophon transports back from Germany, built new electronics around the original design and improved it. His machines were demonstrated to Ampex and used on the 1947 to 48 season of Philco Radio Time, which starred Bing Crosby. Crosby helped fund the first ten Ampex Model 200A recorders and set up a magnetic recording research division with Mullin as its leader."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is where the performance lives. Once the master is a reel of tape rather than a groove, the disc becomes a copy and the work can be reviewed, repeated and, in principle, edited. The Library of Congress essay documents the equipment and the people. The step from there to the postwar studio is our reading, and the opened source does not discuss editing as such."
+    ]
+   ],
+   "limit": "The Library of Congress essay calls the K1 the first practical tape recorder; that is its judgement. It gives no detail on wartime German broadcast use and no exact date for Crosby’s funding of Ampex. The only number used is ten Ampex machines. Claims about multitrack recording are outside this case.",
+   "sources": [
+    [
+     "Library of Congress · A Tale of Tape",
+     "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/A-Tale-of-Tape.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-020",
+   "title": "Robert Johnson’s recording sessions",
+   "year": "1936",
+   "country": "United States",
+   "image": "mus-020.svg",
+   "kind": "Original diagram",
+   "verb": "Waiting for listeners",
+   "alt": "Proportional timeline across 54 years with three marked dates: the 1936 San Antonio session, the 1961 LP of 16 takes, and the 1990 box set of 29 songs in 41 takes that reached about 600,000 buyers in its first year.",
+   "caption": "Three dates across 54 years, drawn to scale.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Johnson recorded in San Antonio and Dallas in 1936 and 1937. The audience that made those records famous arrived through reissues.",
+   "people": [
+    "Robert Johnson",
+    "Don Law",
+    "Frank Driggs",
+    "Eric Clapton"
+   ],
+   "topics": [
+    "blues",
+    "reissue",
+    "Delta blues",
+    "box set"
+   ],
+   "sections": [
+    [
+     "San Antonio and Dallas",
+     "The Library of Congress says Robert Johnson’s first session took place in San Antonio in 1936, arranged through the American Record Corporation contact Ernie Oertle and led by Don Law. He recorded enough songs to fill eight 78s. Terraplane Blues, backed with Kind Hearted Woman Blues, was the standout hit on its release in March 1937, and he was invited to make more records that summer in Dallas. The essay does not give months for the sessions, so none are claimed here."
+    ],
+    [
+     "The reissue",
+     "In 1961 Columbia’s Frank Driggs compiled 16 takes for the LP King of the Delta Blues Singers. The Library of Congress says it was noticed especially by British blues and rock musicians, naming Eric Clapton and the Rolling Stones’ Brian Jones and Keith Richards. Johnson had made the original records more than two decades earlier."
+    ],
+    [
+     "The box set",
+     "The 1990 collection The Complete Recordings held 29 songs in 41 takes. The essay says 600,000 people bought it in the first year, mostly on CD, and that sales were more than ten times the initial expectation."
+    ],
+    [
+     "The editorial reading",
+     "The legend says Johnson sold his soul to the devil. The Library of Congress treats that idea as speculation prompted by how quickly his playing developed after a year or more of study in Hazlehurst, Mississippi. The documented turning point is less theatrical. A small body of work survived in the catalogue, and a later reissue put it in front of the players who would carry it into rock. That is our interpretation; the source records that British players noticed the LP, and it does not measure how far it shaped their music."
+    ]
+   ],
+   "limit": "The Library of Congress gives sales and buyer figures without an audit trail. Exact months for the sessions are not stated and are not claimed. Influence on British players is documented as “noticed”, which is not the same as measured. The devil story is presented by the source as speculation.",
+   "sources": [
+    [
+     "Library of Congress · Robert Johnson, The Complete Recordings, National Recording Registry essay",
+     "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RobertJohnsonCompleteRecordings.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-021",
+   "title": "Billie Holiday records Strange Fruit",
+   "year": "1939",
+   "country": "United States",
+   "image": "mus-021.svg",
+   "kind": "Original diagram",
+   "verb": "Recording a protest",
+   "alt": "Four documented steps in the Strange Fruit story: Holiday books nine months at Café Society in December 1938, Abel Meeropol brings her the poem in late 1938 or early 1939, she records it for Commodore on 20 April 1939, and it reaches number 16. A dashed panel notes that the cited record does not say where she first sang it.",
+   "caption": "The documented path, and one gap the source leaves open.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A poem about lynching reached Billie Holiday as she began a long engagement at an integrated New York club. A few months later she recorded it.",
+   "people": [
+    "Billie Holiday",
+    "Abel Meeropol",
+    "Barney Josephson"
+   ],
+   "topics": [
+    "protest song",
+    "civil rights",
+    "Café Society",
+    "Commodore Records"
+   ],
+   "sections": [
+    [
+     "The poem",
+     "Abel Meeropol, a teacher, poet and songwriter who published as Lewis Allan, wrote Strange Fruit as a poem about lynching. The Library of Congress says he brought it to Billie Holiday late in 1938 or early in 1939. In December 1938 she had booked nine months at Barney Josephson’s new Café Society, which the essay calls a fully integrated club."
+    ],
+    [
+     "The reluctance",
+     "Holiday did not take it on lightly. The Library of Congress quotes her: “I was scared people would hate it.” That fear is part of the record."
+    ],
+    [
+     "The record",
+     "On 20 April 1939 she recorded Strange Fruit for the Commodore label. The Library of Congress says it became the best selling record of her career and reached number 16 on the charts. It gives no sales figure and does not name the chart. A separate Library of Congress essay on African Americans on the National Recording Registry calls the song arguably her most influential recording and says it brought the subject of lynching to the commercial record buying public. Later versions listed by the Library include those by Diana Ross, Nina Simone, Lou Rawls, Tori Amos and Jeff Buckley."
+    ],
+    [
+     "The editorial reading",
+     "The significance lies in the combination of subject, singer and format. A blunt protest song became a hit record. We have left out two details often attached to the story, that another company turned it down and the role of Milt Gabler, because the Library of Congress page does not mention them. We also avoid the claim that it started the civil rights movement in music. The cited sources do not say so."
+    ]
+   ],
+   "limit": "The Library of Congress gives no sales figure, and its “number 16” does not specify the chart. The essay does not say where Holiday first performed the song. Details sometimes added elsewhere, such as an earlier label declining the song, are not in the cited pages and are not used.",
+   "sources": [
+    [
+     "Library of Congress · Strange Fruit, National Recording Registry essay",
+     "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/StrangeFruit.pdf"
+    ],
+    [
+     "Library of Congress · African Americans on the National Recording Registry",
+     "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-022",
+   "title": "American Federation of Musicians recording ban",
+   "year": "1942",
+   "country": "United States",
+   "image": "mus-022.svg",
+   "kind": "Original diagram",
+   "verb": "Stopping the sessions",
+   "alt": "Timeline bar from 1 August 1942 to November 1944 labelled No recording sessions, with the heading 27 months. Notes say Decca and Capitol settled in 1943 while Victor and Columbia held out.",
+   "caption": "The ban drawn against a calendar, with the 1943 settlements noted.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "For more than two years in wartime, union musicians refused to make commercial records. The dispute was about who should be paid when a performance was sold again and again.",
+   "people": [
+    "James C. Petrillo",
+    "Franklin D. Roosevelt"
+   ],
+   "topics": [
+    "union",
+    "royalties",
+    "strike",
+    "Music Performance Trust Fund",
+    "wartime"
+   ],
+   "sections": [
+    [
+     "The strike",
+     "The Britannica biography of James C. Petrillo says he called a general strike against the record companies after the United States entered the Second World War. The grievance was that musicians were not paid royalties on sales of their recordings. The University of Maryland’s wartime music exhibition dates the start to 1 August 1942 and describes a total ban on union members taking part in commercial recording sessions."
+    ],
+    [
+     "The long holdout",
+     "The ban lasted 27 months, Britannica says, despite President Roosevelt’s objections that music was essential to wartime morale. The exhibition quotes his appeal: “what you regard as your loss will be your country’s gain.” By 1943 Capitol and Decca had settled. RCA Victor and Columbia held out, the dispute went to the National Labor Relations Board, and the ban ended on 11 November 1944."
+    ],
+    [
+     "What it left",
+     "Britannica says the union won the concessions it wanted and that the victory led to the Music Performance Trust Fund. The fund paid for free concerts across the country, kept musicians employed and supported charitable causes. Neither page sets out the terms of the settlements."
+    ],
+    [
+     "The editorial reading",
+     "The lasting result was an institution, not a pay scale. The union treated a recording as something that kept earning after the session ended, and it fought to have some of that money flow back to working players. Whether that was good for music is argued elsewhere. What the sources support is that a union could stop a whole industry and make it renegotiate. This is our reading of the documented outcome."
+    ]
+   ],
+   "limit": "Britannica states the 27 months and the fund; the University of Maryland exhibition supplies the start and end dates and the sequence of settlements. Neither describes the contract terms. Accounts that stress jukeboxes and radio as the union’s targets were not confirmed on the opened pages and are not used.",
+   "sources": [
+    [
+     "Britannica · James C. Petrillo",
+     "https://www.britannica.com/biography/James-C-Petrillo"
+    ],
+    [
+     "University of Maryland Libraries · The recording ban of 1942",
+     "https://exhibitions.lib.umd.edu/songsofwar/wwii/currents/recording-ban"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-096",
+   "title": "Umm Kulthum’s live radio concerts",
+   "year": "1930s onward",
+   "country": "Egypt",
+   "image": "mus-096.svg",
+   "kind": "Original diagram",
+   "verb": "Listening together",
+   "alt": "A calendar grid with the first Thursday of the month highlighted, beside the figures 4 to 6 hours of listening and 1930s to the early 1970s. A note says shops closed across the Arab world, as reported.",
+   "caption": "The monthly rhythm of the broadcasts. Hours and closures are reported, not measured.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Once a month, a single concert from Cairo was heard live across the Arab world, and for hours the listening was the event.",
+   "people": [
+    "Umm Kulthum",
+    "Virginia Danielson",
+    "Egyptian Radio"
+   ],
+   "topics": [
+    "Arab world",
+    "radio",
+    "tarab",
+    "live broadcast",
+    "Cairo"
+   ],
+   "sections": [
+    [
+     "A new station, a live arrangement",
+     "Harvard Magazine says Egyptian Radio was founded in 1934 and that Umm Kulthum’s career took off with it. In 1937 she arranged for her monthly concerts to be broadcast live, and the magazine says her audience grew as the station’s power increased. She was also president of the Egyptian Musicians’ Union, according to the same article."
+    ],
+    [
+     "The first Thursday",
+     "NPR reports that the concerts were broadcast live from Cairo on the first Thursday of every month, from the 1930s to the early 1970s. The ethnomusicologist Virginia Danielson, quoted in an Encyclopedia.com entry, notes that Thursday is significant as the eve of the Muslim holy day and says the broadcasts “institutionalized” the first Thursday of the month as Umm Kulthum Night. The same entry says she continued almost every season until 1973 and adds that she took over production herself, negotiating with theatres and arranging advertising."
+    ],
+    [
+     "What stopped",
+     "NPR says shops closed across the Arab world and families listened for “four, five, even six hours of rapture”. Harvard Magazine says the broadcasts reached a radio audience in the millions for almost 40 years. These are descriptive accounts. The cited pages give no audited audience figure. The Encyclopedia.com entry quotes Mahmoud Fadl saying public life came to a standstill, and says Gamal Abdel Nasser timed his major speeches around her broadcasts."
+    ],
+    [
+     "The editorial reading",
+     "The innovation was the live broadcast itself. The concert was the product, and the audience took part as it happened rather than replaying it. Danielson’s word for the experience, tarab, translates best as enchantment, and she describes listeners as being as important as singers. That makes radio a shared ritual rather than a private pastime. The conclusion that live broadcast shaped her fame is ours; the sources show the arrangement and the response."
+    ]
+   ],
+   "limit": "No source opened gives an audience or sales count. The hours, the shop closures and “millions” are journalistic or memoir accounts. Sources differ in describing the broadcasts as monthly (NPR, Harvard Magazine) and, in one passage of the Encyclopedia.com entry, as weekly, which the entry does not reconcile. The end of the series is given as the early 1970s by NPR and as 1973 in the Danielson excerpt.",
+   "sources": [
+    [
+     "NPR · Umm Kulthum, the Lady of Cairo",
+     "https://www.npr.org/2010/03/15/124612595/umm-kulthum-the-lady-of-cairo"
+    ],
+    [
+     "Harvard Magazine · Umm Kulthum Ibrahim",
+     "https://www.harvardmagazine.com/1997/07/umm-kulthum-ibrahim"
+    ],
+    [
+     "Encyclopedia.com · Kulthum, Umm (excerpting Virginia Danielson)",
+     "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kulthum-umm"
+    ]
+   ]
+  }
+ ]
+}
