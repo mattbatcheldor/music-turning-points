@@ -113,6 +113,19 @@ used = {re.search(r'src="[^"]*?([^/"]+)"', m)[1] for f in files.values() for m i
 check(used <= {p.name for p in (root / 'assets').iterdir()}, 'every image in the pages is copied to assets')
 check({p.name for p in (root / 'assets').iterdir()} == used | {'journal.css', 'index.js'}, 'assets contain only what the review editions use')
 
+for c in cases:
+    if c.get('table'):
+        html = (root / f'{c["id"].lower()}/index.html').read_text()
+        t = c['table']
+        check(html.count('<table class="evidence">') == 1 and f'<caption>{t["caption"]}</caption>' in html.replace('&quot;', '"'), f'{c["id"]} renders its evidence table with a caption')
+        check(html.count('<th scope="col">') == len(t['head']) and html.count('<tr>') == len(t['rows']) + 1, f'{c["id"]} table has a header row and {len(t["rows"])} data rows')
+for ed in editions:
+    ci = ed.get('cover_image')
+    if ci:
+        page = (root / f'edition-{ed["number"]}/index.html').read_text()
+        check(ci['image'] in page and ci['alt'] in page, f'Edition {ed["number"]} landing page uses its own cover image with alt text')
+        check(len(ci['alt'].split()) >= 12, f'Edition {ed["number"]} cover alt text is descriptive')
+
 # ---------- chronology, contents and navigation (static)
 for ed in editions:
     page = (root / f'edition-{ed["number"]}/index.html').read_text()

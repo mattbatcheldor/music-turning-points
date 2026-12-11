@@ -82,7 +82,7 @@ def main():
         r2 = build(synth, tmp / 'leak-prev', preview=True)
         check(r1.returncode == 0 and r2.returncode == 0, 'synthetic review/published builds succeed')
         ids02 = [c['id'] for c in load_edition('02')['cases']]
-        imgs02 = {c.get('image') or c['motif'] + '.webp' for c in load_edition('02')['cases']}
+        imgs02 = {c.get('image') or c['motif'] + '.webp' for c in load_edition('02')['cases']} | {load_edition('02')['cover_image']['image']}
         texts = all_text(tmp / 'leak-prod')
         leaked = [str(p.relative_to(tmp / 'leak-prod')) for p, t in texts.items() if any(i in t or i.lower() in t for i in ids02) or 'Edition 02' in t]
         check(not leaked, f'unapproved Edition 02 absent from production pages, nav, index and search data {leaked[:3]}')
@@ -107,7 +107,7 @@ def main():
             check(not any(re.search(r'(href|src)="(/|https?://(?:www\.)?mattbatcheldor\.github\.io/music-turning-points)', t) for t in pages), 'no root relative or absolute internal URLs (project path safe)')
     register = json.loads((ROOT / 'content/assets.json').read_text())
     by_file = {a['file']: a for a in register}
-    needed = {c.get('image') or c['motif'] + '.webp' for n in review for c in load_edition(n)['cases']}
+    needed = {c.get('image') or c['motif'] + '.webp' for n in review for c in load_edition(n)['cases']} | {load_edition(n)['cover_image']['image'] for n in review if load_edition(n).get('cover_image')}
     check(needed <= set(by_file), f'every image in review editions has a provenance entry {sorted(needed - set(by_file))}')
     fields = ['file', 'case', 'creator', 'licence', 'attribution', 'modifications', 'ai_assisted', 'rights_basis']
     check(all(all(k in a for k in fields) for a in register), 'provenance entries record creator, licence, attribution, modification and AI status')

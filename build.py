@@ -51,6 +51,9 @@ def validate(editions):
     for ed in editions:
         missing = [k for k in REQUIRED_EDITION if k not in ed]
         assert not missing, f'Edition {ed.get("number")} lacks {missing}'
+        if ed.get('cover_image'):
+            ci = ed['cover_image']
+            assert all(k in ci for k in ['image', 'alt', 'caption']) and (ROOT / 'assets' / ci['image']).is_file(), f'Edition {ed["number"]} cover image incomplete'
         for c in ed['cases']:
             missing = [k for k in REQUIRED_CASE if k not in c]
             assert not missing, f'{c.get("id")} lacks {missing}'
@@ -58,6 +61,13 @@ def validate(editions):
             assert c['id'] not in seen, f'Duplicate case {c["id"]}'
             seen.add(c['id'])
             assert (ROOT / 'assets' / image_name(c)).is_file(), f'{c["id"]} image missing'
+
+
+def cover_of(ed, by_id, cs):
+    """Lead artwork for an edition: its own cover_image, else a named case, else the first case."""
+    if ed.get('cover_image'):
+        return ed['cover_image']
+    return by_id[ed['cover']] if ed.get('cover') else cs[0]
 
 
 def art(c):
@@ -88,6 +98,14 @@ def decades(cases):
     return f'<div class="decades">{cols}</div>'
 
 
+def evidence_table(t):
+    head = t['head']
+    rows = ''.join('<tr>' + ''.join(f'<td data-label="{h(head[i])}">{h(v)}</td>' for i, v in enumerate(r)) + '</tr>' for r in t['rows'])
+    cols = ''.join(f'<th scope="col">{h(x)}</th>' for x in head)
+    return (f'<div class="tablewrap"><table class="evidence"><caption>{h(t["caption"])}</caption>'
+            f'<thead><tr>{cols}</tr></thead><tbody>{rows}</tbody></table></div>')
+
+
 def edition_range(ed):
     if ed.get('range'):
         return ed['range']
@@ -113,7 +131,7 @@ def build(editions, dest, offline):
         cs = chronological(ed['cases'])
         all_cases.extend(cs)
         er = 'edition-' + n
-        cover = by_id[ed['cover']] if ed.get('cover') else cs[0]
+        cover = cover_of(ed, by_id, cs)
         intro = f'<p class="k">Edition {n} &nbsp; / &nbsp; {h(edition_range(ed))} &nbsp; / &nbsp; {len(cs)} cases</p>'
         arc = f'<p class="arc">{h(ed["arc"])}</p>' if ed.get('arc') else ''
         ednav = [link('edition-' + editions[ix]['number'], arrow + ' Edition ' + editions[ix]['number'] + ' · ' + h(editions[ix]['title']))
@@ -125,7 +143,8 @@ def build(editions, dest, offline):
                      + ''.join(track(c, n) for c in cs)
                      + '<nav class="pager" aria-label="Edition navigation">' + ''.join(ednav) + link('editions', 'All editions →') + '</nav>')
         for i, c in enumerate(cs):
-            blocks = ''.join(f'<section><h2>{h(t)}</h2><p>{h(p)}</p></section>' for t, p in c['sections'])
+            tb = c.get('table')
+            blocks = ''.join(f'<section><h2>{h(t)}</h2><p>{h(p)}</p>' + (evidence_table(tb) if tb and tb['after'] == k else '') + '</section>' for k, (t, p) in enumerate(c['sections']))
             refs = ''.join(f'<li><a href="{h(url)}">{h(name)} ↗</a></li>' for name, url in c['sources'])
             people = f'<p class="meta people">In this story: {h("; ".join(c["people"]))}</p>' if c.get('people') else ''
             prev = link(route_of(cs[i - 1]), '← ' + h(cs[i - 1]['verb'])) if i else link(er, '← Edition ' + n)
@@ -181,7 +200,7 @@ def build(editions, dest, offline):
 
     assets = dest / 'assets'
     assets.mkdir(parents=True)
-    names = {'journal.css', 'index.js'} | {image_name(c) for c in all_cases}
+    names = {'journal.css', 'index.js'} | {image_name(c) for c in all_cases} | {ed['cover_image']['image'] for ed in editions if ed.get('cover_image')}
     for name in names:
         shutil.copyfile(ROOT / 'assets' / name, assets / name)
     descriptions = {route_of(c): c['lead'] for c in all_cases}
@@ -211,7 +230,7 @@ def build(editions, dest, offline):
 
 def edition_row(ed, by_id):
     cs = chronological(ed['cases'])
-    cover = by_id[ed['cover']] if ed.get('cover') else cs[0]
+    cover = cover_of(ed, by_id, cs)
     return (f'<a class="track" href="@edition-{ed["number"]}"><span class="year">{ed["number"]}</span>'
             f'<img loading="lazy" class="thumb" width="110" height="68" src="~{h(image_name(cover))}" alt="">'
             f'<div><span class="k">{h(edition_range(ed))} · {len(cs)} cases</span><h3>{h(ed["title"])}</h3><span class="meta">{h(ed["headline"])}</span></div>'

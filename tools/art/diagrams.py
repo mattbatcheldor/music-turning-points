@@ -5,6 +5,7 @@ sleeve or third party image is used. Each diagram shows only facts that appear i
 the case's cited sources. Text is large so that it stays legible at phone width.
 Usage: python tools/art/diagrams.py edition_02 assets
 """
+import math
 import sys
 from html import escape
 from pathlib import Path
@@ -48,17 +49,35 @@ def frame(title, desc, body):
 # ---------------------------------------------------------------- Edition 02
 
 def mus014():
-    rows = [('NPR: first month', 75000, '75,000'), ('Henry Ford Museum: first month', 70000, '70,000+'), ('Library of Congress: "reputedly"', 250000, '250,000+')]
-    scale = 500 / 250000
-    b = t(40, 58, 'Reported sales of Crazy Blues', 30, GOLD, font=SERIF, style='italic')
-    for i, (label, n, shown) in enumerate(rows):
-        y = 100 + i * 113
-        w = n * scale
-        b += t(40, y, label, 26, MUTED)
-        b += f'<rect x="40" y="{y + 14}" width="{w:.0f}" height="46" fill="{COPPER}" fill-opacity=".85" stroke="{GOLD}" stroke-width="2" stroke-dasharray="7 5"/>'
-        b += t(40 + w + 16, y + 50, shown, 40, PAPER, font=SERIF)
-    b += t(40, 468, 'Dashed bars: reported figures, none audited', 24, GOLD, style='italic')
-    return frame('Three reported sales figures for Crazy Blues', 'Bar chart of three unaudited sales claims.', b)
+    """Illustrative 1920 recording session. A silhouette, not a portrait of any real person."""
+    b = ('<defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ba82" stop-opacity=".34"/>'
+         '<stop offset="1" stop-color="#f3ba82" stop-opacity=".03"/></linearGradient>'
+         '<linearGradient id="horn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#e9b27a"/></linearGradient></defs>')
+    b += '<polygon points="300,0 450,0 640,500 120,500" fill="url(#beam)"/>'
+    b += '<rect x="0" y="446" width="750" height="54" fill="#120c16"/>'
+    b += f'<line x1="0" y1="446" x2="750" y2="446" stroke="{LINE}" stroke-width="2"/>'
+    # horn on a stand, mouth facing the singer
+    b += f'<line x1="600" y1="318" x2="600" y2="446" stroke="{COPPER}" stroke-width="7"/><line x1="560" y1="446" x2="640" y2="446" stroke="{COPPER}" stroke-width="9"/>'
+    b += '<path d="M 612 292 L 462 196 L 462 392 L 612 322 Z" fill="url(#horn)" stroke="#f3ba82" stroke-width="2"/>'
+    b += f'<ellipse cx="462" cy="294" rx="20" ry="98" fill="#1b1220" stroke="{GOLD}" stroke-width="3"/>'
+    # sound arcs between singer and horn
+    cx, cy = 392, 300
+    for r, o in [(34, .8), (58, .6), (82, .4)]:
+        b += f'<path d="M {cx + r * .64:.0f} {cy - r * .77:.0f} A {r} {r} 0 0 1 {cx + r * .64:.0f} {cy + r * .77:.0f}" fill="none" stroke="{GOLD}" stroke-width="4" stroke-opacity="{o}" stroke-linecap="round"/>'
+    # singer silhouette in a cloche hat and dropped waist dress
+    ink = '#0b070d'
+    b += f'<path d="M 286 446 L 304 300 Q 322 276 346 296 L 372 446 Z" fill="{ink}"/>'
+    b += f'<circle cx="326" cy="262" r="25" fill="{ink}"/>'
+    b += f'<path d="M 298 262 Q 296 226 326 224 Q 356 226 352 258 Q 330 248 298 262 Z" fill="{ink}"/>'
+    b += f'<path d="M 346 306 L 392 322" stroke="{ink}" stroke-width="15" stroke-linecap="round"/>'
+    b += f'<path d="M 352 232 Q 356 262 348 288 L 372 446" fill="none" stroke="{GOLD}" stroke-width="2.5" stroke-opacity=".55"/>'
+    # a disc in the foreground
+    ox, oy = 138, 430
+    b += f'<circle cx="{ox}" cy="{oy}" r="84" fill="{ink}" stroke="{COPPER}" stroke-width="3"/>'
+    for r in (72, 62, 52, 42):
+        b += f'<circle cx="{ox}" cy="{oy}" r="{r}" fill="none" stroke="#3b2a3f" stroke-width="2"/>'
+    b += f'<circle cx="{ox}" cy="{oy}" r="26" fill="{COPPER}"/><circle cx="{ox}" cy="{oy}" r="4" fill="{ink}"/>'
+    return frame('A 1920 recording session, illustrated', 'Silhouette of a singer facing a recording horn, with a disc in the foreground.', b)
 
 
 def mus015():
@@ -190,8 +209,37 @@ def mus096():
     return frame('The monthly Umm Kulthum broadcast', 'Calendar with first Thursday marked.', b)
 
 
+def edition02_cover():
+    ink = '#0b070d'
+    b = ('<defs><linearGradient id="horn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#e9b27a"/></linearGradient>'
+         '<linearGradient id="mic" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd2d8"/><stop offset="1" stop-color="#6f7480"/></linearGradient></defs>')
+    b += f'<circle cx="375" cy="560" r="300" fill="{ink}" stroke="{LINE}" stroke-width="3"/>'
+    for r in (270, 240, 210, 180):
+        b += f'<circle cx="375" cy="560" r="{r}" fill="none" stroke="#2f2132" stroke-width="2"/>'
+    # acoustic horn, left
+    b += f'<line x1="120" y1="252" x2="120" y2="410" stroke="{COPPER}" stroke-width="8"/><line x1="84" y1="410" x2="156" y2="410" stroke="{COPPER}" stroke-width="10"/>'
+    b += '<path d="M 40 196 L 232 96 L 232 292 L 40 216 Z" fill="url(#horn)" stroke="#f3ba82" stroke-width="2"/>'
+    b += f'<ellipse cx="232" cy="194" rx="22" ry="98" fill="#1b1220" stroke="{GOLD}" stroke-width="3"/>'
+    # one wave that gathers strength on its way to the microphone
+    pts = []
+    for i in range(0, 241, 4):
+        x = 276 + i
+        amp = 6 + 44 * (i / 240)
+        pts.append(f'{x},{194 + amp * math.sin(i / 13):.1f}')
+    b += f'<polyline points="{" ".join(pts)}" fill="none" stroke="{GOLD}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+    # microphone on a stand, right
+    b += f'<line x1="620" y1="262" x2="620" y2="410" stroke="{COPPER}" stroke-width="8"/><line x1="580" y1="410" x2="660" y2="410" stroke="{COPPER}" stroke-width="10"/>'
+    b += f'<path d="M 584 168 Q 584 262 620 262 Q 656 262 656 168" fill="none" stroke="{COPPER}" stroke-width="6"/>'
+    b += '<rect x="590" y="104" width="60" height="148" rx="30" fill="url(#mic)" stroke="#faf0dd" stroke-width="2"/>'
+    for y in range(124, 240, 16):
+        b += f'<line x1="596" y1="{y}" x2="644" y2="{y}" stroke="#3b3f48" stroke-width="3"/>'
+    b += t(40, 474, '1920', 56, GOLD, font=SERIF, style='italic') + t(710, 474, '1942', 56, GOLD, 'end', SERIF, style='italic')
+    b += f'<line x1="190" y1="456" x2="560" y2="456" stroke="{COPPER}" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>'
+    return frame('From horn to microphone', 'Acoustic horn on the left, a microphone on the right, a sound wave growing between them.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
-                       'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096}}
+                       'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])

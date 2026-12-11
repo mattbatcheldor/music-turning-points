@@ -4,7 +4,6 @@
  "headline": "When the room went on air.",
  "intro": "In 1920 a radio station sent election returns to an estimated thousand listeners, and a blues record found buyers the industry had not counted. By 1942 the industry’s own musicians had stopped it making records at all. In between, the horn gave way to the microphone, a German tape machine learned to hold a master, and one Cairo concert a month held a region by its radios.",
  "arc": "A horn, a microphone, a tape reel, a union ban and a monthly broadcast: in twenty two years the way recorded music was made, sold and heard was renegotiated.",
- "cover": "MUS-016",
  "cases": [
   {
    "id": "MUS-014",
@@ -12,12 +11,12 @@
    "year": "1920",
    "country": "United States",
    "image": "mus-014.svg",
-   "kind": "Original diagram",
+   "kind": "Illustrative reconstruction",
    "verb": "Finding the buyers",
-   "alt": "Bar chart of three reported first sales claims for Crazy Blues: NPR 75,000 in the first month, the Henry Ford Museum more than 70,000 in the first month, and the Library of Congress reputedly more than 250,000. A note says none is audited.",
-   "caption": "Three institutions, three different sales claims, no audited count.",
+   "alt": "Illustration of a 1920 recording session: the silhouette of a singer in a cloche hat faces a recording horn on a stand, lit by a single beam, with a record disc in the foreground.",
+   "caption": "An artist’s impression of an acoustic recording session. It is not a portrait of Mamie Smith and not a photograph of the Okeh studio.",
    "credit": "Drawn for this archive with AI assistance. No third party imagery.",
-   "lead": "In August 1920 a vaudeville singer recorded a song for Okeh. What the record revealed was a market the industry had not been serving.",
+   "lead": "In August 1920 a vaudeville singer stood before a recording horn and made a record for Okeh. What the record revealed was a market the industry had not been serving.",
    "people": [
     "Mamie Smith",
     "Perry Bradford",
@@ -40,14 +39,14 @@
     ],
     [
      "What buyers did",
-     "Everyone agrees the record sold, and nobody agrees by how much. NPR reports 10,000 copies in the first week and 75,000 in a month, with no source given. The Henry Ford Museum says more than 70,000 in the first month. The Library of Congress says it was “reputedly” more than 250,000 and does not say over what period. The museum adds that the record was first made for African American buyers and later reached white audiences. The Library of Congress says thousands of Black jazz and blues recordings followed, and NPR notes that “race records” became the trade term for this category from the 1920s into the 1940s."
+     "Everyone agrees the record sold, and nobody agrees by how much. Three accounts are set out below, each with the period it gives. They cannot be placed on one scale: two refer to the first month, one to the first week, and the Library of Congress gives no period at all. The Henry Ford Museum adds that the record was first made for African American buyers and later reached white audiences. The Library of Congress says thousands of Black jazz and blues recordings followed, and NPR notes that “race records” became the trade term for this category from the 1920s into the 1940s."
     ],
     [
      "The editorial reading",
      "It is tempting to tell this as a breakthrough of art. The documents support a plainer reading. A label discovered customers it had been ignoring. The lesson other companies took was commercial, and it travelled quickly. That also explains the awkward vocabulary of “race records”: a sales category invented by an industry that had only just noticed who was buying."
     ]
    ],
-   "limit": "The sales figures conflict and none is audited. NPR gives no source for its numbers. The Library of Congress wording is “reputedly” and carries no date range. The Sophie Tucker account is unsourced. “First” is NPR’s statement; the Library of Congress words it more narrowly, as the first Black vocalist to make a commercial vaudeville blues record.",
+   "limit": "The sales figures conflict, cover different periods and none is audited. The Sophie Tucker account is unsourced. “First” is NPR’s statement; the Library of Congress words it more narrowly, as the first Black vocalist to make a commercial vaudeville blues record. No archival photograph is used because none with confirmed reuse terms could be obtained for this edition.",
    "sources": [
     [
      "NPR · Mamie Smith and the birth of the blues market",
@@ -61,7 +60,43 @@
      "Library of Congress · African Americans on the National Recording Registry",
      "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
     ]
-   ]
+   ],
+   "table": {
+    "after": 2,
+    "caption": "Reported sales of Crazy Blues. None of these figures is audited.",
+    "head": [
+     "Source",
+     "Reported figure",
+     "Period",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "NPR",
+      "10,000 copies",
+      "First week",
+      "No source given"
+     ],
+     [
+      "NPR",
+      "75,000 copies",
+      "First month",
+      "No source given"
+     ],
+     [
+      "The Henry Ford",
+      "More than 70,000 copies",
+      "First month",
+      "Museum catalogue entry for the sheet music; basis for the figure not stated"
+     ],
+     [
+      "Library of Congress",
+      "More than 250,000 copies",
+      "Not specified",
+      "The source says “reputedly” and gives no period or evidence"
+     ]
+    ]
+   }
   },
   {
    "id": "MUS-015",
@@ -72,7 +107,7 @@
    "kind": "Original diagram",
    "verb": "Making an audience",
    "alt": "Four-step diagram of the KDKA signal path: election returns phoned in, read at a microphone with records played between, sent from a 100 watt transmitter in a shed on the East Pittsburgh plant, and heard for about 18 hours by an estimated 1,000 listeners.",
-   "caption": "From telephone to transmitter. The 1,000 listener figure is an estimate.",
+   "caption": "The chain from telephone line to receiver. The audience figure is an estimate.",
    "credit": "Drawn for this archive with AI assistance. No third party imagery.",
    "lead": "A maker of radio receivers put election returns and phonograph records on the air from a shed in Pittsburgh. The aim was to give people something worth tuning in for.",
    "people": [
@@ -129,7 +164,7 @@
    "kind": "Original diagram",
    "verb": "Replacing the horn",
    "alt": "Two signal paths compared. Acoustic recording runs from voice to horn to cutting stylus. Electrical recording runs from voice to microphone to amplifier to stylus. Two Victor dates follow: first electrical test on 9 February 1925 and a contract on 18 March 1925.",
-   "caption": "Before and after 1925, with two documented Victor dates.",
+   "caption": "What each method put between the voice and the wax. Victor moved from one to the other in early 1925.",
    "credit": "Drawn for this archive with AI assistance. No third party imagery.",
    "lead": "For decades a performer had to sing into a horn. Around 1925 the horn gave way to the microphone, and recording had to relearn what it could hold.",
    "people": [
@@ -343,7 +378,7 @@
    "kind": "Original diagram",
    "verb": "Waiting for listeners",
    "alt": "Proportional timeline across 54 years with three marked dates: the 1936 San Antonio session, the 1961 LP of 16 takes, and the 1990 box set of 29 songs in 41 takes that reached about 600,000 buyers in its first year.",
-   "caption": "Three dates across 54 years, drawn to scale.",
+   "caption": "The gap between the sessions and the reissues is the story. Dates are drawn to scale.",
    "credit": "Drawn for this archive with AI assistance. No third party imagery.",
    "lead": "Johnson recorded in San Antonio and Dallas in 1936 and 1937. The audience that made those records famous arrived through reissues.",
    "people": [
@@ -499,7 +534,7 @@
    "kind": "Original diagram",
    "verb": "Listening together",
    "alt": "A calendar grid with the first Thursday of the month highlighted, beside the figures 4 to 6 hours of listening and 1930s to the early 1970s. A note says shops closed across the Arab world, as reported.",
-   "caption": "The monthly rhythm of the broadcasts. Hours and closures are reported, not measured.",
+   "caption": "The first Thursday of each month. Hours of listening and shop closures are reported accounts, not measurements.",
    "credit": "Drawn for this archive with AI assistance. No third party imagery.",
    "lead": "Once a month, a single concert from Cairo was heard live across the Arab world, and for hours the listening was the event.",
    "people": [
@@ -548,5 +583,12 @@
     ]
    ]
   }
- ]
+ ],
+ "cover_image": {
+  "image": "edition-02.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 02: an acoustic recording horn on the left and a microphone on the right, joined by a sound wave that grows stronger between them, above the years 1920 and 1942 and a large record disc.",
+  "caption": "From the horn to the microphone, 1920 to 1942.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ }
 }

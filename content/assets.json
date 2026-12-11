@@ -51,14 +51,14 @@
   "file": "mus-014.svg",
   "case": "MUS-014",
   "edition": "02",
-  "subject": "Crazy Blues sales",
+  "subject": "illustrative recording session scene (silhouette, not a portrait)",
   "creator": "Claude, Anthropic",
   "source_url": null,
   "licence": "Original work made for Music Turning Points; no third party material",
   "attribution": "Drawn for this archive with AI assistance. No third party imagery.",
   "modifications": "None",
   "ai_assisted": true,
-  "rights_basis": "Original artwork, drawn in code (tools/art/diagrams.py). Not an archival image."
+  "rights_basis": "Original artwork drawn in code (tools/art/diagrams.py). Illustrative reconstruction, not a photograph and not a likeness of any person. No archival image was available: the build environment could not download from Wikimedia, the Library of Congress or NYPL."
  },
  {
   "file": "mus-015.svg",
@@ -176,5 +176,18 @@
   "modifications": "None",
   "ai_assisted": true,
   "rights_basis": "Original artwork, drawn in code (tools/art/diagrams.py). Not an archival image."
+ },
+ {
+  "file": "edition-02.svg",
+  "case": "EDITION-02",
+  "edition": "02",
+  "creator": "Claude, Anthropic",
+  "source_url": null,
+  "licence": "Original work made for Music Turning Points; no third party material",
+  "attribution": "Drawn for this archive with AI assistance. No third party imagery.",
+  "modifications": "None",
+  "ai_assisted": true,
+  "rights_basis": "Original artwork drawn in code (tools/art/diagrams.py). Edition cover illustration, not an archival image.",
+  "subject": "horn to microphone cover"
  }
 ]
