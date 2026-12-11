@@ -1,0 +1,407 @@
+{
+ "number": "03",
+ "title": "Tape, the LP and the single",
+ "headline": "When the record got a size.",
+ "intro": "In 1948 a long playing disc made room for twenty three minutes of music a side. A year later a seven inch rival answered it. In between and after, a producer built a record in layers on tape, a guitar amplifier broke on the road to Memphis, a young singer speeded up a blues, and a radio went into a pocket.",
+ "arc": "Two disc formats, a layered tape, a broken amplifier, a pocket radio and a film: in nine years the album, the single and the portable listener took shape.",
+ "cover_image": {
+  "image": "edition-03.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 03: a large long playing disc overlapped by a smaller seven inch disc, with a small red pocket radio at the lower right and the years 1948 and 1957 at the corners.",
+  "caption": "A twelve inch LP, a seven inch 45 and a pocket radio, 1948 to 1957.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-002",
+   "title": "Les Paul and the multitrack studio",
+   "year": "1948 to 1957",
+   "country": "United States",
+   "image": "mus-002.svg",
+   "kind": "Original diagram",
+   "verb": "Building in layers",
+   "alt": "Diagram of eight tape tracks drawn as horizontal lanes, seven partly filled and one empty, with a vertical playback head across them. Beneath it: eight tracks on one inch tape, $10,000, around 1955.",
+   "caption": "Each lane is a layer. Sel-Sync let a new layer be recorded while the earlier ones were heard through the same head.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Les Paul wanted to play along with himself. For that he needed a tape machine nobody sold, and a manufacturer willing to build one.",
+   "people": [
+    "Les Paul",
+    "Mary Ford",
+    "Ross Snyder",
+    "Mort Fujii"
+   ],
+   "topics": [
+    "multitrack",
+    "overdubbing",
+    "Ampex",
+    "Sel-Sync",
+    "tape"
+   ],
+   "sections": [
+    [
+     "The garage and the first layers",
+     "The Rock and Roll Hall of Fame says Paul built a recording studio in his Los Angeles garage in 1946 and began developing close miking, echo delay and multiple tracking. In 1948 he released his first multitrack recordings, Lover and Brazil. After he married Colleen Summers, who took the name Mary Ford, her multitracked vocals over his layered instruments became the duo’s formula for hit records, among them the 1953 number one Vaya con Dios."
+    ],
+    [
+     "A machine for one customer",
+     "Paul told Mix magazine that Ampex in San Francisco “called a big meeting and they said they could do it”. He recalls the work starting in 1953 and taking about two years. The Hall of Fame says he designed an eight track recorder in 1952 that Ampex marketed. Those two dates do not agree, and neither source gives a delivery date. Mix places the first machine around 1955 through its price comparison. It was a one inch eight track sold to Paul for $10,000, which the magazine says could have bought two nice homes then."
+    ],
+    [
+     "What Sel-Sync did",
+     "Ross Snyder, Ampex’s manager of special products from 1952 to 1960, told Mix that he developed the Sel-Sync idea and credited the company’s engineers, especially Mort Fujii. Sel-Sync let a record head double as a playback head, so a performer could hear earlier tracks in sync while recording a new one, and it needed a separate erase head so earlier material survived. Snyder said the idea at first “did not look to me as though it were possible”. The first machine arrived running at the wrong tape speed because Ampex had not removed an instrumentation capstan, and it was flown back to be corrected."
+    ],
+    [
+     "The editorial reading",
+     "The story is usually told as one inventor’s genius. The documents point to a decisive step on the manufacturer’s side. Snyder says Ampex saw little importance in the feature, expected a small market and was told by its attorney that the concept was probably not patentable. A company agreed to build something for one customer, and that niche became the way records were made. Once a performance can be built in layers, a recording stops being a document of an event and becomes a constructed object. That conclusion is ours. The sources document the machine and its price, not the wider history of studio practice."
+    ]
+   ],
+   "limit": "The supplied date label, 1948 to 1957, is kept. The sources opened place the first Sel-Sync machine around 1955 and support no event in 1957. The Hall of Fame (1952) and Paul’s own recollection in Mix (work starting in 1953) differ. Mix gives Paul’s recollections, which Snyder confirms in part. It names no delivery date. “First multitrack recordings” in this case means Paul’s own, as the Hall of Fame words it.",
+   "sources": [
+    [
+     "Mix · Ampex Sel-Sync, 1955",
+     "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+    ],
+    [
+     "Rock and Roll Hall of Fame · Les Paul, 1988 induction",
+     "https://rockhall.com/wp-content/uploads/2024/03/Les_Paul_1988.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-023",
+   "title": "Columbia introduces the long-playing record",
+   "year": "1948",
+   "country": "United States",
+   "image": "mus-023.svg",
+   "kind": "Original diagram",
+   "verb": "Making room",
+   "alt": "A large record disc beside the figures 33 and one third rpm and 23 minutes a side, with a note: Waldorf Astoria, June 1948.",
+   "caption": "The speed, the playing time per side and the venue of the announcement.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In June 1948 Columbia showed a record that its own catalogue said held about six times as much music as the shellac discs it replaced.",
+   "people": [
+    "Edward Wallerstein",
+    "Peter Goldmark",
+    "Bill Bachman",
+    "Nathan Milstein"
+   ],
+   "topics": [
+    "LP",
+    "album",
+    "33 rpm",
+    "Columbia Records",
+    "microgroove"
+   ],
+   "sections": [
+    [
+     "The announcement",
+     "The Library of Congress says Columbia’s president Edward Wallerstein announced the long playing record at a press conference at the Waldorf Astoria in New York on 21 June 1948. Some readers of its blog cite 1948 trade papers for 18 June instead, so the date is not fully settled. The disc ran at 33⅓ rpm and held about 23 minutes a side."
+    ],
+    [
+     "The long road to the groove",
+     "Peter Goldmark oversaw the project, and the engineer and research director Bill Bachman is credited with bringing it to fruition. The microgroove was perfected in the summer of 1947. The post notes that some parts of the LP, including vinyl and the speed of 33⅓, had existed as early as the 1920s, and that Wallerstein had closed down a failed long playing disc at RCA Victor in the early 1930s. The 1949 Columbia catalogue said a twelve inch record could play “up to 45 minutes of music”, approximately six times as much as conventional shellac records. That is a manufacturer’s claim."
+    ],
+    [
+     "The first record",
+     "The Library of Congress identifies Columbia ML 4001 as the first long playing record: Mendelssohn’s Violin Concerto in E minor, with Nathan Milstein as soloist, the New York Philharmonic and Bruno Walter. One commenter argues that ML 4002 came first, but the post and two books it cites support ML 4001."
+    ],
+    [
+     "The editorial reading",
+     "Playing time is a creative constraint. When a side lasted a few minutes, a symphony had to be broken into pieces. When it lasted about twenty three, a piece could be heard whole, and a collection of songs could be sequenced as a unit. The opened source does not discuss the later growth of the album as an art form, so that step is our interpretation."
+    ]
+   ],
+   "limit": "The Library of Congress blog gives 21 June 1948 and records a dispute over 18 June. “About 23 minutes” is its figure, and other accounts differ slightly. The six times figure is from Columbia’s own catalogue. No sales figures are used. This case rests on one institutional source and one dispute among readers; it does not describe the album era.",
+   "sources": [
+    [
+     "Library of Congress · Inside the archival box: the first long playing disc",
+     "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-024",
+   "title": "RCA introduces the 45 rpm single",
+   "year": "1949",
+   "country": "United States",
+   "image": "mus-024.svg",
+   "kind": "Original diagram",
+   "verb": "Answering the LP",
+   "alt": "Two record discs drawn to the same scale: a large twelve inch disc marked 33 and one third rpm beside a smaller seven inch disc marked 45, with a larger centre hole.",
+   "caption": "The two formats drawn to the same scale. The 45’s one and a half inch centre hole is a documented feature.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Within a year of Columbia’s LP, RCA Victor answered with a seven inch disc that played at 45 rpm.",
+   "people": [
+    "RCA Victor",
+    "Columbia Records"
+   ],
+   "topics": [
+    "45 rpm",
+    "single",
+    "jukebox",
+    "format war",
+    "RCA Victor"
+   ],
+   "sections": [
+    [
+     "A smaller disc",
+     "CBS News’s Almanac says RCA Victor unveiled the 45 rpm record on 10 January 1949. It measured seven inches across with a one and a half inch centre hole and played at 45 rpm. RCA promoted it as having better fidelity and clarity than the 78. Rolling Stone describes it as smaller than the 78s then in fashion, holding only a few minutes a side. The Smithsonian dates the introduction of RCA Victor’s 45 rpm records, and a turntable attachment to play them, to 1949."
+    ],
+    [
+     "A war of speeds",
+     "Columbia was promoting its own 33⅓ rpm record. CBS quotes a Columbia chairman saying, “We are unable to fathom the purpose of the records revolving at 45 RPM.” The quote shows how RCA’s answer looked to its rival."
+    ],
+    [
+     "Which date?",
+     "Sources disagree about the launch. CBS gives 10 January 1949 for the unveiling and says nothing about a sale date. Rolling Stone says RCA became the first label to roll out 45s on 15 March 1949. Popular accounts also give 31 March. None of the pages opened for this case confirms that day."
+    ],
+    [
+     "The editorial reading",
+     "The war ended in a split. The LP became the album’s format, and the small, cheap 45 became the standard for Top 40 hits and the jukebox, as CBS puts it. Rolling Stone adds that some classic songs were issued only as singles, unattached to albums. We read this as the moment the single became a format of its own rather than a short piece of a longer record. The sources describe the formats and the outcome; the broader claim is our interpretation."
+    ]
+   ],
+   "limit": "The launch date is unresolved between 10 January (unveiling), 15 March (rollout) and 31 March, which the opened pages do not confirm. No sales figure is given by CBS or Rolling Stone, so none is used. Popular accounts of album boxes of 45s, hub compatibility and peak annual sales were not confirmed in the sources opened and are not used.",
+   "sources": [
+    [
+     "CBS News · Almanac: the 45 RPM record",
+     "https://www.cbsnews.com/news/almanac-the-45-rpm-record"
+    ],
+    [
+     "Rolling Stone · How the 45 RPM single changed music forever",
+     "https://www.rollingstone.com/music/music-features/45-vinyl-singles-history-806441/"
+    ],
+    [
+     "Smithsonian National Museum of American History · RCA Victor 45 rpm turntable",
+     "https://si.edu/es/object/rca-victor-cp-5203-turntable:nmah_706086"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-025",
+   "title": "Sam Phillips and Rocket 88",
+   "year": "1951",
+   "country": "United States",
+   "image": "mus-025.svg",
+   "kind": "Original illustration",
+   "verb": "Keeping the fuzz",
+   "alt": "Illustration of a guitar amplifier whose speaker cone has been stuffed with a wad of paper, beneath a wave that starts as a smooth curve and becomes flattened and clipped.",
+   "caption": "A smooth wave becomes a clipped one. The studio story says paper stuffed into a damaged cone made the sound.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A guitar amplifier damaged on the way to Memphis gave a record its sound, if the story the studio tells is right.",
+   "people": [
+    "Sam Phillips",
+    "Ike Turner",
+    "Jackie Brenston",
+    "Willie Kizart"
+   ],
+   "topics": [
+    "rock and roll",
+    "distortion",
+    "Chess Records",
+    "Memphis",
+    "amplifier"
+   ],
+   "sections": [
+    [
+     "A band from Clarksdale",
+     "Sound on Sound says Jackie Brenston sang and played tenor saxophone in a band led by the pianist Ike Turner. They travelled from Clarksdale, Mississippi, to Memphis to record at Sam Phillips’s studio. Britannica says it was Phillips’s Memphis Recording Service and that the record came out on Chess."
+    ],
+    [
+     "The amplifier",
+     "Sound on Sound tells it this way: guitarist Willie Kizart’s amplifier fell off the roof of the band’s car on the way and ruined the speaker cone. Phillips stuffed paper into the cone and chose to amplify the distortion rather than hide it. The page gives only this version, and the legend is the kind that gets retold with variations. Other tellings exist but were not opened here."
+    ],
+    [
+     "Whose record was it?",
+     "Britannica says Rocket 88 was credited to the saxophonist Jackie Brenston, who sang the lead vocal, and the Delta Cats. Turner’s own group is not the credited act. The record was a number one rhythm and blues hit in 1951, and Sound on Sound says it topped the R&B charts for Chess in June 1951 and gave Phillips his first big hit."
+    ],
+    [
+     "The editorial reading",
+     "Phillips himself hedged on the claim that this was the first rock and roll record. Sound on Sound quotes him saying he could not truly judge what the first one was, but that in his sense of the term it really was. We follow that caution. The documented turning point is a studio choice to treat damage as a sound, and a label credit that shows how a band’s name could be separated from its leader. The wider debate belongs to genre history, not to this evidence."
+    ]
+   ],
+   "limit": "Neither source gives an exact recording date or a sales figure. The amplifier story is one account, from Sound on Sound; the opened pages do not confirm how it was repaired or whether paper was the fix. Britannica does not cover the amplifier or the first rock and roll debate. The R&B chart claim is as stated by both sources, without a chart date or number of weeks.",
+   "sources": [
+    [
+     "Sound on Sound · Sam Phillips and Sun Records",
+     "https://www.soundonsound.com/people/sam-phillips-sun-records"
+    ],
+    [
+     "Britannica · Rocket 88",
+     "https://britannica.com/topic/Rocket-88"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-026",
+   "title": "Elvis Presley records at Sun",
+   "year": "1954",
+   "country": "United States",
+   "image": "mus-026.svg",
+   "kind": "Illustrative reconstruction",
+   "verb": "Speeding up",
+   "alt": "Illustration of a 1954 studio session: three silhouettes in a pool of light around one microphone, a double bass on the left, a singer with a guitar in the middle and a second guitarist on the right.",
+   "caption": "An artist’s impression of a small studio session. It does not depict any real person’s likeness.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "During a break in a rehearsal session, a young singer started playing a blues song fast, and the man running the studio asked them to do it again.",
+   "people": [
+    "Elvis Presley",
+    "Scotty Moore",
+    "Bill Black",
+    "Sam Phillips",
+    "Dewey Phillips",
+    "Arthur Crudup"
+   ],
+   "topics": [
+    "rock and roll",
+    "Sun Records",
+    "Memphis",
+    "local radio",
+    "rockabilly"
+   ],
+   "sections": [
+    [
+     "The break",
+     "Sun Records says Elvis Presley, the guitarist Scotty Moore and the bassist Bill Black rehearsed on 4 July 1954 and went to the studio the next night. During a break Presley began “goofing around” with That’s All Right, a song that the Delta blues singer Arthur “Big Boy” Crudup had written and first recorded in 1946. The other two joined in. Sam Phillips, who was running the session, encouraged them to record a serious version. Sound on Sound says Phillips noticed it straight away when Presley started it on rhythm guitar, and that it “opened a whole new door”."
+    ],
+    [
+     "Local radio",
+     "Sun says Phillips took the recording to the Memphis disc jockey Dewey Phillips, who played it on WHBQ on 8 July. The response was large, and Presley was interviewed at the station that night. Some accounts give 7 July. Sun released the single on 19 July 1954. Its B-side was Blue Moon of Kentucky, a speeded up version of a Bill Monroe bluegrass song that, Sun says, began when the bassist Bill Black started fooling around with it. Both sides were reworkings. Sun says the record became a local hit in Arkansas, Mississippi and New Orleans."
+    ],
+    [
+     "What Presley said",
+     "Sun quotes him: “I never sang like that in my life, until I made that first record.” The remark is retrospective, and we cannot test it. It does match the pattern the session documents, in which a sound found in a break was kept because someone in the room recognised it."
+    ],
+    [
+     "The editorial reading",
+     "Local radio and a second take mattered more than national reach at first. A hometown disc jockey and a producer who asked for another attempt did what a national campaign could not have done. Whether this was the first rock and roll record is argued over by critics, and the pages opened here do not settle it. We note the label and leave it open."
+    ]
+   ],
+   "limit": "Dewey Phillips’s first airplay is dated 8 July by Sun and 7 July in some accounts. Sun makes no sales or chart claim, so none is used, and figures sometimes quoted for copies sold and a Memphis chart position were not confirmed. The count of Presley’s earlier visits to the studio is disputed between accounts and is not stated. Sun is the label’s own history.",
+   "sources": [
+    [
+     "Sun Records · On this day in 1954, That’s All Right was released",
+     "https://sunrecords.com/on-this-day-in-1954-elvis-presleys-first-single-thats-all-right-was-released-by-sun-records/"
+    ],
+    [
+     "Sound on Sound · Sam Phillips and Sun Records",
+     "https://www.soundonsound.com/people/sam-phillips-sun-records"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-027",
+   "title": "Regency TR-1 transistor radio",
+   "year": "1954",
+   "country": "United States",
+   "image": "mus-027.svg",
+   "kind": "Original illustration",
+   "verb": "Pocketing the radio",
+   "alt": "Illustration of a red pocket transistor radio with a round dial and a speaker grille. Beside it: $49.95 launch price, four transistors, and more than 100,000 sold in a year.",
+   "caption": "The figures are as reported: a price from an advertisement, four transistors, and more than 100,000 sold in the first year.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A radio small enough for a pocket went on sale in two American cities in November 1954. A review judged its music reproduction poor, and people bought it anyway.",
+   "people": [
+    "Texas Instruments",
+    "Industrial Development Engineering Associates",
+    "Pat Haggerty"
+   ],
+   "topics": [
+    "transistor radio",
+    "portable music",
+    "Sony",
+    "consumer electronics"
+   ],
+   "sections": [
+    [
+     "A partnership",
+     "The IEEE Spectrum history says Texas Instruments announced the radio on 18 October 1954 and that it went on sale in select New York and Los Angeles outlets on 1 November. Texas Instruments supplied the components. Industrial Development Engineering Associates, an Indianapolis firm, manufactured it under the Regency brand. The Smithsonian dates the planning with Texas Instruments to 1951, with work in earnest from the spring of 1954."
+    ],
+    [
+     "What it was",
+     "It used four germanium transistors in a superheterodyne circuit, down from eight in the prototype, and the sound was a trade off. Its price was $49.95 according to an advertisement shown in the article, against a target of $50. The Smithsonian says it cost about $50. The Computer History Museum says it introduced the word “transistor” to the public."
+    ],
+    [
+     "What reviewers and buyers did",
+     "Consumer Reports found the reproduction of music unsatisfactory in April 1955 and recommended waiting for refinement. IEEE Spectrum says more than 100,000 were sold in the first year, and the Computer History Museum says it sold over 100,000. The article adds that the radio was never very profitable. Raytheon’s six transistor table radio followed in February 1955 at $79.95, and the Tokyo firm later named Sony released the TR-55 in August 1955."
+    ],
+    [
+     "The editorial reading",
+     "A product that a review judged unsatisfactory at reproducing music still sold in the tens of thousands. Convenience outweighed fidelity. That suggests portable listening was valued before it was good. This is our reading. Popular accounts link the radio to teenage listeners, but none of the opened sources discusses young listeners, so that connection is not asserted."
+    ]
+   ],
+   "limit": "The $49.95 price comes from an advertisement caption in IEEE Spectrum; the Smithsonian says “about $50”. The Computer History Museum and IEEE Spectrum give more than 100,000 sold, and a larger total sometimes quoted for all production was not confirmed. No source opened ties the radio to teenage audiences. The Smithsonian and IEEE Spectrum differ in naming the manufacturer, giving Idea Incorporated and Industrial Development Engineering Associates for the same Indianapolis firm.",
+   "sources": [
+    [
+     "IEEE Spectrum · The transistor radio",
+     "https://spectrum.ieee.org/amp/transistor-radio-invented-2669278796"
+    ],
+    [
+     "Smithsonian National Museum of American History · Regency Model TR-1",
+     "https://www.si.edu/object/nmah_713528"
+    ],
+    [
+     "Computer History Museum · Regency Model TR-1, 1954",
+     "https://www.computerhistory.org/revolution/artifact/273/1373"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-028",
+   "title": "Rock Around the Clock reaches number one",
+   "year": "1955",
+   "country": "United States",
+   "image": "mus-028.svg",
+   "kind": "Original illustration",
+   "verb": "Borrowing a film",
+   "alt": "Illustration of a film strip tilted across the frame with a play symbol in its first frame, a small record labelled 1954 B-side above it, and a large figure 1 with the words in 1955 below.",
+   "caption": "A B-side of 1954 and a number one of 1955, with a film between them.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A B-side that sold respectably became a chart topper only after a film put it under its opening credits.",
+   "people": [
+    "Bill Haley",
+    "Milt Gabler",
+    "Richard Brooks",
+    "Sonny Dae"
+   ],
+   "topics": [
+    "rock and roll",
+    "film soundtrack",
+    "Blackboard Jungle",
+    "Decca Records",
+    "B-side"
+   ],
+   "sections": [
+    [
+     "A rushed session",
+     "Bill Haley and His Comets recorded Rock Around the Clock at the Pythian Temple studio in New York on 12 April 1954. NPR says the session was rushed, after a ferry had stuck on a sandbar, and that Decca’s producer Milt Gabler had them record Thirteen Women first. A version by Sonny Dae had been released earlier and, NPR says, sank. Haley’s record came out that May as the B-side of Thirteen Women."
+    ],
+    [
+     "Respectable, not a hit",
+     "NPR says the single sold about 75,000 copies, which it calls respectable but not a hit. Britannica says it sold disappointingly in 1954. It was only in 1955, as part of the Blackboard Jungle soundtrack, that it took off. NPR says the film’s director Richard Brooks chose it for its “wild, loud energy”, that it played under the opening credits, and that within two months of the film’s release it had sold over a million copies."
+    ],
+    [
+     "On the charts",
+     "uDiscoverMusic says the record entered the American survey in May and spent eight weeks at number one, and calls it “widely hailed as the first chart-topper of the rock’n’roll era”. In Britain it entered the chart on 7 January 1955, peaked at number 17, and after a Brunswick re-release spent three weeks at number one in November and December. It charted again later in 1956, 1968 and 1974."
+    ],
+    [
+     "The editorial reading",
+     "A film decided a record’s fate. The same song, with the same sound, went from a disappointing B-side to number one once it was heard at the start of a film about young people. That suggests an audience can be assembled by a picture as well as a broadcast. Britannica describes the song as “often credited with igniting the rock and roll revolution”, and does not call it the first rock and roll record. We treat the label as contested."
+    ]
+   ],
+   "limit": "Sales figures are from NPR and are not audited: about 75,000 for the first release and over a million within two months of the film. No figure for all versions is used. The exact date it reached number one was not confirmed on the pages opened, and the chart is not named by uDiscoverMusic. Popular accounts of how many times the film used the song were not confirmed.",
+   "sources": [
+    [
+     "NPR · Rock Around the Clock",
+     "https://www.npr.org/2000/07/01/1076106/rock-around-the-clock"
+    ],
+    [
+     "uDiscoverMusic · Bill Haley starts rock’s clock ticking",
+     "https://www.udiscovermusic.com/stories/bill-haley-starts-rock-clock-ticking"
+    ],
+    [
+     "Britannica · Rock Around the Clock",
+     "https://www.britannica.com/topic/Rock-Around-the-Clock"
+    ]
+   ]
+  }
+ ]
+}

@@ -34,7 +34,9 @@ editions = [json.loads((ROOT / f'content/edition-{n}.json').read_text(encoding='
 cases = [c for ed in editions for c in ed['cases']]
 ed_of = {c['id']: ed['number'] for ed in editions for c in ed['cases']}
 year = lambda c: int(re.search(r'\d{4}', c['year'])[0])
-chron = lambda cs: sorted(cs, key=lambda c: (year(c), c['id']))
+span = lambda c: [int(y) for y in re.findall(r'\d{4}', c['year'])]
+# Documented rule: start year, then end year of the displayed range, then case ID.
+chron = lambda cs: sorted(cs, key=lambda c: (span(c)[0], max(span(c)), c['id']))
 expected = {'index.html', 'editions/index.html', 'the-index/index.html'}
 expected |= {f'edition-{ed["number"]}/index.html' for ed in editions} | {f'{c["id"].lower()}/index.html' for c in cases}
 failures = []

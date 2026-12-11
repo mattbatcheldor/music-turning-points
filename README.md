@@ -28,3 +28,7 @@ content/release.json keeps two lists. `review` editions appear in preview builds
 ## Edition 02 and later provenance
 
 Edition 02 uses original diagrams drawn in code with AI assistance (tools/art/diagrams.py). They use no photograph, sleeve, screenshot or third party image. content/assets.json records creator, licence basis, attribution, modifications and AI status for every image.
+
+## Ordering
+
+Cases are ordered by the start year of their displayed date label, then the end year, then the case ID. Labels such as "mid 1980s" or "1948 to 1957" are shown exactly as supplied. No exact date is invented.

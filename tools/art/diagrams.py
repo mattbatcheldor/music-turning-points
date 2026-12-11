@@ -238,8 +238,138 @@ def edition02_cover():
     return frame('From horn to microphone', 'Acoustic horn on the left, a microphone on the right, a sound wave growing between them.', b)
 
 
+
+# ---------------------------------------------------------------- Edition 03
+INKB = '#0b070d'
+
+
+def disc(cx, cy, r, grooves=5, label=None, hole=4, fill=INKB):
+    d = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" stroke="{COPPER}" stroke-width="3"/>'
+    for i in range(grooves):
+        gr = r * (0.94 - i * (0.5 / max(grooves, 1)))
+        d += f'<circle cx="{cx}" cy="{cy}" r="{gr:.1f}" fill="none" stroke="#3b2a3f" stroke-width="2"/>'
+    if label:
+        d += f'<circle cx="{cx}" cy="{cy}" r="{label}" fill="{COPPER}"/>'
+    d += f'<circle cx="{cx}" cy="{cy}" r="{hole}" fill="{INKB}"/>'
+    return d
+
+
+def mus002():
+    b = ''
+    for i in range(8):
+        y = 48 + i * 36
+        b += f'<rect x="40" y="{y}" width="670" height="26" rx="3" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/>'
+        w = 120 + (i * 83) % 300 if i < 7 else 0
+        if i < 7:
+            b += f'<rect x="40" y="{y}" width="{min(w + 150, 430)}" height="26" rx="3" fill="{COPPER}" fill-opacity="{0.9 - i * 0.07:.2f}"/>'
+    b += f'<rect x="44" y="{48 + 7 * 36}" width="0" height="26"/>'
+    b += f'<line x1="470" y1="30" x2="470" y2="336" stroke="{GOLD}" stroke-width="5"/>'
+    b += f'<circle cx="470" cy="{48 + 7 * 36 + 13}" r="12" fill="{GOLD}"/>'
+    b += t(40, 400, '8', 80, GOLD, font=SERIF, style='italic') + t(110, 400, 'tracks on one inch tape', 27, PAPER)
+    b += t(40, 452, '$10,000', 46, PAPER, font=SERIF) + t(300, 452, 'around 1955', 27, MUTED)
+    return frame('Layered recording', 'Eight tape tracks, built up in layers.', b)
+
+
+def mus023():
+    b = disc(190, 250, 165, 9, 52, 6)
+    b += t(400, 150, '33\u2153', 120, GOLD, font=SERIF, style='italic') + t(400, 196, 'rpm', 30, PAPER)
+    b += t(400, 310, '23', 96, GOLD, font=SERIF, style='italic') + t(400, 356, 'minutes a side', 30, PAPER)
+    b += t(400, 432, 'Waldorf Astoria, June 1948', 25, MUTED)
+    return frame('The long playing record', 'A twelve inch disc with speed and playing time.', b)
+
+
+def mus024():
+    k = 165 / 6   # pixels per inch: 12 in disc has radius 6 in
+    b = disc(200, 240, 6 * k, 8, 30, 5)
+    b += disc(555, 240, 3.5 * k, 5, 22, 0) + f'<circle cx="555" cy="240" r="{0.75 * k:.1f}" fill="{INK}" stroke="{GOLD}" stroke-width="3"/>'
+    b += t(200, 468, '12 inch, 33\u2153', 30, PAPER, 'middle') + t(555, 468, '7 inch, 45', 30, PAPER, 'middle')
+    return frame('The 45 beside the LP, drawn to scale', 'A seven inch disc beside a twelve inch disc.', b)
+
+
+def mus025():
+    b = ''
+    pts = []
+    for i in range(0, 671, 5):
+        v = 52 * math.sin(i / 21)
+        v = max(-30, min(30, v * 1.0)) if i > 335 else v * (0.55 + i / 700)
+        pts.append(f'{40 + i},{92 + v:.1f}')
+    b += f'<polyline points="{" ".join(pts)}" fill="none" stroke="{GOLD}" stroke-width="5" stroke-linejoin="round"/>'
+    b += f'<rect x="215" y="170" width="320" height="285" rx="14" fill="#2a1d2c" stroke="{COPPER}" stroke-width="4"/>'
+    for y in range(190, 440, 22):
+        b += f'<line x1="232" y1="{y}" x2="518" y2="{y}" stroke="#3a2a3d" stroke-width="2"/>'
+    b += f'<circle cx="375" cy="318" r="104" fill="{INKB}" stroke="{COPPER}" stroke-width="5"/>'
+    for r in (88, 72, 56, 40):
+        b += f'<circle cx="375" cy="318" r="{r}" fill="none" stroke="#3f2d42" stroke-width="3"/>'
+    b += '<path d="M 330 262 L 372 300 L 360 330 L 396 352 L 380 392 L 340 366 L 322 326 Z" fill="#faf0dd" fill-opacity=".92" stroke="#c8b8b8" stroke-width="2"/>'
+    b += f'<path d="M 300 272 L 322 300 M 438 284 L 410 306 M 430 372 L 400 352" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/>'
+    return frame('A damaged amplifier, illustrated', 'A guitar amplifier with a stuffed speaker cone and a distorted wave above it.', b)
+
+
+def figure(cx, base, h, w, hat=False):
+    top = base - h
+    d = f'<path d="M {cx - w} {base} L {cx - w * .7} {top + h * .3} Q {cx} {top + h * .2} {cx + w * .7} {top + h * .3} L {cx + w} {base} Z" fill="{INKB}"/>'
+    d += f'<circle cx="{cx}" cy="{top + h * .13}" r="{h * .085:.1f}" fill="{INKB}"/>'
+    if hat:
+        d += f'<path d="M {cx - h * .09:.0f} {top + h * .09:.0f} Q {cx} {top - h * .04:.0f} {cx + h * .09:.0f} {top + h * .09:.0f} Z" fill="{INKB}"/>'
+    return d
+
+
+def mus026():
+    b = '<defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ba82" stop-opacity=".3"/><stop offset="1" stop-color="#f3ba82" stop-opacity=".03"/></linearGradient></defs>'
+    b += '<polygon points="290,0 460,0 650,500 100,500" fill="url(#beam)"/>'
+    b += f'<rect x="0" y="448" width="750" height="52" fill="#120c16"/><line x1="0" y1="448" x2="750" y2="448" stroke="{LINE}" stroke-width="2"/>'
+    # upright bass player (left), singer with guitar (centre), guitarist (right)
+    b += figure(190, 448, 250, 42)
+    b += f'<ellipse cx="236" cy="372" rx="34" ry="52" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/><line x1="236" y1="320" x2="244" y2="196" stroke="{COPPER}" stroke-width="6"/>'
+    b += figure(375, 448, 275, 46, hat=False)
+    b += f'<ellipse cx="408" cy="330" rx="28" ry="22" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/><line x1="428" y1="322" x2="480" y2="290" stroke="{COPPER}" stroke-width="6"/>'
+    b += figure(560, 448, 262, 44)
+    b += f'<rect x="522" y="318" width="64" height="24" rx="10" fill="#3a2418" stroke="{COPPER}" stroke-width="3" transform="rotate(-18 554 330)"/>'
+    b += f'<line x1="375" y1="300" x2="375" y2="448" stroke="{COPPER}" stroke-width="4"/><circle cx="375" cy="284" r="14" fill="{GOLD}"/>'
+    return frame('A 1954 studio session, illustrated', 'Three silhouettes around a single microphone.', b)
+
+
+def mus027():
+    b = f'<rect x="90" y="60" width="230" height="380" rx="34" fill="#a8392f" stroke="{GOLD}" stroke-width="4"/>'
+    b += f'<circle cx="205" cy="165" r="60" fill="#7e2a22" stroke="#e9c9a0" stroke-width="4"/>'
+    for r in (46, 32, 18):
+        b += f'<circle cx="205" cy="165" r="{r}" fill="none" stroke="#e9c9a0" stroke-width="2" stroke-opacity=".6"/>'
+    for y in range(262, 410, 18):
+        b += f'<line x1="124" y1="{y}" x2="286" y2="{y}" stroke="#e9c9a0" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>'
+    b += f'<circle cx="150" cy="104" r="12" fill="#e9c9a0"/><circle cx="260" cy="104" r="8" fill="#e9c9a0"/>'
+    b += t(400, 170, '$49.95', 96, GOLD, font=SERIF, style='italic') + t(400, 214, 'launch price', 28, PAPER)
+    b += t(400, 320, '4', 90, GOLD, font=SERIF, style='italic') + t(470, 320, 'transistors', 30, PAPER)
+    b += t(400, 420, '100,000+ in a year', 30, PAPER)
+    return frame('The Regency TR-1, illustrated', 'A pocket radio with price and transistor count.', b)
+
+
+def mus028():
+    b = f'<g transform="rotate(-8 375 250)"><rect x="20" y="150" width="710" height="200" fill="{INKB}" stroke="{COPPER}" stroke-width="3"/>'
+    for x in range(34, 720, 34):
+        b += f'<rect x="{x}" y="160" width="16" height="22" rx="3" fill="{PANEL}"/><rect x="{x}" y="318" width="16" height="22" rx="3" fill="{PANEL}"/>'
+    for i, x in enumerate((60, 270, 480)):
+        b += f'<rect x="{x}" y="196" width="190" height="108" fill="#2a1d2c" stroke="{LINE}" stroke-width="2"/>'
+    b += f'<polygon points="125,224 125,276 170,250" fill="{GOLD}"/></g>'
+    b += disc(110, 90, 56, 3, 18, 3)
+    b += t(190, 78, '1954', 40, GOLD, font=SERIF, style='italic') + t(190, 112, 'B-side', 28, PAPER)
+    b += t(600, 460, '1', 130, GOLD, 'end', SERIF, style='italic') + t(690, 460, 'in 1955', 30, PAPER, 'end')
+    return frame('From B-side to number one', 'A record, a film strip and a number one.', b)
+
+
+def edition03_cover():
+    b = disc(250, 290, 205, 10, 66, 6) + disc(520, 200, 118, 6, 40, 4) + f'<circle cx="520" cy="200" r="19" fill="{INK}" stroke="{GOLD}" stroke-width="3"/>'
+    b += f'<rect x="590" y="262" width="110" height="190" rx="24" fill="#a8392f" stroke="{GOLD}" stroke-width="3"/>'
+    b += f'<circle cx="645" cy="320" r="34" fill="#7e2a22" stroke="#e9c9a0" stroke-width="3"/>'
+    for y in range(378, 440, 14):
+        b += f'<line x1="610" y1="{y}" x2="680" y2="{y}" stroke="#e9c9a0" stroke-width="4" stroke-linecap="round" stroke-opacity=".75"/>'
+    b += t(40, 478, '1948', 56, GOLD, font=SERIF, style='italic') + t(710, 56, '1957', 56, GOLD, 'end', SERIF, style='italic')
+    return frame('Formats and sounds, 1948 to 1957', 'A long playing disc, a 45, and a pocket radio.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
-                       'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover}}
+                       'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
+        'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
+                       'mus-027': mus027, 'mus-028': mus028, 'edition-03': edition03_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])
