@@ -1,0 +1,17 @@
+name: Review Edition 01
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p delivery && python build.py --preview --out delivery/review --offline delivery/Music-Turning-Points-Edition-01.html
+      - run: python -m pip install playwright==1.56.0
+      - run: python tools/check_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edition-01-review
+          path: delivery/
