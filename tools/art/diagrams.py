@@ -1215,6 +1215,94 @@ def edition08_cover():
     return frame('Downloads to streaming, 2001 to 2008', 'A portable player at left, a cloud shape above a row of sound bars at right.', b)
 
 
+# ---------------------------------------------------------------- Edition 09
+def mus081():
+    b = f'<line x1="60" y1="170" x2="690" y2="170" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/><line x1="60" y1="170" x2="640" y2="170" stroke="{COPPER}" stroke-width="6" stroke-linecap="round"/>'
+    b += f'<circle cx="60" cy="170" r="16" fill="{GOLD}"/><circle cx="640" cy="170" r="16" fill="{GOLD}"/>'
+    b += t(60, 120, '15 July 2012', 29, PAPER) + t(640, 120, '21 December 2012', 29, PAPER, 'end') + t(60, 228, 'first posted', 23, MUTED) + t(640, 228, 'one billion views', 23, MUTED, 'end')
+    b += t(375, 318, 'Less than six months', 38, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 372, 'YouTube calls it the first music video to reach a billion', 23, PAPER, 'middle')
+    b += t(375, 420, 'Over 4.4 billion views by July 2022, YouTube says', 25, PAPER, 'middle')
+    b += t(375, 464, 'The counts are YouTube’s own', 22, MUTED, 'middle')
+    return frame('A billion views', 'A line from 15 July 2012 to 21 December 2012, the date Gangnam Style reached one billion views.', b)
+
+
+def mus082():
+    b = _tiles([('Released', '13 Dec', '2013, midnight'), ('Songs', '14', 'new, per Apple'), ('Videos', '17', 'per Apple'), ('Three days', '828,773', 'iTunes, worldwide')], size=36, label=22, sub=19)
+    b += t(375, 372, 'Sold only on iTunes at first', 31, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 418, 'NPR says over 617,000 in three days; Apple gives 617,213', 22, GOLD, 'middle')
+    b += t(375, 450, 'as US first week sales. The periods are described differently.', 22, GOLD, 'middle')
+    return frame('A surprise album in numbers', 'Four tiles: released 13 December 2013, 14 songs, 17 videos and 828,773 albums sold in three days.', b)
+
+
+def mus083():
+    b = _steps('', [('2014', 'music leaves', 'Spotify'), ('7 Nov 2014', 'Swift explains', '“a grand experiment”'), ('9 June 2017', 'catalogue', 'returns')], y=110, h=180, size=26, sub=22)
+    b += t(375, 362, 'Reason given for the return: sales milestones', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, '1989 over 10 million; a 100 million song award', 24, PAPER, 'middle')
+    b += t(375, 452, 'No licensing terms are stated', 22, MUTED, 'middle')
+    return frame('Out and back again', 'Three steps: music leaves Spotify in 2014, Swift explains in an interview on 7 November 2014, and the catalogue returns on 9 June 2017.', b)
+
+
+def mus084():
+    b = _tiles([('Price', '$9.99', 'a month, US'), ('Free trial', '3 months', 'from 30 June'), ('Family', '$14.99', 'up to six people'), ('Radio', 'Beats 1', '24 hours a day')], size=34, label=22, sub=19)
+    b += t(375, 372, 'Announced 8 June 2015, live on 30 June', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'On iPhone, iPad, Mac and PC; Android came later', 24, PAPER, 'middle')
+    b += t(375, 462, 'Apple’s own press release', 22, MUTED, 'middle')
+    return frame('Apple Music at launch', 'Four tiles: 9.99 dollars a month, a three month free trial, a 14.99 dollar family plan and the radio station Beats 1.', b)
+
+
+def mus085():
+    b = t(375, 56, '30 March 2015, press conference', 28, PAPER, 'middle', SERIF, style='italic')
+    names = ['Usher', 'Rihanna', 'Nicki Minaj', 'Madonna', 'Kanye West', 'Daft Punk', 'Beyoncé', 'Jack White']
+    for i, n in enumerate(names):
+        x = 20 + (i % 4) * 183; y = 100 + (i // 4) * 70
+        b += box(x, y, 168, 54, PANEL, LINE) + t(x + 84, y + 35, n, 22, PAPER, 'middle')
+    b += t(375, 290, 'Named as co owners, with Jay-Z', 28, GOLD, 'middle')
+    b += t(375, 346, 'Exclusives included Lemonade and The Life of Pablo', 25, PAPER, 'middle')
+    b += t(375, 396, 'No subscriber numbers are published', 25, PAPER, 'middle')
+    b += t(375, 450, 'Counterpoint estimates under 5% of subscribers', 22, MUTED, 'middle')
+    return frame('Artists as owners', 'Eight artist names in boxes under a heading for the 30 March 2015 press conference, with notes on exclusives.', b)
+
+
+def mus086():
+    b = _steps('', [('2015', 'Year in Music', 'the first round up'), ('Winter 2016', 'Wrapped', 'the current name'), ('2019', '60 million', 'viewed it in a week')], y=110, h=180, size=26, sub=22)
+    b += t(375, 362, 'Spotify has said it creates fear of missing out', 27, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, '1.2 million mentions on Twitter, per the Scotsman', 24, PAPER, 'middle')
+    b += t(375, 452, 'Dates and figures are second hand, via HighTouch and Forbes', 21, MUTED, 'middle')
+    return frame('From round up to ritual', 'Three steps: Year in Music in 2015, Wrapped in winter 2016, and 60 million people engaging with it in a week in 2019.', b)
+
+
+def mus087():
+    rows = [('Both versions, 6 months', 4.6, GOLD), ('Original video on YouTube', 2.6, COPPER), ('Spotify, both versions', 1.1, COPPER), ('Remix audio on YouTube', 0.425, COPPER)]
+    b = ''
+    for i, (n, v, col) in enumerate(rows):
+        y = 70 + i * 82
+        b += t(30, y, n, 22, PAPER) + f'<rect x="30" y="{y + 12}" width="{v / 4.6 * 560:.0f}" height="30" rx="3" fill="{col}"/>' + t(30 + v / 4.6 * 560 + 12, y + 36, f'{v} billion' if v >= 1 else '425 million', 22, PAPER)
+    b += t(375, 430, 'Figures announced by Universal Music', 27, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 470, 'No independent audit is stated', 22, MUTED, 'middle')
+    return frame('Plays of Despacito', 'Four horizontal bars: 4.6 billion plays in six months, 2.6 billion on the original video, 1.1 billion on Spotify and 425 million for the remix audio.', b)
+
+
+def mus088():
+    b = _steps('', [('Dec 2018', 'uploaded', 'beat bought for $30'), ('March 2019', 'Columbia deal', 'and chart removal'), ('13 Apr 2019', 'No. 1', 'Hot 100 chart date')], y=100, h=180, size=26, sub=21)
+    b += t(375, 350, '19 weeks at number one', 40, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 400, 'Removed from Hot Country Songs in March', 26, PAPER, 'middle')
+    b += t(375, 442, 'Remix with Billy Ray Cyrus extended the run, Billboard says', 22, PAPER, 'middle')
+    b += t(375, 478, 'The article gives no stream totals', 20, MUTED, 'middle')
+    return frame('A viral song and a chart decision', 'Three steps: the song uploaded in December 2018, a label deal and chart removal in March 2019, and number one on 13 April 2019.', b)
+
+
+def edition09_cover():
+    b = f'<rect x="80" y="70" width="190" height="360" rx="30" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/><rect x="100" y="110" width="150" height="250" rx="8" fill="#12202e"/>'
+    b += f'<polygon points="150,170 150,290 220,230" fill="{GOLD}"/><circle cx="175" cy="395" r="12" fill="{LINE}"/>'
+    for i in range(9):
+        h = 40 + i * 34
+        b += f'<rect x="{340 + i * 40}" y="{430 - h}" width="28" height="{h}" fill="{COPPER}" fill-opacity="{0.35 + i * 0.07:.2f}"/>'
+    b += f'<path d="M 520 150 c -30 -45 -90 -10 -60 30 c 20 25 60 45 60 45 c 0 0 40 -20 60 -45 c 30 -40 -30 -75 -60 -30 z" fill="none" stroke="{GOLD}" stroke-width="4"/>'
+    b += t(40, 478, '2012', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2019', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Platforms, fans and viral music, 2012 to 2019', 'A phone with a play button at left and rising bars with a heart outline at right.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
@@ -1225,7 +1313,8 @@ SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 
         'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover},
         'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover},
         'edition_07': {'mus-064': mus064, 'mus-065': mus065, 'mus-066': mus066, 'mus-010': mus010, 'mus-067': mus067, 'mus-068': mus068, 'mus-098': mus098, 'mus-069': mus069, 'mus-070': mus070, 'mus-071': mus071, 'mus-072': mus072, 'mus-005': mus005, 'edition-07': edition07_cover},
-        'edition_08': {'mus-073': mus073, 'mus-006': mus006, 'mus-074': mus074, 'mus-075': mus075, 'mus-076': mus076, 'mus-077': mus077, 'mus-078': mus078, 'mus-079': mus079, 'mus-099': mus099, 'mus-007': mus007, 'mus-080': mus080, 'mus-100': mus100, 'edition-08': edition08_cover}}
+        'edition_08': {'mus-073': mus073, 'mus-006': mus006, 'mus-074': mus074, 'mus-075': mus075, 'mus-076': mus076, 'mus-077': mus077, 'mus-078': mus078, 'mus-079': mus079, 'mus-099': mus099, 'mus-007': mus007, 'mus-080': mus080, 'mus-100': mus100, 'edition-08': edition08_cover},
+        'edition_09': {'mus-081': mus081, 'mus-082': mus082, 'mus-083': mus083, 'mus-084': mus084, 'mus-085': mus085, 'mus-086': mus086, 'mus-087': mus087, 'mus-088': mus088, 'edition-09': edition09_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])
