@@ -1,7 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 import json,collections
 root=Path('delivery/review').resolve()
 proof=Path('delivery/Music-Turning-Points-Edition-01.html').resolve()
@@ -37,9 +37,9 @@ with sync_playwright() as pw:
   p.locator('input').fill('Caruso');assert p.locator('.track:visible').count()==1
   p.locator('select').select_option('France');assert p.locator('.track:visible').count()==0
   p.locator('input').fill('');assert p.locator('.track:visible').count()==1
-  p.locator('.track:visible').click();assert p.locator('h1:visible').inner_text().startswith('Scott')
+  p.locator('.track:visible').click();expect(p.locator('h1:visible')).to_contain_text('Scott')
   if width in [390,1440]:
-   p.goto((root/'index.html').as_uri());p.screenshot(path=f'delivery/home-{width}.png')
+   p.goto((root/'index.html').as_uri());p.screenshot(path=f'delivery/home-{width}.png');p.locator('.cta').click();p.locator('.track').first.click();expect(p.locator('h1')).to_contain_text('Scott');p.screenshot(path=f'delivery/case-{width}.png')
   p.close()
  assert not errors,errors
 print(len(files),'static pages;',links,'internal references; 32 viewport/page checks; offline routing and intersection of filters passed.')

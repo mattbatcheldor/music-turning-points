@@ -4,6 +4,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -27,6 +28,6 @@ if __name__ == "__main__":
         (out/"music-turning-points.csv").write_bytes(raw)
         (out/"records.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
         for table in ["source-claim-ledger","source-register","conflict-resolutions"]:
-            subset = [r for r in rows(archive.read(table+".csv")) if any(v in ids for v in r.values())]
+            subset = [r for r in rows(archive.read(table+".csv")) if any(ids.intersection(re.findall(r"MUS-\d{3}", v or "")) for v in r.values())]
             (out/(table+".json")).write_text(json.dumps(subset,ensure_ascii=False,indent=2))
         print(len(records),"cases. CSV SHA256",hashlib.sha256(raw).hexdigest())
