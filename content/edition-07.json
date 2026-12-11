@@ -1,0 +1,704 @@
+{
+ "number": "07",
+ "title": "Alternative, sampling and the file",
+ "headline": "When the copy became a question of law.",
+ "intro": "A sample went to court, a chart began counting at the till and an album from a small label sold in the millions. A band lost on television and a city in Brazil gave a movement its name. A cable and a codec made music into files, and a student’s program showed what that meant.",
+ "arc": "From 1991 to 2001 the rules for copying, counting and distributing music were rewritten, and sound itself became data.",
+ "cover_image": {
+  "image": "edition-07.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 07: a network of linked dots at left, a bar code at upper right and a stepped line below it, with the years 1991 and 2001 at the corners.",
+  "caption": "A network, a bar code and a stepped line, 1991 to 2001.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-064",
+   "title": "Grand Upright v. Warner Bros.",
+   "year": "1991",
+   "country": "United States",
+   "image": "mus-064.svg",
+   "kind": "Original diagram",
+   "verb": "Taking a sample to court",
+   "alt": "Two boxes: a song called Alone Again sampled from Alone Again Naturally, then an injunction granted on 17 December 1991 by Judge Duffy.",
+   "caption": "The sequence the two sources describe. The reasoning of the court is not drawn because the sources opened do not give it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Biz Markie asked for permission to use a song, was refused, and the album came out anyway.",
+   "people": [
+    "Biz Markie",
+    "Gilbert O’Sullivan",
+    "Judge Kevin Duffy"
+   ],
+   "topics": [
+    "sampling",
+    "copyright",
+    "hip hop",
+    "law"
+   ],
+   "sections": [
+    [
+     "The dispute",
+     "Quimbee records the case as Grand Upright Music Ltd. v. Warner Bros. Records Inc., decided in 1991 in the Southern District of New York by Judge Duffy. The rapper Biz Markie sampled Gilbert O’Sullivan’s Alone Again (Naturally) in a song called Alone Again. Quimbee says he sought a licence, none was granted, and his label released the album anyway. Grand Upright asked the court for a preliminary injunction against the release."
+    ],
+    [
+     "The ruling",
+     "Wikipedia gives the decision date as 17 December 1991 and says the injunction was granted against Warner Bros. Records. It says the judge referred the matter to a United States Attorney for criminal prosecution and that no charges followed. It also says that critics note the opinion opens with the commandment “Thou shalt not steal”, a point it supports with a copyright project’s criticism of the judge’s grasp of the facts. We have not read the opinion itself."
+    ],
+    [
+     "What changed afterwards",
+     "Wikipedia says the decision made clearing samples costly, so producers used fewer of them, and that re-recording a part and paying only the songwriters became common. Its source for the general claim is a Princeton thesis and for the costs a 2005 book and a review. The claim that this was especially true of Dr. Dre’s work is marked on the page as needing a citation. The page says Biz Markie’s next album was titled All Samples Cleared!, and that the song is not on current releases of the album it came from."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the moment a sample stopped being treated as a studio habit and became a licensing question. That reading is ours. The sources show the facts of the case and a reported change in practice. They do not give the court’s reasoning in full, and they do not show how far the ruling alone, as opposed to later cases and industry policy, produced the change."
+    ]
+   ],
+   "limit": "Quimbee’s page stops before the holding and reasoning, which sit behind a paywall. The date, the criminal referral and the effect on sampling come from Wikipedia, a tertiary source whose own claims in places depend on a thesis and a book we have not opened. Ethan Hein’s essay, NPR’s Biz Markie feature and a Cambridge article were on the research list. The first two could not be opened and the third was not read, so none is used here.",
+   "sources": [
+    [
+     "Quimbee · Grand Upright Music Ltd. v. Warner Bros. Records Inc.",
+     "https://www.quimbee.com/cases/grand-upright-music-ltd-v-warner-brothers-records-inc"
+    ],
+    [
+     "Wikipedia · Grand Upright Music, Ltd. v. Warner Bros. Records Inc.",
+     "https://en.wikipedia.org/wiki/Grand_Upright_Music,_Ltd._v._Warner_Bros._Records_Inc."
+    ]
+   ]
+  },
+  {
+   "id": "MUS-065",
+   "title": "SoundScan begins tracking sales",
+   "year": "1991",
+   "country": "United States",
+   "image": "mus-065.svg",
+   "kind": "Original diagram",
+   "verb": "Counting at the till",
+   "alt": "Two boxes: before, staff phoned record stores for sales figures; after, tills scanned bar codes. A note gives the first SoundScan charts as 25 May 1991.",
+   "caption": "The change in method as Ultimate Classic Rock describes it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "For years the charts depended on people telephoning shops and taking the answer they were given.",
+   "people": [
+    "Mike Shalett",
+    "Mike Fine"
+   ],
+   "topics": [
+    "charts",
+    "SoundScan",
+    "Billboard",
+    "sales data"
+   ],
+   "sections": [
+    [
+     "The old method",
+     "Ultimate Classic Rock says Billboard had relied on a survey, in which staff called record stores and took managers’ word for the previous week’s sales. The article calls the method flawed and open to bias, and says labels were known to give gifts to clerks. It does not say how often this happened."
+    ],
+    [
+     "The new method",
+     "Mike Shalett, a radio and record industry veteran, and Mike Fine, a research analyst, founded Sound Data in 1987, and the company became SoundScan. Shops were paid a small fee to keep weekly tallies, and bar codes scanned at the till let a computer count actual sales. The article dates the deal with Billboard to March 1991 and the first SoundScan charts to 25 May 1991. It says the Hot 100 adopted the data by November 1991."
+    ],
+    [
+     "What the charts showed",
+     "The article says N.W.A and Skid Row both topped the Billboard 200 in the first month, without saying which came first or naming the albums. It says country and hip hop had often been left out of the overall album chart and became mainstream forces afterwards, citing Tim McGraw and Snoop Doggy Dogg, and says Garth Brooks and Ice Cube were freed from their genre lists. It also reports a proposed subscription fee of 800,000 dollars per major label."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is that a chart became a count and not a report. That is our reading. The article supports the change of method and some early results. It does not give sales totals or show that the earlier chart had hidden particular records, and its claim that whole genres were unfairly kept down is the author’s."
+    ]
+   ],
+   "limit": "One trade feature was opened. The title of the first number one album is not given. The later purchase of SoundScan by Nielsen is described only as a few years after its debut. The streaming conversion of 1,500 streams to one album sale, which the article gives for December 2014, is outside this case and not used.",
+   "sources": [
+    [
+     "Ultimate Classic Rock · How Billboard and SoundScan changed the charts",
+     "https://ultimateclassicrock.com/billboard-soundscan/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-066",
+   "title": "Nevermind and the alternative boom",
+   "year": "1991",
+   "country": "United States",
+   "image": "mus-066.svg",
+   "kind": "Original diagram",
+   "verb": "Made in six weeks",
+   "alt": "Three steps: recorded at Sound City in May and June 1991, six weeks against three planned, and mixed by Andy Wallace after producer Butch Vig.",
+   "caption": "The recording as MusicRadar tells it. Release date and chart week are not given by the page.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A band from a small independent label made its second album in a studio in Van Nuys, and the studio sessions ran twice as long as planned.",
+   "people": [
+    "Kurt Cobain",
+    "Krist Novoselic",
+    "Dave Grohl",
+    "Butch Vig",
+    "Andy Wallace"
+   ],
+   "topics": [
+    "grunge",
+    "alternative rock",
+    "Geffen",
+    "Sound City"
+   ],
+   "sections": [
+    [
+     "The recording",
+     "MusicRadar says the sessions took place at Sound City Studios in Van Nuys, California, in May and June 1991. They ran about six weeks against an original plan of three. Butch Vig produced and was first assigned to mix, and the label and management then brought in Andy Wallace, whom Kurt Cobain favoured. The page says Wallace added digital reverb and equalisation to the room microphones and blended samples behind the snare and kick."
+    ],
+    [
+     "The deal",
+     "The band had worked with Vig at Smart Studios in April 1990, and the page says the demo of Polly made there was kept for the album. It says Geffen signed them, that Sonic Youth being on the label was a key factor, and that the deal traded a large advance for a higher royalty rate. The album was originally meant as the second Sub Pop record, with the working title Sheep, and the debut Bleach had sold around 50,000 copies."
+    ],
+    [
+     "Result and reaction",
+     "The page says Nevermind topped the US charts, placing this in the year after 1991, and sold over 10 million copies. It adds that Cobain later told Michael Azerrad he disliked the production, and that Vig suggested this reaction was linked to the album’s success. Other details in the article, such as warm up takes and the band’s apartment, are anecdotes and we leave them out."
+    ],
+    [
+     "The editorial reading",
+     "The case is a documented link between an independent scene and a major label deal, followed by a very large sale. The phrase alternative boom is ours. The page does not give a release date, a week at number one or the albums it displaced, so we make no claim about how the chart changed hands."
+    ]
+   ],
+   "limit": "One magazine feature was opened. It gives no release date, chart week, recording costs or the exact date Dave Grohl joined. Sales are stated without a certifying body. The claim of an alternative boom is a framing for the archive and is not a finding of the source.",
+   "sources": [
+    [
+     "MusicRadar · The story of Nirvana’s Nevermind",
+     "https://www.musicradar.com/news/guitars/the-story-of-nirvanas-nevermind-499277"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-010",
+   "title": "Seo Taiji and Boys and the birth of K-pop",
+   "year": "1992",
+   "country": "South Korea",
+   "image": "mus-010.svg",
+   "kind": "Original diagram",
+   "verb": "Losing on television",
+   "alt": "A television screen showing the song Nan Arayo, with the date 11 April 1992 and notes that the jury and critics panned it, and that it spent 17 weeks at number one.",
+   "caption": "The debut as two sources describe it. The 17 week figure is Splice’s and is not checked against a chart.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The group that is often said to have started modern K-pop made its debut on a television talent show and was marked down by the jury.",
+   "people": [
+    "Seo Taiji",
+    "Lee Juno"
+   ],
+   "topics": [
+    "K-pop",
+    "censorship",
+    "television",
+    "talent agencies"
+   ],
+   "sections": [
+    [
+     "The debut",
+     "The South China Morning Post says Seo Taiji and Boys performed Nan Arayo (I Know) on 11 April 1992 on the channel MBC, in a television contest. It says the jury and the country’s music critics panned the performance, which blended dance styles including new jack swing and hip hop, with breakdancing. Splice says the judges gave them the lowest score of the night, and that the song still reached number one and stayed there for 17 weeks."
+    ],
+    [
+     "Controversy and sales",
+     "Splice says Seo Taiji, born in 1972, dropped out of school at 16 and formed the group at about 20 with the dancer Lee Juno. It reports that the broadcaster KBS banned them from television over their dreadlocks, and that a song from their third album was banned after the right wing accused them of hidden Satanic messages. It says a song on the fourth album was rejected by the Public Performance Ethics Committee over political lyrics, and that the committee dropped pre release censorship in 1996. Britannica says the group sold 2.13 million albums in 1993."
+    ],
+    [
+     "What came after",
+     "Britannica says the agencies SM Entertainment, JYP Entertainment and YG Entertainment formed in 1995, 1997 and 1998, and that H.O.T., created by SM, debuted in 1996 and is considered the first official K-pop group. Splice says agencies began marketing to younger audiences and building hip hop and rock groups on Seo Taiji’s model. The group disbanded in January 1996, according to Splice."
+    ],
+    [
+     "The editorial reading",
+     "The article writer’s claim that K-pop was born in April 1992 is an argument and not a measured fact, and the sources do not show it was the only starting point. What they support is a sequence: a group that was rated poorly on television and then sold heavily, a censorship fight, and agencies that copied its approach. We treat the debut as a marker for the turn. The causal link to the later agencies is stated by Splice, and Britannica sets the dates without asserting the link."
+    ]
+   ],
+   "limit": "Three pages were opened. The sources disagree in tone about the jury, and neither the SCMP nor Splice names the programme. Splice says the lowest score and 17 weeks at number one, and neither figure is checked against a chart. The 1996 end of pre release censorship is Splice’s statement and the page does not say whether it was a law change. The page does not give the members’ names beyond Seo Taiji and Lee Juno.",
+   "sources": [
+    [
+     "South China Morning Post · K-pop was born in April 1992",
+     "https://www.scmp.com/lifestyle/k-pop/artists-celebrities/article/3174628/k-pop-was-born-april-1992-i-know-seo-taiji-boys"
+    ],
+    [
+     "Splice · How Seo Taiji combatted censorship and paved the way for K-pop",
+     "https://splice.com/blog/seo-taiji-paved-way-k-pop/"
+    ],
+    [
+     "Britannica · K-pop",
+     "https://www.britannica.com/art/K-pop"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-067",
+   "title": "Dr. Dre’s The Chronic",
+   "year": "1992",
+   "country": "United States",
+   "image": "mus-067.svg",
+   "kind": "Original diagram",
+   "verb": "Counting the first release",
+   "alt": "Three tiles: the album at number 3 on the Billboard 200, one single at number 2 on the Hot 100 and another single at number 34 on an unnamed chart.",
+   "caption": "Chart peaks as uDiscover reports them. Only two of the three charts are named.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Dr. Dre left N.W.A, started a label, and the first thing it released was a solo album.",
+   "people": [
+    "Dr. Dre",
+    "Snoop Doggy Dogg"
+   ],
+   "topics": [
+    "hip hop",
+    "G-funk",
+    "Death Row Records",
+    "album"
+   ],
+   "sections": [
+    [
+     "The release",
+     "uDiscover says The Chronic was released on 15 December 1992 and was the first release of Death Row Records, which Dr. Dre launched after leaving N.W.A and Ruthless. The only mention of Interscope is the cover credit, and the page does not explain its role."
+    ],
+    [
+     "The numbers",
+     "The page says the album peaked at number 3 on the Billboard 200 and sold three million copies in the United States, and calls it multi platinum without naming a certifying body. It says Nuthin’ But a “G” Thang reached number 2 on the Hot 100, that the second single peaked at number 8 on a chart it does not name, and that Let Me Ride reached number 34 and won the 1994 Grammy for Best Rap Solo Performance. It also says Dr. Dre was among the ten best selling American performing artists of 1993, and that the album spent eight months in the Billboard top 10, an achievement it calls unheard of for a hip hop album then, without a source."
+    ],
+    [
+     "The sound",
+     "uDiscover describes the album as funk and sample based hip hop that introduced G-funk, drawing on George Clinton’s Parliament and Funkadelic, in contrast to East Coast disco and jazz sampling, and compares Dr. Dre to Quincy Jones as a composer who orchestrated the project. Those are the writer’s characterisations. The page names guests including Snoop Doggy Dogg, Nate Dogg, Kurupt, Daz Dillinger and The Lady of Rage."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a new label opening with a solo debut that sold in the millions and charted high. The sound claims are the author’s opinions and we do not repeat them as findings. The page does not list producers, engineers or recording dates, and it gives no contract terms between Dr. Dre and Death Row, so we say nothing about how the label was financed or run."
+    ]
+   ],
+   "limit": "One magazine style retrospective was opened. Its sales and chart claims are unsourced. The chart for two singles is not named. Interscope’s role, producers, track count and recording dates are not given. The assertion that the album caused a seismic shift in the industry is the author’s and is not used.",
+   "sources": [
+    [
+     "uDiscover Music · The Chronic: how the West Coast won with Dr. Dre’s G-funk masterpiece",
+     "https://udiscovermusic.com/stories/dr-dre-the-chronic-album/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-068",
+   "title": "MP3 standardisation",
+   "year": "1993",
+   "country": "Germany",
+   "image": "mus-068.svg",
+   "kind": "Original diagram",
+   "verb": "From a lab to a file name",
+   "alt": "Three steps: a compression challenge in 1986, an MPEG meeting in London in November 1992 and the mp3 file extension chosen on 14 July 1995.",
+   "caption": "The dates the three sources give. None of them gives a date in 1993.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The sources point to three different years for when the format was made, and none of them is 1993.",
+   "people": [
+    "Karlheinz Brandenburg",
+    "Suzanne Vega"
+   ],
+   "topics": [
+    "MP3",
+    "compression",
+    "Fraunhofer",
+    "MPEG",
+    "file format"
+   ],
+   "sections": [
+    [
+     "The challenge",
+     "The Computer History Museum says that in 1986 Karlheinz Brandenburg’s thesis adviser challenged him to compress music for digital phone lines, and that a week later he had developed the code that became MP3. It says his first patents date from 1986 and that the Fraunhofer Institute helped refine the work. Heise says the first idea, sending hi-fi music over ISDN, was refused a patent because examiners thought the target bit rates unreachable. NPR says Brandenburg worked at Fraunhofer, which funded his MPEG work."
+    ],
+    [
+     "The standard",
+     "NPR says the international standards body called for audio standards in 1988 and that MP3 was included as one option in 1992, without giving a single date for approval. Heise says an MPEG meeting in London from 2 to 6 November 1992 fixed the system, and calls the format MPEG 1 Layer III. The museum adds that a fax of 29 November 1990 shows the earliest form, then called Layer IV, which became MP3 in 1995."
+    ],
+    [
+     "Naming and testing",
+     "Heise says Fraunhofer chose the .mp3 extension on 14 July 1995, and that files had been called .bit inside the institute. NPR and the museum say Brandenburg tested with Suzanne Vega’s unaccompanied Tom’s Diner, which he called a worst case for the system. The museum says MP3 files were about a tenth the size of a CD quality song and that the Fraunhofer patents have earned over 100 million dollars. NPR says Winamp’s developers later paid a patent fee."
+    ],
+    [
+     "The editorial reading",
+     "The supplied label is 1993. None of the three sources gives that year for a standardisation event, so the label is kept and flagged. The turning point we describe is the move from a research code to a published, named format that others could build on, which the sources date between 1992 and 1995. Whether that format caused the file sharing that followed is a separate question taken up in the Napster case."
+    ]
+   ],
+   "limit": "The supplied label, 1993, is kept as requested. The sources opened give 1992 for the MPEG decision and 1995 for the file extension. The standard’s formal number is not given on any page opened. Some details, such as the week long development, are Brandenburg’s own recollection as reported by the museum. Fee amounts are not stated by NPR and the museum gives only a total.",
+   "sources": [
+    [
+     "NPR · The MP3: a history of innovation and betrayal",
+     "https://www.npr.org/sections/therecord/2011/03/23/134622940/the-mp3-a-history-of-innovation-and-betrayal"
+    ],
+    [
+     "Computer History Museum · MP3",
+     "https://www.computerhistory.org/makesoftware/exhibit/mp3/"
+    ],
+    [
+     "Heise · 30 years of MP3",
+     "https://heise.de/-10485563"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-098",
+   "title": "Wu-Tang Clan, Enter the Wu-Tang (36 Chambers)",
+   "year": "1993",
+   "country": "United States",
+   "image": "mus-098.svg",
+   "kind": "Original diagram",
+   "verb": "Selling from car trunks",
+   "alt": "Three steps: an independent single in December 1992, a reissue by Loud Records on 3 May 1993 and the album on 9 November 1993.",
+   "caption": "The release sequence as Rock the Bells gives it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The group sold its first record on its own label, and a major company signed them after the single got radio play.",
+   "people": [
+    "RZA",
+    "GZA",
+    "Method Man",
+    "Easy Mo Bee"
+   ],
+   "topics": [
+    "hip hop",
+    "independent label",
+    "Loud Records",
+    "Wu-Tang Clan"
+   ],
+   "sections": [
+    [
+     "The independent single",
+     "Rock the Bells says the single Protect Ya Neck, with After the Laughter on the other side, was released in December 1992 on the group’s own Wu-Tang Records. It says the single was sold from car trunks and pushed to radio, and drew requests. It gives no sales figures. The page names RZA, GZA, Ol’ Dirty Bastard, Raekwon, Method Man, Ghostface and Masta Killa, and says Masta Killa did not perform on the single."
+    ],
+    [
+     "The deal",
+     "After the single’s success the group signed with Steve Rifkin’s Loud imprint, distributed through RCA, according to the page, and Loud reissued Protect Ya Neck on 3 May 1993. The album came out on 9 November 1993. RZA told NPR the group was a home cooked meal of hip hop. The page says RZA vowed not to seek another deal, because of the structure of the deals he and his cousin had signed."
+    ],
+    [
+     "Earlier history",
+     "The page quotes the producer Easy Mo Bee saying GZA’s earlier demos included rhymes that later appeared on the album, and Kool G Rap saying GZA’s timing at Cold Chillin’ was poor and he had to struggle on his own. These are remembered accounts. The page does not say which rhymes or how many."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the order of events: a record sold directly, then a distribution deal, then the album. That is the sequence the page documents. It does not give chart positions, sales or the album’s producers, so it cannot show that the independent single determined the terms of the deal, and we do not claim it did."
+    ]
+   ],
+   "limit": "One retrospective was opened. It gives no sales figures, chart data or producer credits. The solo deal arrangement often discussed with this group is not described on the page and is not covered. Quotations about GZA come from other writers’ books as reported by the page.",
+   "sources": [
+    [
+     "Rock the Bells · Enter the Wu-Tang (36 Chambers) at 30",
+     "https://rockthebells.com/articles/enter-the-wu-tang-36-chambers-at-30"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-069",
+   "title": "Chico Science and Nação Zumbi, Da Lama ao Caos",
+   "year": "1994",
+   "country": "Brazil",
+   "image": "mus-069.svg",
+   "kind": "Original diagram",
+   "verb": "Naming a scene",
+   "alt": "Four boxes labelled maracatu, rock, hip hop and electronic with arrows into a box labelled Manguebeat, Recife, 1994.",
+   "caption": "The mixture as the newspaper O Povo and Wikipedia describe it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In 1990 a committee ranked Recife among the worst cities in the world to live in, and four years later a band from there released the album that gave a movement its sound.",
+   "people": [
+    "Chico Science",
+    "Fred 04"
+   ],
+   "topics": [
+    "manguebeat",
+    "maracatu",
+    "Recife",
+    "Nação Zumbi"
+   ],
+   "sections": [
+    [
+     "The city",
+     "O Povo says Recife in the north east of Brazil was ranked the fourth worst city in the world to live in by the Population Crisis Committee in 1990, citing unemployment, violence and weakened public policy. The paper describes manguebeat as a Pernambuco countercultural movement that combined regional rhythms such as maracatu with rock, hip hop and electronic music, and names Fred 04 and Chico Science as its originators."
+    ],
+    [
+     "The album",
+     "O Povo calls Da Lama ao Caos Chico Science’s first album with the band Nação Zumbi and says it came out in 1994. Wikipedia gives April 1994 for Brazil and 13 June 1995 for the United States, and names the label Chaos. It calls the album the manifesto of the manguebeat movement and says it describes a fusion of funk rock and maracatu, while O Povo does not mention funk."
+    ],
+    [
+     "Standing",
+     "Both sources report that Rolling Stone Brasil placed the album 13th among the 100 best Brazilian albums. Wikipedia adds that the title song was placed 22nd in the magazine’s list of the greatest Brazilian songs, and that a 2022 O Globo poll of 25 specialists chose it as the best Brazilian music album of the last 40 years. We have not opened those lists."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the naming of a local scene and its sound with an album that made the mixture audible. That is our reading. The sources support the context, the mixture, the date and the standing. They do not describe the recording itself, and neither mentions Chico Science’s death in 1997, so we do not discuss the band’s later history."
+    ]
+   ],
+   "limit": "A newspaper article and Wikipedia were opened. Wikipedia’s statements about rankings rest on citations we have not read. The label and the funk influence appear only on Wikipedia. A band interview on Psychedelic Baby magazine was on the research list and could not be opened, so it is not used. Quotations in Portuguese were translated by the tool used to read them, and the translations are not checked by a Portuguese speaker.",
+   "sources": [
+    [
+     "O Povo · Há 30 anos era lançado Da Lama ao Caos",
+     "https://mais.opovo.com.br/jornal/aguanambi-282/2024/02/11/ha-30-anos-era-lancado-da-lama-ao-caos-album-que-inaugurou-o-movimento-manguebeat.html"
+    ],
+    [
+     "Wikipedia · Da Lama ao Caos",
+     "https://en.wikipedia.org/wiki/Da_Lama_ao_Caos"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-070",
+   "title": "Telecommunications Act and radio consolidation",
+   "year": "1996",
+   "country": "United States",
+   "image": "mus-070.svg",
+   "kind": "Original diagram",
+   "verb": "Lifting the cap",
+   "alt": "A bar about two thirds filled labelled ten companies, with notes that the 1996 act removed the national cap on station ownership.",
+   "caption": "The EBSCO figure for 2002, drawn as a bar. It does not show how many stations each company owned.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Congress removed the national limit on how many radio stations one company could own.",
+   "people": [
+    "Robert McChesney",
+    "Bob Dole"
+   ],
+   "topics": [
+    "radio",
+    "consolidation",
+    "regulation",
+    "Clear Channel"
+   ],
+   "sections": [
+    [
+     "The law",
+     "EBSCO says the Telecommunications Act was signed on 8 February 1996. It says the act eliminated the national ownership cap on commercial radio stations, and does not describe any change to the local limits. It says that after the law passed Clear Channel began buying up stations and reducing, if not eliminating, local news and other local programming. No station counts or dates for these purchases are given."
+    ],
+    [
+     "The measured effects",
+     "The page gives figures for 2002 that the table sets out. The ten largest companies controlled two thirds of the radio audience, and two of them, Viacom and Infinity Broadcasting, controlled 42 per cent of listeners. News staffs were said to have shrunk by 44 per cent and part time staff by 71 per cent, and minority ownership fell by 14 per cent. The page does not give the baseline for the last figure or say whether the staff cuts are limited to radio."
+    ],
+    [
+     "Who said what",
+     "The page quotes the media scholar Robert McChesney on the poor press coverage, and the Kansas senator Bob Dole calling the act a giveaway to media firms. It attributes unnamed critics’ claim that consolidation created a monopoly threatening the diversity of information. It attributes projected savings and jobs only to telecommunications spokespersons, without a basis."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the removal of a national limit, which the page documents. The rest is evidence of what followed, and the page does not isolate the law from other changes in radio. We treat the figures as associated with the period after the act, not proved to be caused by it, and the sources do not show how consolidation changed the music that was played."
+    ]
+   ],
+   "limit": "The page is an encyclopedia style summary. Its monopoly description is the author’s framing. The baseline for the minority ownership figure, the vote margin and the basis of the savings projections are not stated. It does not describe what happened to local ownership limits. No source opened here covers playlists or musicians.",
+   "sources": [
+    [
+     "EBSCO Research Starters · Telecommunications Act of 1996",
+     "https://www.ebsco.com/research-starters/communication-and-mass-media/telecommunications-act-1996"
+    ]
+   ],
+   "table": {
+    "after": 1,
+    "caption": "Figures for 2002 as EBSCO reports them. Baselines are not given.",
+    "head": [
+     "Measure",
+     "Figure reported",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "Share of radio audience held by ten companies",
+      "About two thirds",
+      "Source of the figure is not named"
+     ],
+     [
+      "Listeners held by Viacom and Infinity Broadcasting",
+      "42 per cent",
+      "Two firms combined"
+     ],
+     [
+      "Fall in news staffs",
+      "44 per cent",
+      "Period and baseline not given"
+     ],
+     [
+      "Fall in part time staff",
+      "71 per cent",
+      "Period and baseline not given"
+     ],
+     [
+      "Fall in minority ownership",
+      "14 per cent",
+      "Baseline not given"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-071",
+   "title": "Buena Vista Social Club",
+   "year": "1997",
+   "country": "Cuba; United States",
+   "image": "mus-071.svg",
+   "kind": "Original diagram",
+   "verb": "Finding the players",
+   "alt": "Nick Gold and Ry Cooder with arrows to a box labelled Havana, recording sessions, with notes that the Malian guests did not arrive.",
+   "caption": "How the record was assembled, as NPR describes it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A record planned with musicians from Mali and Cuba was made with Cuban players alone, after the Malian guests did not arrive.",
+   "people": [
+    "Ry Cooder",
+    "Nick Gold",
+    "Juan de Marcos González",
+    "Compay Segundo",
+    "Ibrahim Ferrer",
+    "Rubén González",
+    "Omara Portuondo",
+    "Wim Wenders"
+   ],
+   "topics": [
+    "Cuban music",
+    "World Circuit",
+    "Havana",
+    "world music"
+   ],
+   "sections": [
+    [
+     "The plan",
+     "NPR’s 2021 interview says Nick Gold, who ran World Circuit Records, invited the American guitarist Ry Cooder to Havana to make a record with Malian and Santiago de Cuba musicians. The Malian musicians never arrived, so Cooder and Gold recorded local Cuban players. The page does not say why the Malians did not come. The 2017 NPR page says the sessions took place in Havana at the EGREM studio, the year before the 1997 release."
+    ],
+    [
+     "The musicians",
+     "The Cuban bandleader Juan de Marcos González found the players, some already retired, most of whom had not played together before. The 2021 page says Compay Segundo was almost 90, that Rubén González had not touched a piano in years, that Ibrahim Ferrer’s career had peaked in the late 1950s and he had retired, and that Omara Portuondo was pulled in while visiting the studio."
+    ],
+    [
+     "The result",
+     "The 2017 page says the album sold millions of records and that the director Wim Wenders made a documentary about two years later, which became an arthouse hit. The 2021 interviewee, the writer Cantor-Navas, says few expected such commercial success and that it reportedly affected tourism in Cuba. She also notes that the idea that Cooder rescued the musicians spread, and that some in Cuba saw an imperialist tinge in the project."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a record built from an accident that became a worldwide hit and a film. That is our reading. The sources document the sequence, the sales claim and the debate about who rescued whom. They do not give sales figures, awards or the legal arrangements that allowed an American to record in Cuba, so we say nothing on those points."
+    ]
+   ],
+   "limit": "Two NPR pages were opened. The 1996 recording date is implied by the phrase the previous year and is not stated. Neither page gives sales figures, Grammy awards or details of the trade embargo. The 2021 page does not name the documentary or its director, so Wim Wenders comes from the 2017 page. The criticism of the project is reported as the interviewee’s account of views in Cuba, not as a survey.",
+   "sources": [
+    [
+     "NPR · 20 years on, that Buena Vista Social Club magic endures",
+     "https://www.npr.org/sections/therecord/2017/09/26/552677631/20-years-on-that-buena-vista-social-club-magic-endures"
+    ],
+    [
+     "NPR interview, carried by NHPR · 25 years after its release",
+     "https://www.nhpr.org/2021-09-20/25-years-after-its-release-examining-the-legacy-of-buena-vista-social-club"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-072",
+   "title": "Cher’s Believe and Auto-Tune",
+   "year": "1998",
+   "country": "United States",
+   "image": "mus-072.svg",
+   "kind": "Original diagram",
+   "verb": "Hearing the correction",
+   "alt": "Two lines: a smooth drifting pitch line above and a stepped line below that flicks between notes, headed the same melody two ways.",
+   "caption": "An illustration of the effect described by MusicRadar, not a measurement of the recording.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A tool meant to fix a note became the sound of a hit song.",
+   "people": [
+    "Cher",
+    "Mark Taylor",
+    "Andy Hildebrand",
+    "T-Pain"
+   ],
+   "topics": [
+    "Auto-Tune",
+    "pop",
+    "vocal processing",
+    "studio technology"
+   ],
+   "sections": [
+    [
+     "The record",
+     "NPR says Believe was released on 19 October 1998, calls it the first hit to use Auto-Tune as an instrument and says the effect changes a singer’s pitch in a way most people had not heard. It says the software’s inventor, Andy Hildebrand, developed it in 1997 from an algorithm for seismic data used to find oil, and that he thought it would fix small pitch problems in a first take. MusicRadar says Hildebrand’s first version appeared in the mid 1990s, so the two sources differ on the date."
+    ],
+    [
+     "The sound",
+     "MusicRadar describes the effect as moving notes to the nearest semitone without sliding, so the pitch flicks between notes. It says Cher called it the most fun she ever had making a song and that the heavy processing was not intentional but came out of desperation. It reports that she and the producer Mark Taylor fought over the vocal style and that she walked out, then came back. NPR names no producers."
+    ],
+    [
+     "The cover story",
+     "MusicRadar says Taylor told Sound on Sound in 1999 that he had used a Digitech Talker, and that he later kept the Auto-Tune use secret and named the Talker to throw people off. Later, on a television arts programme, he said he had been playing around with Auto-Tune. MusicRadar gives UK success as seven weeks at number one, the best selling single by a solo female artist there, and number one in 23 other countries including the United States, with over 11 million singles sold. It gives no dates for the charts."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a correction tool being heard on purpose. That is our reading, and the sources support the account of the effect and the producer’s later admission. NPR quotes T-Pain saying the tool does not make a song good, and the sources do not show how much the sound spread beyond this record, so we claim only the first use as a documented hit."
+    ]
+   ],
+   "limit": "The sources disagree on when Auto-Tune first appeared, and neither gives the exact settings used on the record. Cher’s account and Taylor’s statements are reported by MusicRadar and are not checked against the studio. The chart and sales figures are MusicRadar’s. The producer Brian Rawling, often credited, is not named by either page.",
+   "sources": [
+    [
+     "NPR · 25 years ago, Cher released a song that would change the sound of pop music",
+     "https://www.npr.org/2023/10/19/1207028349/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music"
+    ],
+    [
+     "MusicRadar · How Cher’s Believe changed pop music forever",
+     "https://musicradar.com/news/25-years-of-chers-believe-auto-tune"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-005",
+   "title": "Napster and the file-sharing shock",
+   "year": "1999 to 2001",
+   "country": "United States",
+   "image": "mus-005.svg",
+   "kind": "Original diagram",
+   "verb": "Sharing the files",
+   "alt": "Three steps: a student in 1999, an appeal court ruling in February 2001 and an injunction in March 2001, with two different peak figures.",
+   "caption": "Dates from History.com. The two peak figures count different things and are set out in the table.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A student program let strangers copy music from one another’s computers, and a court order ended it within two years.",
+   "people": [
+    "Shawn Fanning",
+    "Marilyn Patel"
+   ],
+   "topics": [
+    "Napster",
+    "file sharing",
+    "copyright",
+    "peer to peer",
+    "RIAA"
+   ],
+   "sections": [
+    [
+     "The program",
+     "Britannica says Napster was created by Shawn Fanning, a college student, and launched in 1999, and that users shared copies of music stored on their own computers over the internet in a decentralised peer to peer way. History.com says Fanning, then at Northeastern University, developed the program in the summer of 1999 and that a new company made it widely available in 2000."
+    ],
+    [
+     "The courts",
+     "History.com says the Ninth Circuit ruled for the Recording Industry Association of America in A&M Records v. Napster on 12 February 2001, rejecting the fair use claims and a proposed payment system. On 5 March 2001 Judge Marilyn Patel issued a preliminary injunction requiring removal of named songs within 72 hours, and Napster began complying on 6 March. It says the service shut about three months later. It also says Metallica sued over I Disappear and that Dr. Dre filed a similar suit, and it describes an RIAA case seeking 20 billion dollars."
+    ],
+    [
+     "Counting the users",
+     "The two sources give different numbers. Britannica says that at its peak in 2001 as many as 1.5 million people were sharing files at the same moment. History.com says some 60 million users worldwide at the peak, late 2000 to early 2001. The first counts simultaneous users and the second apparently counts all users, but neither explains its method, and the table sets them side by side. Britannica adds that Roxio bought the assets in 2002 and relaunched it as a paid store in 2003."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the speed with which an informal tool, an injunction and a lawsuit rewrote how music was copied. That reading is ours. The sources document the dates and the claims. They do not measure what happened to sales, and the page that mentions Metallica gives no outcome for either artist’s suit, so we say nothing about the effect on the industry."
+    ]
+   ],
+   "limit": "Two sources were opened. The encyclopedia.com entry could not be opened, and the Yahoo and AOL articles on the research list were not read. Britannica gives no court details, and History.com gives no exact shutdown date. The 20 billion dollar figure is History.com’s description and the page does not say how it was calculated or what the case decided. The supplied label, 1999 to 2001, matches the launch and the injunction.",
+   "sources": [
+    [
+     "Britannica · Napster",
+     "https://www.britannica.com/topic/Napster"
+    ],
+    [
+     "History.com · The death spiral of Napster begins",
+     "https://www.history.com/this-day-in-history/March-6/the-death-spiral-of-napster-begins"
+    ]
+   ],
+   "table": {
+    "after": 2,
+    "caption": "Two peak figures for Napster. They appear to measure different things and neither source gives its method.",
+    "head": [
+     "Source",
+     "Figure",
+     "What it appears to count",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "Britannica",
+      "As many as 1.5 million",
+      "People sharing files at the same time, at the 2001 peak",
+      "Wording is simultaneous sharing, no method given"
+     ],
+     [
+      "History.com",
+      "Some 60 million",
+      "Users worldwide, late 2000 to early 2001",
+      "What counts as a user is not stated"
+     ]
+    ]
+   }
+  }
+ ]
+}

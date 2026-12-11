@@ -935,6 +935,147 @@ def edition06_cover():
     return frame('Digital sound and the music video, 1980 to 1989', 'A compact disc, a television showing MTV and a synthesiser keyboard.', b)
 
 
+# ---------------------------------------------------------------- Edition 07
+def mus064():
+    b = box(20, 110, 330, 150, PANEL, LINE) + t(185, 160, 'Alone Again', 31, GOLD, 'middle', weight=700) + t(185, 198, 'sampled from', 24, MUTED, 'middle') + t(185, 232, 'Alone Again (Naturally)', 25, PAPER, 'middle')
+    b += arrow(356, 185, 394, 185)
+    b += box(400, 110, 330, 150, PANEL, COPPER) + t(565, 160, 'Injunction', 33, GOLD, 'middle', weight=700) + t(565, 198, '17 December 1991', 26, PAPER, 'middle') + t(565, 232, 'Judge Duffy', 24, MUTED, 'middle')
+    b += t(375, 340, 'A licence was sought and not granted', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 390, 'The album was released anyway', 26, PAPER, 'middle')
+    b += t(375, 450, 'Quimbee and Wikipedia, as opened', 23, MUTED, 'middle')
+    return frame('A sample goes to court', 'Two boxes: a song sampled from Alone Again Naturally, then an injunction granted on 17 December 1991.', b)
+
+
+def mus065():
+    b = box(20, 90, 340, 250, PANEL, LINE, dash='8 6') + t(190, 140, 'Before', 32, MUTED, 'middle', weight=700) + t(190, 190, 'Staff phoned', 27, PAPER, 'middle') + t(190, 226, 'record stores', 27, PAPER, 'middle') + t(190, 282, 'and took the', 24, MUTED, 'middle') + t(190, 312, 'manager’s word', 24, MUTED, 'middle')
+    b += arrow(366, 215, 394, 215)
+    b += box(400, 90, 330, 250, PANEL, COPPER)
+    b += t(565, 140, 'After', 32, GOLD, 'middle', weight=700) + t(565, 190, 'Tills scanned', 27, PAPER, 'middle') + t(565, 226, 'bar codes', 27, PAPER, 'middle') + t(565, 282, 'a computer', 24, MUTED, 'middle') + t(565, 312, 'counted sales', 24, MUTED, 'middle')
+    for i in range(18):
+        b += f'<rect x="{440 + i * 6}" y="{342}" width="{2 + (i * 7) % 3}" height="0" fill="{PAPER}"/>'
+    b += t(375, 412, 'First SoundScan charts: 25 May 1991', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 458, 'As Ultimate Classic Rock describes it', 23, MUTED, 'middle')
+    return frame('From a phone call to a bar code', 'Two boxes: before, staff phoned stores for sales; after, tills scanned bar codes. First SoundScan charts 25 May 1991.', b)
+
+
+def mus066():
+    b = _steps('', [('May to June', 'Sound City', 'Van Nuys, California'), ('Six weeks', 'not three', 'Butch Vig produced'), ('Andy Wallace', 'mixed it', 'Geffen released it')], y=110, h=180, size=26, sub=22)
+    b += t(375, 360, 'Recorded in 1991, over 10 million sold', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'MusicRadar gives no release date or chart week', 23, MUTED, 'middle')
+    return frame('Making Nevermind', 'Three steps: recorded at Sound City in May and June 1991, six weeks against three planned, mixed by Andy Wallace.', b)
+
+
+def mus010():
+    b = box(150, 70, 450, 150, '#12202e', COPPER) + t(375, 135, 'Nan Arayo', 40, GOLD, 'middle', SERIF, weight=700) + t(375, 180, '(I Know)', 28, PAPER, 'middle')
+    b += t(375, 270, '11 April 1992, MBC television', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 322, 'The jury and critics panned it', 27, PAPER, 'middle')
+    b += t(375, 372, 'Hip hop, dance and rock on a TV contest', 24, MUTED, 'middle')
+    b += t(375, 440, '17 weeks at number one, Splice says', 26, GOLD, 'middle')
+    return frame('A debut on television', 'A screen showing the song Nan Arayo, with the date 11 April 1992 and notes that the jury panned it.', b)
+
+
+def mus067():
+    b = t(375, 56, 'Released 15 December 1992', 30, PAPER, 'middle', SERIF, style='italic')
+    rows = [('Album', 'No. 3', 'Billboard 200 peak'), ('Nuthin’ But a “G” Thang', 'No. 2', 'Hot 100 peak'), ('Let Me Ride', 'No. 34', 'chart not named')]
+    for i, (a, c, d) in enumerate(rows):
+        x = 20 + i * 245
+        b += box(x, 100, 225, 210, PANEL, COPPER if i == 0 else LINE)
+        b += t(x + 112, 150, a if i != 1 else 'G Thang', 25, GOLD, 'middle', weight=700) + t(x + 112, 218, c, 50, PAPER, 'middle', SERIF) + t(x + 112, 268, d, 21, MUTED, 'middle')
+    b += t(375, 380, 'About three million sold in the US', 29, PAPER, 'middle')
+    b += t(375, 424, 'uDiscover gives no certifying body', 23, MUTED, 'middle')
+    return frame('Chart peaks for The Chronic', 'Three tiles: the album at number 3, one single at number 2 and another at number 34.', b)
+
+
+def mus068():
+    b = _steps('', [('1986', 'a challenge', 'compress music'), ('Nov 1992', 'MPEG meeting', 'London'), ('14 July 1995', '.mp3 chosen', 'file extension')], y=110, h=180, size=26, sub=22)
+    b += t(375, 360, 'About a tenth of the size of a CD song', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'Computer History Museum, Heise and NPR', 23, MUTED, 'middle')
+    return frame('Making the MP3', 'Three steps: a challenge in 1986, an MPEG meeting in London in November 1992, and the mp3 extension chosen on 14 July 1995.', b)
+
+
+def mus098():
+    b = _steps('', [('Dec 1992', 'Protect Ya Neck', 'independent single'), ('3 May 1993', 'reissued', 'by Loud Records'), ('9 Nov 1993', 'the album', 'Enter the Wu-Tang')], y=110, h=180, size=26, sub=22)
+    b += t(375, 360, 'Sold from car trunks and pushed to radio', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'Rock the Bells gives no sales figures', 23, MUTED, 'middle')
+    return frame('From a single to an album', 'Three steps: an independent single in December 1992, a reissue by Loud Records in May 1993 and the album in November 1993.', b)
+
+
+def mus069():
+    labels = [('maracatu', 120), ('rock', 240), ('hip hop', 360), ('electronic', 480)]
+    b = ''
+    for name, x in labels:
+        b += box(x - 55, 70, 110, 60, PANEL, LINE) + t(x, 108, name, 22, PAPER, 'middle')
+        b += arrow(x, 134, 330 + (x - 300) * 0.12, 214)
+    b += box(190, 220, 280, 110, PANEL, COPPER) + t(330, 270, 'Manguebeat', 36, GOLD, 'middle', weight=700) + t(330, 308, 'Recife, 1994', 25, PAPER, 'middle')
+    b += t(375, 400, 'The O Povo article names these four', 25, PAPER, 'middle')
+    b += t(375, 444, 'The article names no record label', 23, MUTED, 'middle')
+    return frame('A mixture named after a swamp', 'Four boxes labelled maracatu, rock, hip hop and electronic with arrows into a box labelled Manguebeat, Recife, 1994.', b)
+
+
+def mus070():
+    b = t(375, 56, 'Signed 8 February 1996', 32, PAPER, 'middle', SERIF, style='italic')
+    b += box(60, 110, 630, 70, PANEL, LINE) + f'<rect x="60" y="110" width="420" height="70" rx="4" fill="{COPPER}"/>'
+    b += t(270, 156, 'Ten companies', 29, INK, 'middle', weight=700) + t(585, 156, 'the rest', 27, PAPER, 'middle')
+    b += t(375, 236, 'about two thirds of the radio audience by 2002', 26, PAPER, 'middle')
+    b += t(375, 300, 'The act removed the national cap on station ownership', 25, GOLD, 'middle')
+    b += t(375, 366, 'EBSCO does not describe the local limits', 24, MUTED, 'middle')
+    b += t(375, 414, 'Clear Channel is named, with no station counts', 24, MUTED, 'middle')
+    return frame('Radio after the Telecommunications Act', 'A bar with about two thirds filled for ten companies, with notes on the 1996 act removing the national ownership cap.', b)
+
+
+def mus071():
+    b = box(20, 90, 330, 130, PANEL, LINE) + t(185, 140, 'Nick Gold', 30, GOLD, 'middle', weight=700) + t(185, 180, 'World Circuit Records', 23, PAPER, 'middle')
+    b += box(400, 90, 330, 130, PANEL, LINE) + t(565, 140, 'Ry Cooder', 30, GOLD, 'middle', weight=700) + t(565, 180, 'guitarist', 24, PAPER, 'middle')
+    b += arrow(185, 226, 340, 288) + arrow(565, 226, 410, 288)
+    b += box(230, 290, 290, 90, PANEL, COPPER) + t(375, 332, 'Havana', 34, GOLD, 'middle', weight=700) + t(375, 364, 'recording sessions', 22, PAPER, 'middle')
+    b += t(375, 428, 'Malian guests did not arrive; Cuban players were found', 23, PAPER, 'middle')
+    b += t(375, 464, 'Juan de Marcos González recruited them (NPR)', 22, MUTED, 'middle')
+    return frame('A record made in Havana', 'Nick Gold and Ry Cooder with arrows to a box labelled Havana, recording sessions.', b)
+
+
+def mus072():
+    import math
+    b = t(375, 50, 'The same melody, two ways', 30, PAPER, 'middle', SERIF, style='italic')
+    pts = [(40 + i * 8, 170 - 40 * math.sin(i / 7.5) - 10 * math.sin(i / 2.1)) for i in range(86)]
+    b += '<polyline points="' + ' '.join(f'{x:.0f},{y:.0f}' for x, y in pts) + f'" fill="none" stroke="{MUTED}" stroke-width="4"/>'
+    d = f'M 40 {pts[0][1]:.0f}'
+    levels = [200, 170, 140, 110]
+    cur = None
+    for x, y in pts:
+        lv = min(levels, key=lambda v: abs(v - y))
+        d += f' L {x:.0f} {lv if cur is None else lv}'
+    b += f'<path d="M 40 300 ' + ' '.join(f'L {x:.0f} {300 + (min(levels, key=lambda v: abs(v - y)) - 170)}' for x, y in pts) + f'" fill="none" stroke="{GOLD}" stroke-width="4"/>'
+    b += t(40, 112, 'Natural pitch drifts', 23, MUTED) + t(40, 252, 'Flicks between notes', 23, GOLD)
+    b += t(375, 410, 'Believe, 1998', 32, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 452, 'Seven weeks at UK number one, MusicRadar says', 23, MUTED, 'middle')
+    return frame('Smooth pitch and stepped pitch', 'Two lines: a smooth drifting pitch line above and a stepped line below that flicks between notes.', b)
+
+
+def mus005():
+    b = _steps('', [('1999', 'a student', 'Shawn Fanning'), ('12 Feb 2001', 'appeal court', 'rules for the RIAA'), ('5 Mar 2001', 'injunction', 'songs removed')], y=100, h=170, size=26, sub=22)
+    b += t(375, 340, 'The service shut about three months later', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 392, 'Peak: 1.5 million sharing at once, Britannica', 23, GOLD, 'middle')
+    b += t(375, 430, 'or some 60 million users, History.com', 23, GOLD, 'middle')
+    b += t(375, 472, 'The sources do not reconcile the two figures', 21, MUTED, 'middle')
+    return frame('The rise and fall of Napster', 'Three steps: a student in 1999, an appeal court ruling in February 2001 and an injunction in March 2001.', b)
+
+
+def edition07_cover():
+    b = ''
+    nodes = [(120, 130), (260, 90), (380, 170), (230, 250), (100, 300), (340, 330)]
+    for i, (x, y) in enumerate(nodes):
+        for j, (x2, y2) in enumerate(nodes):
+            if j > i and (i + j) % 2 == 1:
+                b += f'<line x1="{x}" y1="{y}" x2="{x2}" y2="{y2}" stroke="{LINE}" stroke-width="3"/>'
+    for x, y in nodes:
+        b += f'<circle cx="{x}" cy="{y}" r="16" fill="{COPPER}"/>'
+    for i in range(30):
+        b += f'<rect x="{470 + i * 9}" y="90" width="{3 + (i * 5) % 4}" height="140" fill="{PAPER}"/>'
+    b += f'<path d="M 470 400 ' + ' '.join(f'L {470 + k * 20} {400 - (k % 3) * 22}' for k in range(1, 14)) + f'" fill="none" stroke="{GOLD}" stroke-width="5"/>'
+    b += t(40, 478, '1991', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2001', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Alternative, sampling and the file, 1991 to 2001', 'A network of linked dots, a bar code and a stepped pitch line.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
@@ -943,7 +1084,8 @@ SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 
                        'mus-035': mus035, 'mus-036': mus036, 'mus-037': mus037, 'mus-038': mus038, 'mus-039': mus039, 'mus-040': mus040,
                        'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover},
         'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover},
-        'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover}}
+        'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover},
+        'edition_07': {'mus-064': mus064, 'mus-065': mus065, 'mus-066': mus066, 'mus-010': mus010, 'mus-067': mus067, 'mus-068': mus068, 'mus-098': mus098, 'mus-069': mus069, 'mus-070': mus070, 'mus-071': mus071, 'mus-072': mus072, 'mus-005': mus005, 'edition-07': edition07_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])
