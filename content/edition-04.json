@@ -1,0 +1,797 @@
+{
+ "number": "04",
+ "title": "Charts, labels and festivals",
+ "headline": "When pop learned to count itself.",
+ "intro": "In 1958 Billboard put its charts into one list. A Brazilian guitarist quietened samba, Congress asked who was paying disc jockeys, and labels in Detroit and Memphis found their own sound in a house and a cinema. A cassette fitted a pocket, a band appeared on television, a folk singer plugged in, a studio stretched four tracks, and two festivals gathered the crowds.",
+ "arc": "In twelve years the chart, the label, the studio and the festival each became a way to organise popular music, and listeners gained television and the cassette.",
+ "cover_image": {
+  "image": "edition-04.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 04: a red box marked number one, a falling bar chart, a seven inch record and a small cassette, with the years 1958 and 1969 at the corners.",
+  "caption": "A chart topper, a record and a cassette, 1958 to 1969.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-029",
+   "title": "Billboard launches the Hot 100",
+   "year": "1958",
+   "country": "United States",
+   "image": "mus-029.svg",
+   "kind": "Original diagram",
+   "verb": "One list",
+   "alt": "Diagram with five earlier Billboard charts in dashed boxes on the left, an arrow, and a single numbered list headed Hot 100 and dated 4 August 1958 on the right.",
+   "caption": "Billboard names these earlier charts. Its page does not say the Hot 100 simply merged them.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Until August 1958 a record could be a hit in the shops, on jukeboxes or on the radio, and Billboard kept a separate chart for each.",
+   "people": [
+    "Ricky Nelson",
+    "Perez Prado",
+    "Sheb Wooley"
+   ],
+   "topics": [
+    "charts",
+    "Billboard",
+    "Hot 100",
+    "radio",
+    "jukebox"
+   ],
+   "sections": [
+    [
+     "The first chart",
+     "Billboard’s Hot 100 first appeared in the issue dated 4 August 1958. Ricky Nelson’s Poor Little Fool was number one. uDiscoverMusic says it edged out Perez Prado’s Patricia, and adds that Sheb Wooley’s Purple People Eater had topped Billboard’s previous survey in June 1958. Guinness World Records confirms Nelson as the first Hot 100 number one."
+    ],
+    [
+     "What went into it",
+     "Billboard’s own article, quoting a source it names as Stein, says the Hot 100 drew on radio disc jockey plays, jukebox activity and record sales. Radio playlists from across the country were weighted by market size, and the data was tabulated right up to the deadline. The page lists earlier Billboard charts for store sales, jukebox favourites, radio plays, sheet music and an honor roll of hits. It says these existed before the Hot 100, and does not say they were formally merged into it."
+    ],
+    [
+     "An admission",
+     "The same Billboard page quotes Stein saying that the chart “wasn’t entirely error-free or 100 percent accurate”, adding that this was 1958. That is a useful corrective to the idea that the first Hot 100 was a precise instrument. It was an early attempt to combine several kinds of evidence in a single ranking."
+    ],
+    [
+     "The editorial reading",
+     "Several answers to the question of what was popular became one. A song could now be described by a single position, and the number one spot became a headline in a way that three separate charts had not allowed. That is our reading of the change. The sources document the date, the first number one and the ingredients. They do not measure what the new chart did to radio programming or to what labels chose to release."
+    ]
+   ],
+   "limit": "The sources do not give the weighting formula, the number of stations sampled or how the earlier charts were treated after August 1958. The earlier charts are named as Billboard lists them, and it is not established that each ended that week. The accuracy admission is Stein’s own, about the first chart; nothing opened for this case audits later charts.",
+   "sources": [
+    [
+     "uDiscoverMusic · Billboard introduces the Hot 100",
+     "https://www.udiscovermusic.com/stories/billboard-introduces-hot-100"
+    ],
+    [
+     "Billboard · The first Hot 100 chart",
+     "https://www.billboard.com/?p=6655650"
+    ],
+    [
+     "Guinness World Records · First number one single on the Hot 100",
+     "https://www.guinnessworldrecords.com/world-records/101513-first-no-1-single-us"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-030",
+   "title": "João Gilberto and bossa nova",
+   "year": "1958",
+   "country": "Brazil",
+   "image": "mus-030.svg",
+   "kind": "Original diagram",
+   "verb": "Quieter, and new",
+   "alt": "Diagram of a nylon string guitar seen from the front with two labels: the thumb plays the bass drum part, the fingers play the other percussion parts.",
+   "caption": "Oscar Castro-Neves’s description of Gilberto’s guitar, quoted by the Smithsonian, shown as a diagram.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The summer of 1958 is remembered in Brazil as the season a new way of playing guitar and singing a samba came out of Rio.",
+   "people": [
+    "João Gilberto",
+    "Antônio Carlos Jobim",
+    "Vinicius de Moraes",
+    "Stan Getz",
+    "Oscar Castro-Neves",
+    "Ruy Castro"
+   ],
+   "topics": [
+    "bossa nova",
+    "samba",
+    "guitar",
+    "Rio de Janeiro"
+   ],
+   "sections": [
+    [
+     "A new beat on guitar",
+     "NPR calls summer 1958 the season of bossa nova and names Antônio Carlos Jobim, Vinicius de Moraes and João Gilberto among its makers. It quotes the historian Ruy Castro on Chega de Saudade as “the 1 minute and 59 seconds that changed everything”, and says it was the first composition to reveal Gilberto’s new beat on guitar, with Jobim’s harmonies and de Moraes’s lyrics."
+    ],
+    [
+     "How it was played",
+     "The Smithsonian says Gilberto began working out samba based beats on a nylon string guitar in 1955. Oscar Castro-Neves said he “imitated a whole samba ensemble”, using his thumb for the bass drum and his fingers for the other percussion. The magazine adds that Jobim helped him apply the style to Chega de Saudade, which became Gilberto’s first bossa nova hit. The result was quieter than the samba it came from."
+    ],
+    [
+     "Which song came first?",
+     "The sources do not agree on a single starting point. NPR says many historians consider Desafinado, by Jobim and Newton Mendonça, the first bossa nova song, while also treating Chega de Saudade as the song that first showed Gilberto’s guitar beat. Both are tied to the same summer and the same small circle of musicians, so we present them together rather than choosing."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a performing technique. One guitarist found a way to carry a rhythm section in his own hands. The Smithsonian later credits Gilberto’s collaboration with the saxophonist Stan Getz on an album that spent 96 weeks on the American charts and won four Grammys, including Album of the Year. Linking the 1958 technique to that outcome is our interpretation. The pages do not make the connection themselves."
+    ]
+   ],
+   "limit": "Neither page gives a recording or release date for Chega de Saudade beyond summer 1958. NPR’s account of Desafinado’s origin as a joke written for another singer is not used. The 96 week and Grammy figures are from the Smithsonian and are given without a year, which neither page supplies. Credit for founding the style is shared in the sources, not given to one man.",
+   "sources": [
+    [
+     "NPR · The birth of bossa nova",
+     "https://www.npr.org/2008/06/02/91087907/the-birth-of-bossa-nova"
+    ],
+    [
+     "Smithsonian Magazine · Remembering bossa nova pioneer João Gilberto",
+     "https://www.smithsonianmag.com/smart-news/remembering-bossa-nova-pioneer-joao-gilberto-180972578/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-031",
+   "title": "The payola hearings",
+   "year": "1959",
+   "country": "United States",
+   "image": "mus-031.svg",
+   "kind": "Original diagram",
+   "verb": "Following the money",
+   "alt": "Diagram of four boxes in a row reading record company, payment, disc jockey and airplay, with a dashed loop returning to the record company under the words a record that sounds popular.",
+   "caption": "The loop payola was meant to create, as History.com describes the practice.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A hit, the congressional investigators were told, could be bought at the radio station.",
+   "people": [
+    "Oren Harris",
+    "Alan Freed",
+    "Dick Clark",
+    "Wesley Hopkins",
+    "Stan Richard"
+   ],
+   "topics": [
+    "payola",
+    "radio",
+    "Congress",
+    "disc jockeys"
+   ],
+   "sections": [
+    [
+     "What payola was",
+     "History.com defines payola in the music business as paying for radio play in order to manufacture a hit. The hearings that made it a national story were led by Representative Oren Harris of Arkansas through the House subcommittee on legislative oversight, which had just finished investigating rigged television quiz shows. History.com puts the start of the hearings in February 1960."
+    ],
+    [
+     "What witnesses admitted",
+     "Wesley Hopkins of KYW in Cleveland admitted taking 12,000 dollars in “listening fees” from record companies across 1958 and 1959. Stan Richard of WILD in Boston admitted receiving thousands of dollars from record promoters, denied that it shaped what he played, and compared payola to a gift to a teacher. History.com adds that record companies had paid for a lavish disc jockey convention in Miami. Its entry for 11 February 1960 says President Eisenhower called payola an “issue of public morality” and that the Federal Communications Commission proposed making it a crime; the page does not say whether that became law."
+    ],
+    [
+     "Two careers",
+     "On 2 May 1960 Dick Clark finished his second day of testimony. He said he held stakes in 33 record labels, distributors and manufacturers, and that ABC had directed him to divest his music interests, including about 150 songs. History.com says Congress gave him a pass, and notes that Jamie Records returned him 31,700 dollars on an initial investment of 125. Alan Freed, who is credited with naming rock and roll, is called its biggest casualty, though the pages opened give no charges or dates for what happened to him."
+    ],
+    [
+     "The editorial reading",
+     "Payola turned an unseen habit into a public scandal about who decides what is heard. The hearings are often presented as a clean ending. History.com’s own wording is that they were widely seen as reorganising the practice rather than ending it, and we follow that. What the sources show is the conduct, the testimony and two reputations. They do not show how airplay worked afterwards."
+    ]
+   ],
+   "limit": "The supplied date label, 1959, is kept. The payments described fall in 1958 and 1959, but the hearings themselves, as both History.com pages date them, ran from February to May 1960. No hearing transcript was opened, so witness statements are as History.com reports them. The outcomes for Alan Freed and for any legislation are not documented in the pages opened and are not stated here.",
+   "sources": [
+    [
+     "History.com · Dick Clark survives the payola scandal",
+     "https://www.history.com/this-day-in-history/dick-clark-survives-the-payola-scandal"
+    ],
+    [
+     "History.com · The payola scandal heats up",
+     "https://www.history.com/this-day-in-history/february-11/the-payola-scandal-heats-up"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-032",
+   "title": "Motown is founded",
+   "year": "1959",
+   "country": "United States",
+   "image": "mus-032.svg",
+   "kind": "Original illustration",
+   "verb": "A house on West Grand",
+   "alt": "Illustration of a two storey house with a large sign reading Hitsville U.S.A. above the door, the year 1959 in the corner and the street address along the bottom.",
+   "caption": "An artist’s impression of the headquarters, not a photograph or a plan of the building.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Motown started in a house, and the museum that now occupies it calls the sound that came out of it the Sound of Young America.",
+   "people": [
+    "Berry Gordy",
+    "The Funk Brothers",
+    "The Supremes",
+    "Stevie Wonder"
+   ],
+   "topics": [
+    "Motown",
+    "Detroit",
+    "record labels",
+    "crossover"
+   ],
+   "sections": [
+    [
+     "The company",
+     "The Motown Museum says Motown Records was established in 1959 by Berry Gordy. Its home was 2648 West Grand Boulevard in Detroit, the original headquarters and recording studio, marked Hitsville U.S.A. Visitors can stand in Studio A. The museum names The Funk Brothers, The Supremes and Stevie Wonder among the musicians and describes Motown as an extended family of artists and songwriters."
+    ],
+    [
+     "A date that two sources split",
+     "The Smithsonian gives a more specific history. It says Gordy started Tamla Records on 12 January 1959 with an 800 dollar loan from his family, and that Tamla merged into Motown Record Corporation the following year. The museum treats 1959 as the founding of Motown itself. The two accounts can be reconciled by treating Tamla as the first label, but neither source says so."
+    ],
+    [
+     "What it built",
+     "The Smithsonian says Shop Around was Motown’s first single to sell more than a million copies, and that by 1971 the label had 110 Billboard Top 10 hits and had sold more 45s than any other American company. It also quotes a Fortune analysis crediting Gordy with finding tunes that appealed to Black and white listeners alike. It reports that Gordy hired white marketers and sometimes kept musicians off album covers, and that some Motown artists reported racism on tour."
+    ],
+    [
+     "The editorial reading",
+     "Motown is the case in this edition where the company is the invention. A house, a loan and a roster of musicians became one recognisable label identity. The hard question is how far the crossover strategy was choice and how far constraint, and the sources give choices and consequences without settling it. That reading of the strategy is ours, and the pages opened are not a history of how the label was run day to day."
+    ]
+   ],
+   "limit": "Two sources, one institutional and one a short magazine news piece. The 800 dollar loan, the million seller, the 110 hits and the 1971 sales claim come from the Smithsonian and are not independently checked. A royalty cheque anecdote in the same article is described as unconfirmed and is not used. Quality control, studio practice and the “Snakepit” studio room appear in popular accounts but not on the pages opened.",
+   "sources": [
+    [
+     "Motown Museum · About",
+     "https://www.motownmuseum.org/about"
+    ],
+    [
+     "Smithsonian Magazine · Motown Records, founded on this day in 1959",
+     "https://www.smithsonianmag.com/smart-news/motown-records-founded-on-this-day-in-1959-broke-racial-barriers-in-pop-music-180985803/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-033",
+   "title": "Dub and King Tubby",
+   "year": "1960s",
+   "country": "Jamaica",
+   "image": "mus-033.svg",
+   "kind": "Original diagram",
+   "verb": "Mixing as playing",
+   "alt": "Diagram of a mixing desk with five sliders feeding one rhythm track, which leads to two seven inch records: side A marked vocal and side B marked the version.",
+   "caption": "One rhythm track, two uses. The B side version is the form the Red Bull Music Academy describes by the mid 1970s.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Jamaican producers realised that a rhythm track recorded once could be used twice, and that the second use could be a mixing performance in itself.",
+   "people": [
+    "King Tubby",
+    "U-Roy",
+    "Cecil Rennie",
+    "Rudolph Redwood"
+   ],
+   "topics": [
+    "dub",
+    "reggae",
+    "sound systems",
+    "mixing",
+    "Jamaica"
+   ],
+   "sections": [
+    [
+     "The version",
+     "The Red Bull Music Academy says that putting an instrumental rhythm on one tape track left another track free for vocals. Those rhythm tracks were reused for dub and deejay “versions”, a practice Jamaican studios had adopted by the late 1960s. By the mid 1970s most reggae seven inch singles carried a version on the flip side, and DJs would turn the record over to follow the vocal with it. From 1976, on twelve inch singles, versions followed the vocal directly and formed a longer “discomix”."
+    ],
+    [
+     "King Tubby’s room",
+     "Osbourne Ruddock, King Tubby, worked from a home studio at 18 Drumilly Avenue in Kingston. The article says he bought an older 12 into 4 MCI console in 1972, after Byron Lee’s Dynamic Sounds upgraded to a 16 track facility, and treats 1972 as year zero for the classic dub sound. It reaches that date by inference from release evidence. Mixing was live: the console had a reverb send on each channel, three band equalisation and four group buses. Delay came from a separate tape machine, and a high pass filter fitted to the MCI was used as a sweeping effect."
+    ],
+    [
+     "Disputed ground",
+     "Nick Manasseh, who says he watched Tubby cut dubplates, recalls the clang effect as a large stick hitting a spring reverb. The article marks that as a firsthand recollection and not documented evidence. It also records that King Tubby’s Home Town Hi-Fi and Rudolph “Ruddy” Redwood’s system each claim to have been first to play versions, and says producers’ accounts often contradict each other. U-Roy is credited with pioneering toasting over rhythm tracks. The claim of a first dub album is left unsettled."
+    ],
+    [
+     "The editorial reading",
+     "Dub made the mixing desk a performing instrument and the version a product in its own right. The same recorded tracks could be rebuilt live, in front of a sound system crowd, and then put on the back of a single. That is our summary of what the described practices add up to. The article itself says early evidence is sparse and release dates and credits are unreliable, so this case is a statement of a practice more than a ruling on who did it first."
+    ]
+   ],
+   "limit": "The supplied date label, 1960s, is kept. The only source opened places the classic dub sound in the early 1970s, treats 1972 as year zero by inference and calls the evidence sparse. The late 1960s date applies to the reuse of rhythm tracks as versions, not to Tubby’s mixing. The article is one writer’s account based partly on oral history, and its descriptive adjectives are not used. No second independent source was opened.",
+   "sources": [
+    [
+     "Red Bull Music Academy · The roots of dub",
+     "https://daily.redbullmusicacademy.com/2018/08/the-roots-of-dub"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-034",
+   "title": "Stax Records",
+   "year": "1961",
+   "country": "United States",
+   "image": "mus-034.svg",
+   "kind": "Original diagram",
+   "verb": "A sloping floor",
+   "alt": "Side view of a former cinema with a sloped floor running down towards a microphone, a record shop at the entrance, and the words sloped floor above an arrow.",
+   "caption": "The sloped floor and the record shop are both features the Stax Museum describes. Proportions are not to scale.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A banker and his sister, a bank clerk, turned a former cinema in Memphis into a studio, and ran a record shop from its concession stand.",
+   "people": [
+    "Jim Stewart",
+    "Estelle Axton",
+    "Otis Redding",
+    "Jerry Wexler",
+    "Booker T. and the MGs"
+   ],
+   "topics": [
+    "Stax",
+    "Memphis",
+    "soul",
+    "record labels",
+    "distribution"
+   ],
+   "sections": [
+    [
+     "A small label becomes Stax",
+     "The Stax Museum says Jim Stewart, a banker by day and a country fiddle player by night, founded Satellite Records in early 1957, inspired by Sam Phillips. Its first record, Blue Roses, came out in October 1957. His older sister Estelle Axton mortgaged her house to buy an Ampex 350 recorder. In 1960 the studio moved from Brunswick, Tennessee, to a former cinema on McLemore Avenue in Memphis, and the name Stax was formed from the first two letters of Stewart and Axton."
+    ],
+    [
+     "The room",
+     "The museum says the cinema’s sloped floor helped deaden the sound and became part of the Stax sound. Axton ran the Satellite Record Shop in the concession stand, which paid the rent and brought neighbourhood visitors into the studio. The museum says the studio was always integrated, with people of different races working together."
+    ],
+    [
+     "Atlantic and the end of the first era",
+     "The museum says Cause I Love You by Rufus and Carla Thomas sold 40,000 copies regionally in 1960 and drew the attention of Atlantic’s Jerry Wexler, whose company took a master lease on the record and first refusal on Stax distribution. Otis Redding arrived in 1962 as a driver for Johnny Jenkins and was allowed to sing when Jenkins’s session went badly. In 1967 Warner Bros. bought Atlantic. The museum says Warner refused to return Stax’s master tapes, citing a clause giving Atlantic rights to its Stax recordings from 1960 to 1967, and took control of Sam and Dave. By the end of 1968, it says, Stax had lost one of its most successful acts and nearly all the songs it had recorded."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a place. A building, its floor and a shop front shaped how records were made, who came in and how the business was financed. The Atlantic arrangement then shows the cost of relying on a larger partner for distribution. That reading of the building and the deal is ours. The museum is the label’s own historian, and the account of the 1967 dispute is the museum’s account, not a settled legal finding."
+    ]
+   ],
+   "limit": "The supplied date label, 1961, is kept. The museum places the cinema move, the renaming and the Atlantic arrangement in 1960, and no event dated 1961 is used here. It is the only source opened, so its claims about integration, the sloped floor and the 1967 dispute are not independently confirmed. No sales or revenue figures beyond the 40,000 regional copies are used. The Booker T. and the MGs recordings are named by the museum but not described.",
+   "sources": [
+    [
+     "Stax Museum of American Soul Music · 1957 to 1968",
+     "https://staxmuseum.com/1957-1968/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-035",
+   "title": "Philips introduces the compact cassette",
+   "year": "1963",
+   "country": "Netherlands",
+   "image": "mus-035.svg",
+   "kind": "Original diagram",
+   "verb": "Small enough to carry",
+   "alt": "Drawing of a compact cassette with two reels in a clear window and a trapezoid base, labelled tape 3.81 millimetres wide, with the words pocket size was the aim above it.",
+   "caption": "The cassette and its tape width. The size target is from NPR’s account of Lou Ottens.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In August 1963 Philips showed a recorder and a tape cartridge that were meant to fit into a pocket, and then did something unusual with the format.",
+   "people": [
+    "Lou Ottens",
+    "Peter Goldmark"
+   ],
+   "topics": [
+    "cassette",
+    "Philips",
+    "licensing",
+    "portable audio",
+    "format"
+   ],
+   "sections": [
+    [
+     "The launch",
+     "Philips says it introduced its first compact cassette recorder in August 1963 at the Funkausstellung, the radio exhibition in Berlin. The Register gives the date as 30 August and names the recorder as the EL 3300. The format was first meant for dictation. Sound quality was not the aim: the Register says the EL 3300 reached only about 6 kilohertz, and a later model claimed 10."
+    ],
+    [
+     "Pocket size, and a free licence",
+     "NPR says Lou Ottens led the invention as head of new product development at Philips in Hasselt, Belgium, and that he used a small wooden block that fitted in a pocket as the model for the target size. The Register says the tape was 3.81 millimetres wide, following a single reel idea from Peter Goldmark of CBS, slightly wider than the eighth of an inch many people assume. The Register says Philips licensed the format free to other manufacturers and credits that with its wide adoption. NPR says Ottens advocated the free licence."
+    ],
+    [
+     "Counting cassettes",
+     "The Register says Philips claims about three billion cassettes were sold between 1963 and 1988. NPR, citing the Dutch newspaper NRC, reports about 100 billion cassettes sold, with no period. The first is a claim over twenty five years and the second is undated, so the two cannot be compared. We show both with their limits and do not choose between them."
+    ],
+    [
+     "The editorial reading",
+     "The turning point here is a business decision as much as a device. By giving the format away, Philips let rivals make the machines and let a standard become a habit. A cassette could be bought pre-recorded or filled at home, which meant listeners could take music out of the house and also make their own copies. That is our interpretation of consequences the sources only hint at. They document the launch, the size target, the licence and the claims of reach."
+    ]
+   ],
+   "limit": "The launch date of 30 August is The Register’s; Philips says August. The Register’s sales line is Philips’s own claim about 1963 to 1988. NPR’s 100 billion figure is attributed by NPR to the Dutch newspaper NRC and gives no period. The two cannot be reconciled from these pages and are not combined. Machine weight, battery type and price appear in popular accounts but were not found on the pages opened.",
+   "sources": [
+    [
+     "Philips · First Philips cassette recorder, 1963",
+     "https://www.philips.com/a-w/about/news/media-library/20190101-First-Philips-cassette-recorder-1963.html"
+    ],
+    [
+     "The Register · 50 years of the compact cassette",
+     "https://www.theregister.com/Print/2013/08/30/50_years_of_the_compact_cassette/"
+    ],
+    [
+     "NPR · Lou Ottens, inventor of the cassette tape, has died",
+     "https://www.npr.org/2021/03/10/975598869/lou-ottens-inventor-of-the-cassette-tape-has-died"
+    ]
+   ],
+   "table": {
+    "after": 2,
+    "caption": "Reported cassette sales. The two figures are not comparable and neither is audited.",
+    "head": [
+     "Source",
+     "Reported figure",
+     "Period",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "The Register, citing Philips",
+      "About 3 billion cassettes",
+      "1963 to 1988",
+      "Philips’s own claim, as the article reports it"
+     ],
+     [
+      "NPR, citing NRC",
+      "About 100 billion cassettes",
+      "Not specified",
+      "Second hand, and no period or basis is given"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-036",
+   "title": "The Beatles on The Ed Sullivan Show",
+   "year": "1964",
+   "country": "United States",
+   "image": "mus-036.svg",
+   "kind": "Original illustration",
+   "verb": "Into the living room",
+   "alt": "Illustration of a television set with a rabbit ear aerial showing four dark silhouettes standing in a row on a stage, with the words reported audience 73 million below.",
+   "caption": "An artist’s impression of a 1964 television. The silhouettes are generic and not likenesses.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "On Sunday 9 February 1964 a British group played to an American television audience whose size the reports agree on and nobody names a source for.",
+   "people": [
+    "The Beatles",
+    "Ed Sullivan",
+    "Brian Epstein",
+    "Jack Babb"
+   ],
+   "topics": [
+    "television",
+    "British Invasion",
+    "CBS",
+    "audience"
+   ],
+   "sections": [
+    [
+     "The broadcast",
+     "The Beatles appeared on CBS’s Ed Sullivan Show on Sunday 9 February 1964. The Smithsonian says they played All My Loving, Till There Was You, She Loves You, I Saw Her Standing There and I Want to Hold Your Hand, on a bill that also had the impressionist Frank Gorshin and the Broadway singer Georgia Brown. History.com confirms the first three songs and the date. Sullivan introduced them with “Ladies and gentlemen… the Beatles!”"
+    ],
+    [
+     "The booking",
+     "The Smithsonian says Sullivan sent a scout to Europe, and that his booker Jack Babb reached the Beatles’ manager Brian Epstein. It says Epstein pitched the band as the first “long haired boys” to perform at the invitation of Queen Elizabeth II, citing a recent performance for Princess Margaret. That is Epstein’s pitch as the article tells it, not a checked claim. Tickets were hard to get."
+    ],
+    [
+     "How many watched",
+     "Both pages say an estimated 73 million Americans watched. The Smithsonian adds that this was more than 60 percent of American television viewers that evening and calls it the most-watched television event of its time. Neither names the ratings source, and the figure is an estimate."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the delivery system. A single national broadcast put a foreign act in front of most of the country at the same moment, which no radio play or record release could do. That is our reading of why the date matters. The sources record the booking, the songs and the audience estimate. They do not measure what the appearance did to record sales or to the American music business."
+    ]
+   ],
+   "limit": "The 73 million audience and the 60 percent share are unsourced in both pages and are given as estimates. History.com’s page does not mention I Want to Hold Your Hand, and the Smithsonian’s five song list is not checked against a recording. The “first long haired boys” line is Epstein’s sales pitch. Broader claims about the effect on the industry are not supported by the sources opened and are not made.",
+   "sources": [
+    [
+     "Smithsonian Magazine · On this day in 1964, 73 million Americans tuned in",
+     "https://www.smithsonianmag.com/smart-news/on-this-day-in-1964-73-million-americans-tuned-in-to-watch-the-biggest-act-in-music-180985986/"
+    ],
+    [
+     "History.com · America meets the Beatles on The Ed Sullivan Show",
+     "https://www.history.com/this-day-in-history/february-9/america-meets-the-beatles-on-the-ed-sullivan-show"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-037",
+   "title": "The Moog synthesizer",
+   "year": "1964",
+   "country": "United States",
+   "image": "mus-037.svg",
+   "kind": "Original diagram",
+   "verb": "Portable electronics",
+   "alt": "Diagram of three blocks: a keyboard drawn with white and black keys, a generator and amplifier box, and a power supply box, with arrows and the sizes given by the museum.",
+   "caption": "The three parts of the Henry Ford’s prototype, with the museum’s dimensions.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The earliest Moog instrument that a museum holds was made as a collaboration between an engineer and a composer.",
+   "people": [
+    "Robert Moog",
+    "Herbert Deutsch"
+   ],
+   "topics": [
+    "synthesizer",
+    "Moog",
+    "electronic music",
+    "solid state"
+   ],
+   "sections": [
+    [
+     "The prototype",
+     "The Henry Ford holds a prototype synthesizer, object 82.68.1, which it dates to 1964 and 1965. The record says it was developed in collaboration between the engineer Robert Moog and the composer Herbert Deutsch. It has three parts: a keyboard 36.75 inches wide, a generator and amplifier measuring 19 by 10 by 7 inches, and a power supply 19 by 10 by 10 inches. It is metal and wood and is not on public display."
+    ],
+    [
+     "Why it is described as different",
+     "The museum says Moog’s solid state design was more portable and “musically superior” to earlier vacuum tube systems. Britannica says Moog’s synthesizers of the 1960s were more compact and affordable than earlier models and used voltage controlled oscillators, with keyboards that controlled voltage changes shaping pitch, timbre and attack and decay. The Henry Ford adds that the 1968 album Switched On Bach brought the Moog to a wider audience and that synthesizers quickly became a mainstay of popular music."
+    ],
+    [
+     "Who is credited",
+     "The museum credits both men for the prototype. Britannica’s short entry for Moog does not mention Deutsch. We give the museum’s account of the collaboration and do not say who contributed which part, because neither source does."
+    ],
+    [
+     "The editorial reading",
+     "The case is about a change of scale. An electronic instrument that fitted on a stage and could be played from a keyboard let musicians use electronic sound without a laboratory. That reading is ours. The sources document the prototype, its parts and the museum’s claim of its place in popular music. They do not show who first bought or played the instrument, or how many were sold."
+    ]
+   ],
+   "limit": "“Musically superior” is the museum’s opinion and is quoted as such. Neither source gives a model name, a price or sales figures. The dimensions are as stated in the record, which gives the power supply as 10.125 inches deep; it is rounded here to 10. No source opened says which musicians first used a Moog or when. The Henry Ford record gives 1964 to 1965 for the prototype; the label 1964 is kept.",
+   "sources": [
+    [
+     "The Henry Ford · Moog prototype synthesizer, 1964 to 1965",
+     "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/78356"
+    ],
+    [
+     "Britannica · Robert Moog",
+     "https://www.britannica.com/biography/Robert-Moog"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-038",
+   "title": "Bob Dylan goes electric at Newport",
+   "year": "1965",
+   "country": "United States",
+   "image": "mus-038.svg",
+   "kind": "Original diagram",
+   "verb": "Three songs and a row",
+   "alt": "Diagram titled Newport, 25 July 1965: why the booing, with three boxes reading poor sound mix, a very short set and electric guitars, each tagged to the person who gave the explanation.",
+   "caption": "The three explanations Britannica reports for the booing. The article treats them as competing accounts.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Everyone agrees that Dylan played with an electric band at Newport on 25 July 1965, and almost nobody agrees on what the crowd thought of it.",
+   "people": [
+    "Bob Dylan",
+    "Al Kooper",
+    "Paul Butterfield Blues Band",
+    "Pete Seeger",
+    "Alan Lomax",
+    "Albert Grossman",
+    "Peter Yarrow"
+   ],
+   "topics": [
+    "Newport Folk Festival",
+    "electric guitar",
+    "folk",
+    "live sound"
+   ],
+   "sections": [
+    [
+     "The set",
+     "Britannica says Dylan played Newport on 25 July 1965 with an electric band that included members of the Paul Butterfield Blues Band, the pianist Barry Goldberg and Al Kooper, on a solid body electric guitar. The set was three songs: Maggie’s Farm, Like a Rolling Stone and an early version of It Takes a Lot to Laugh, It Takes a Train to Cry. He later returned with an acoustic guitar, which most accounts credit to Peter Yarrow’s urging, and played Mr. Tambourine Man and It’s All Over Now, Baby Blue to thunderous applause."
+    ],
+    [
+     "Why the booing, if there was booing",
+     "The accounts differ about how hostile the crowd was. Robert Shelton reported immediate hostility. Anthony Scaduto described mostly bewildered silence with scattered booing that spread during Like a Rolling Stone. On causes, Eric von Schmidt, as cited by Scaduto and Bob Spitz, said a poor sound mix drowned out Dylan’s voice and that people at the back misread the shouting. Kooper said the booing was mainly about how short the set was, since only three songs had been rehearsed. Spitz adds that some booed once they realised the instruments would be amplified."
+    ],
+    [
+     "Backstage",
+     "Britannica says a confrontation likely took place at the sound board. Alan Lomax and Pete Seeger wanted the electricity cut, and Albert Grossman and Peter Yarrow opposed them and prevailed. The article says details vary across accounts. Whether Dylan had tears in his eyes is also disputed, with Greil Marcus and Scaduto saying yes and Kooper no."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a performance that audiences and later historians have given more than one meaning. What is solid is the date, the band, the three songs and the acoustic return. What is contested is why the room reacted as it did, and the contest matters because the same evening is told as a betrayal of folk, a technical failure or a short set. We treat it as unresolved. This is a case where the strongest evidence is the disagreement among witnesses."
+    ]
+   ],
+   "limit": "Britannica is the only source opened, and it is a feature that itself reports unresolved conflicts. No recording, programme or contemporary review was opened. Accounts of the crowd’s mood, the sound mix and the backstage dispute are given as reported and attributed, not resolved. Claims that the evening ended a folk era or began folk rock are not made, because the page does not make them.",
+   "sources": [
+    [
+     "Britannica · When Dylan went electric",
+     "https://www.britannica.com/story/when-dylan-went-electric"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-039",
+   "title": "Aretha Franklin records Respect",
+   "year": "1967",
+   "country": "United States",
+   "image": "mus-039.svg",
+   "kind": "Original diagram",
+   "verb": "Turning it around",
+   "alt": "Two panels side by side: Otis Redding in 1965 reached number 35, then an arrow to Aretha Franklin in 1967 with three additions listed and reached number one.",
+   "caption": "The two versions compared. The Library of Congress does not name the chart.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Otis Redding wrote and recorded Respect first, and his version reached number 35.",
+   "people": [
+    "Aretha Franklin",
+    "Carolyn Franklin",
+    "Otis Redding",
+    "Jerry Wexler"
+   ],
+   "topics": [
+    "soul",
+    "cover version",
+    "arrangement",
+    "Atlantic Records"
+   ],
+   "sections": [
+    [
+     "Two recordings",
+     "The Library of Congress says Redding wrote and recorded Respect and released it on Stax in 1965, a modest hit that reached number 35. Franklin’s version came two years later. The post says the key session was in New York, but does not name the studio or give an exact release date. Her producer Jerry Wexler first brought the song to her attention."
+    ],
+    [
+     "What she changed",
+     "Franklin’s sister Carolyn was at the piano. The post says the two women reworked the song’s tempo and phrasing, and that Carolyn helped add lyrics. Franklin added a bridge that borrows from Sam and Dave’s When Something Is Wrong with My Baby, and kept the spelling out of the word and the “TCB” reference. Her version reached number one, though the post does not say on which chart."
+    ],
+    [
+     "Standing",
+     "The Library calls the song an anthem for women, Black Americans, the bullied and anyone who has felt marginalised, and quotes Franklin’s autobiography describing it as a battle cry of the civil rights movement. It was among the first recordings inducted into the National Recording Registry in 2002."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is how much of a song’s meaning can change when the same words are sung by someone else with a different arrangement. The Library’s account of the added bridge, the spelling and the reworked phrasing supports that. Describing the record as a turning point for the civil rights movement or for women’s music is the Library’s and Franklin’s framing, and we report it as theirs."
+    ]
+   ],
+   "limit": "One institutional source was opened for this case. It gives no exact recording or release date, no studio name, and no chart name. The number 35 and number one positions are as stated there. Details of who contributed which lines are as the post states them; the opened page does not cite the sessions.",
+   "sources": [
+    [
+     "Library of Congress · Aretha Franklin and Respect",
+     "https://blogs.loc.gov/loc/2018/08/aretha-franklin-and-respect/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-040",
+   "title": "Sgt. Pepper’s Lonely Hearts Club Band",
+   "year": "1967",
+   "country": "United Kingdom",
+   "image": "mus-040.svg",
+   "kind": "Original diagram",
+   "verb": "Four tracks, stretched",
+   "alt": "Two tape machines drawn as four lanes each: the first has all four lanes filled, an arrow marked bounce leads to the second, where only lane one is filled, and the label 4 to 4 sits below.",
+   "caption": "A bounce moves the content of four tracks onto one, freeing three. Each move cost some quality.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Making the Beatles’ 1967 album meant doing, again and again, what a four track tape machine was not designed to do.",
+   "people": [
+    "George Martin",
+    "Giles Martin",
+    "Ken Townshend",
+    "John Lennon",
+    "Sam Okell"
+   ],
+   "topics": [
+    "four track",
+    "bouncing",
+    "ADT",
+    "Abbey Road",
+    "overdubbing"
+   ],
+   "sections": [
+    [
+     "The limits",
+     "Sound on Sound says the album was recorded between November 1966 and April 1967, taking most of an “unheard of” 700 hours in Abbey Road Studio 2, a figure the article does not source. Sessions used Studer J37 four track machines. When four tracks were full, they were bounced onto a single track of a second machine and more parts were added. Tape boxes were marked with notes such as “4 to 4”. The bounces reduced sound quality and limited stereo placement."
+    ],
+    [
+     "Tools for a workaround",
+     "The article says the Abbey Road engineer Ken Townshend invented artificial double tracking, in which a signal was fed to a second machine whose speed was varied by a few milliseconds and the two outputs mixed. It cites John Lennon’s vocal. Varispeed was also used creatively: She’s Leaving Home, for example, was raised by a semitone for the mono mix. The article lists direct injection of McCartney’s bass and close miked drums among the album’s innovations without detail."
+    ],
+    [
+     "One orchestra, two machines",
+     "For A Day in the Life, the orchestra was recorded on two tape machines started by hand, so they were not locked in phase. The final chord was recorded and mixed separately and spliced on. These details are from the remix engineers Giles Martin and Sam Okell, who worked on the 50th anniversary edition."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a studio working beyond its machine’s plan. Each constraint became a technique. That reading is ours. The pieces of evidence are specific: bounces, doubled voices, hand started machines. They do not show that this album started the idea of the studio as an instrument, since Les Paul’s multitrack work, covered in Edition 03, came earlier."
+    ]
+   ],
+   "limit": "The source is a specialist article from 2017 based on the remix engineers’ recollections. Okell says Mark Lewisohn’s session book has errors and gaps. The 700 hour figure and the claim of a first use of direct injection are the article’s and are not independently checked. The release date, cover design and Geoff Emerick’s role are not covered by the page and are not stated.",
+   "sources": [
+    [
+     "Sound on Sound · Inside Track: Sgt. Pepper’s Lonely Hearts Club Band",
+     "https://www.soundonsound.com/techniques/inside-track-sgt-peppers-lonely-hearts-club-band"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-041",
+   "title": "Monterey Pop Festival",
+   "year": "1967",
+   "country": "United States",
+   "image": "mus-041.svg",
+   "kind": "Original illustration",
+   "verb": "A stage for the new",
+   "alt": "Illustration of a curved festival stage under a pool of light with a guitar at the centre whose headstock is on fire, and the crowd shown as dark shapes along the bottom edge.",
+   "caption": "An artist’s impression of a festival stage with a burning guitar. It is not a photograph.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A festival put together in about six and a half weeks in June 1967 gave several performers their first large American audience.",
+   "people": [
+    "The Jimi Hendrix Experience",
+    "Janis Joplin",
+    "Otis Redding",
+    "Ravi Shankar",
+    "The Who",
+    "John Phillips",
+    "Lou Adler"
+   ],
+   "topics": [
+    "festival",
+    "live music",
+    "film",
+    "Summer of Love"
+   ],
+   "sections": [
+    [
+     "The festival",
+     "CBS News says the Monterey International Pop Festival was held over three days at the Monterey County Fairgrounds in California. It was organised by John Phillips of The Mamas and the Papas and his manager Lou Adler. The top ticket was 6.50 dollars, almost all acts played for charity and shows sold out each day. More than thirty artists played. The Library of Congress’s blog places it in mid June 1967."
+    ],
+    [
+     "Who played",
+     "The Library says The Beatles suggested The Who as a replacement on the bill, Ravi Shankar played his sitar for his largest audience to that point and became a household name, Otis Redding performed hits including Respect, and Janis Joplin’s performance with Big Brother and the Holding Company launched her solo career. CBS says it was Jimi Hendrix’s first American show with the Experience and that he set fire to his guitar. It adds that Joplin’s first set was not recorded, that she asked for another which was filmed, and that Clive Davis of Columbia Records signed her."
+    ],
+    [
+     "A film",
+     "CBS says D. A. Pennebaker’s documentary Monterey Pop was originally meant as an ABC television special, that the network’s head rejected the footage, and that the project became a film. Pennebaker’s team used early portable sound synced cameras."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the festival as a format: a short time to organise, a big bill, a charity purpose and a film to carry it beyond the site. CBS’s own claim that it gave birth to rock festivals is the article’s framing, and we treat it as a reading, not a fact. What the sources document is a single weekend in which several careers, a performance style and a way of presenting music reached new audiences."
+    ]
+   ],
+   "limit": "The festival dates are as CBS gives them for the 50th anniversary, 16 to 18 June, and as the Library places it, mid June 1967. Neither page gives an attendance figure. Both are summaries; no contemporary review or programme was opened. Claims about who suggested which acts are CBS’s, including that a coin toss put The Who first. The burning guitar is described by CBS and the Library; no image is used.",
+   "sources": [
+    [
+     "Library of Congress · The festival that changed American music",
+     "https://blogs.loc.gov/nls-music-notes/2016/06/the-festival-that-changed-american-music/"
+    ],
+    [
+     "CBS News · Monterey at 50: when rock festivals were born",
+     "https://www.cbsnews.com/news/monterey-at-50-when-rock-festivals-were-born/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-042",
+   "title": "Woodstock",
+   "year": "1969",
+   "country": "United States",
+   "image": "mus-042.svg",
+   "kind": "Original illustration",
+   "verb": "A field and a crowd",
+   "alt": "Illustration of a rural field seen from above with a stage at the top and a scatter of gold dots filling the field, a label reading about 450,000 an estimate in the corner.",
+   "caption": "An artist’s impression of a festival field with a stage. The dots are not a count.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A dairy farm in upstate New York hosted a festival in August 1969 that the United States now lists as a site of national significance.",
+   "people": [
+    "Max Yasgur",
+    "Richie Havens",
+    "Jimi Hendrix",
+    "Santana",
+    "Sly and the Family Stone",
+    "Michael Wadleigh"
+   ],
+   "topics": [
+    "festival",
+    "Woodstock",
+    "National Register of Historic Places",
+    "audience"
+   ],
+   "sections": [
+    [
+     "Where and when",
+     "The National Park Service says the festival ran from 15 to 18 August 1969 in rural Sullivan County, New York, near Bethel, on about 300 acres of farmland belonging to Max Yasgur’s dairy farm. The Rock and Roll Hall of Fame library notes that it was first planned for Wallkill, New York, and that Michael Wadleigh directed the film Woodstock: 3 Days of Peace and Music."
+    ],
+    [
+     "Who and how many",
+     "The Hall of Fame’s pages place Santana on the second day and note that Sly and the Family Stone also played. It lists Jimi Hendrix, Janis Joplin and Jefferson Airplane recordings without set times. The Park Service gives attendance as an estimated roughly 450,000 people."
+    ],
+    [
+     "A protected site",
+     "The festival site was listed on the National Register of Historic Places on 28 February 2017. The listing, managed through the Museum at Bethel Woods, calls it one of the most important cultural and social events of the second half of the twentieth century and a defining expression of the musical, cultural and political idealism of the 1960s."
+    ],
+    [
+     "The editorial reading",
+     "Woodstock is the case where a place became evidence. The National Register treats the site as nationally significant, which is a governmental judgement about its cultural meaning. What the sources document is a date range, a location, a crowd estimate and a protected status. They do not give ticket numbers, fence arrangements or weather, so we do not describe the logistics of the weekend here."
+    ]
+   ],
+   "limit": "The attendance figure is an estimate from the Park Service. The Rock and Roll Hall of Fame page is a collection of links and captions, and gives no set times or a performer list. The claim that Yasgur spoke before the closing is from a video description there and is not used. Claims about ticket sales, rain and the closing set were not found in the sources opened and are not made.",
+   "sources": [
+    [
+     "National Park Service · Woodstock Music Festival site",
+     "https://www.nps.gov/places/woodstock-music-festival-site.htm"
+    ],
+    [
+     "Rock and Roll Hall of Fame Library · Woodstock 1969",
+     "https://library.rockhall.com/greatest_festival_moments/woodstock_1969"
+    ]
+   ]
+  }
+ ]
+}

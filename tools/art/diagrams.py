@@ -366,10 +366,235 @@ def edition03_cover():
     return frame('Formats and sounds, 1948 to 1957', 'A long playing disc, a 45, and a pocket radio.', b)
 
 
+
+# ---------------------------------------------------------------- Edition 04
+
+def mus029():
+    b = ''
+    old = ['Sales in stores', 'Jukebox plays', 'Radio plays', 'Sheet music', 'Honor roll']
+    for i, r in enumerate(old):
+        y = 40 + i * 78
+        b += box(30, y, 270, 58, PANEL, LINE, dash='6 5') + t(165, y + 39, r, 27, MUTED, 'middle')
+    b += t(165, 30, 'Earlier charts', 24, GOLD, 'middle', weight=600)
+    b += arrow(312, 245, 392, 245)
+    b += box(410, 40, 310, 392, PANEL, COPPER)
+    b += t(565, 92, 'Hot 100', 40, GOLD, 'middle', SERIF, style='italic') + t(565, 126, '4 August 1958', 24, MUTED, 'middle')
+    for i in range(7):
+        y = 160 + i * 38
+        b += f'<rect x="440" y="{y}" width="250" height="26" rx="4" fill="{"#a8392f" if i == 0 else LINE}"/>'
+        b += t(452, y + 20, str(i + 1), 20, PAPER, weight=700)
+    b += t(565, 472, 'one list, 100 titles', 26, PAPER, 'middle')
+    return frame('One chart replaces several', 'Five earlier Billboard charts in dashed boxes and a single numbered list headed Hot 100.', b)
+
+
+def mus030():
+    b = f'<ellipse cx="330" cy="310" rx="130" ry="108" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<circle cx="330" cy="300" r="34" fill="{INKB}" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<rect x="318" y="30" width="26" height="250" rx="6" fill="#2a1a12" stroke="{COPPER}" stroke-width="3"/>'
+    for x in (322, 328, 334, 340):
+        b += f'<line x1="{x}" y1="40" x2="{x}" y2="395" stroke="{PAPER}" stroke-width="1.5" stroke-opacity=".7"/>'
+    b += arrow(540, 150, 358, 322)
+    b += box(520, 70, 210, 76, PANEL, COPPER) + t(625, 104, 'Thumb', 28, GOLD, 'middle', weight=700) + t(625, 134, 'the bass drum', 24, PAPER, 'middle')
+    b += arrow(540, 400, 392, 330)
+    b += box(520, 372, 210, 76, PANEL, COPPER) + t(625, 406, 'Fingers', 28, GOLD, 'middle', weight=700) + t(625, 436, 'the other drums', 24, PAPER, 'middle')
+    b += t(30, 476, 'Oscar Castro-Neves on Gilberto', 24, MUTED)
+    return frame('A samba ensemble on one guitar', 'A nylon string guitar with two labels: thumb for the bass drum, fingers for the other percussion.', b)
+
+
+def mus031():
+    b = ''
+    steps = [('Record company', 20), ('Payment', 205), ('Disc jockey', 390), ('Airplay', 575)]
+    for i, (n, x) in enumerate(steps):
+        b += box(x, 150, 155, 100, PANEL, COPPER if i == 1 else LINE)
+        for j, w in enumerate(n.split(' ')):
+            b += t(x + 77, 196 + j * 32 if ' ' in n else 208, w, 26, PAPER, 'middle', weight=600)
+        if i < 3:
+            b += arrow(x + 160, 200, x + 200, 200)
+    b += f'<path d="M 652 262 L 652 330 L 98 330 L 98 262" fill="none" stroke="{GOLD}" stroke-width="3" stroke-dasharray="8 6"/>'
+    b += arrow(98, 296, 98, 264)
+    b += t(375, 372, 'a record that sounds popular', 28, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 70, 'How payola worked, as History.com defines it', 26, PAPER, 'middle')
+    b += t(375, 440, 'Congressional hearings: February to May 1960', 25, MUTED, 'middle')
+    return frame('Payment for airplay', 'Four boxes in a row: record company, payment, disc jockey, airplay, with a loop back to the record company.', b)
+
+
+def mus032():
+    b = f'<rect x="0" y="420" width="750" height="80" fill="#120c16"/><line x1="0" y1="420" x2="750" y2="420" stroke="{LINE}" stroke-width="2"/>'
+    b += f'<rect x="150" y="190" width="450" height="230" fill="#3a2a40" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<polygon points="130,194 375,70 620,194" fill="#4a2f3a" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<rect x="195" y="130" width="360" height="62" fill="{INK}" stroke="{GOLD}" stroke-width="3"/>' + t(375, 174, 'HITSVILLE U.S.A.', 38, GOLD, 'middle', SERIF, weight=700)
+    b += f'<rect x="335" y="300" width="80" height="120" fill="{INK}" stroke="{COPPER}" stroke-width="3"/>'
+    for x in (200, 470):
+        b += f'<rect x="{x}" y="250" width="80" height="70" fill="#e9c9a0" fill-opacity=".85" stroke="{COPPER}" stroke-width="3"/>'
+    b += t(375, 468, '2648 West Grand Boulevard, Detroit', 25, PAPER, 'middle')
+    b += t(40, 60, '1959', 44, GOLD, font=SERIF, style='italic')
+    return frame('A house used as a studio, illustrated', 'A two storey house with a sign reading Hitsville U.S.A.', b)
+
+
+def mus033():
+    b = box(30, 40, 330, 250, PANEL, LINE)
+    b += t(195, 74, 'Mixing desk', 25, GOLD, 'middle', weight=600)
+    for i in range(5):
+        x = 62 + i * 60
+        b += f'<line x1="{x}" y1="104" x2="{x}" y2="262" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        b += f'<rect x="{x - 15}" y="{130 + (i * 37) % 90}" width="30" height="20" rx="3" fill="{COPPER}"/>'
+    b += arrow(195, 296, 195, 346)
+    b += box(30, 352, 330, 90, PANEL, COPPER) + t(195, 388, 'One rhythm track', 28, PAPER, 'middle', weight=600) + t(195, 421, 'reused', 24, MUTED, 'middle')
+    b += disc(560, 150, 108, 6, 30, 4)
+    b += t(560, 156, 'A', 30, INK, 'middle', weight=700)
+    b += t(560, 284, 'Side A: vocal', 27, PAPER, 'middle')
+    b += disc(560, 370, 70, 4, 22, 3)
+    b += t(560, 378, 'B', 26, INK, 'middle', weight=700)
+    b += t(560, 470, 'Side B: the version', 27, GOLD, 'middle')
+    b += arrow(366, 396, 468, 376)
+    return frame('Vocal and version', 'A mixing desk feeding one rhythm track to two seven inch sides, a vocal on side A and a version on side B.', b)
+
+
+def mus034():
+    b = f'<polygon points="40,150 710,190 710,420 40,420" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/>'
+    b += f'<polygon points="40,330 710,420 40,420" fill="#3a2a40" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<line x1="40" y1="330" x2="710" y2="420" stroke="{GOLD}" stroke-width="5"/>'
+    b += f'<rect x="40" y="120" width="30" height="210" fill="{INK}" stroke="{LINE}" stroke-width="2"/>'
+    b += t(75, 110, 'former cinema, McLemore Avenue', 24, MUTED)
+    b += f'<line x1="480" y1="360" x2="480" y2="402" stroke="{COPPER}" stroke-width="4"/><circle cx="480" cy="352" r="12" fill="{GOLD}"/>'
+    b += arrow(300, 250, 300, 316) + t(300, 236, 'sloped floor', 27, GOLD, 'middle', weight=600)
+    b += f'<rect x="590" y="248" width="120" height="110" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/>' + t(650, 292, 'Record', 24, PAPER, 'middle') + t(650, 322, 'shop', 24, PAPER, 'middle')
+    b += t(375, 470, 'Stax, renamed in 1960', 27, PAPER, 'middle')
+    return frame('A cinema becomes a studio', 'A side view of a building with a sloping floor, a microphone, and a record shop at the entrance.', b)
+
+
+def mus035():
+    b = f'<rect x="130" y="110" width="490" height="300" rx="22" fill="#3a2a40" stroke="{COPPER}" stroke-width="4"/>'
+    b += f'<rect x="170" y="150" width="410" height="120" rx="10" fill="{PAPER}"/><rect x="200" y="176" width="350" height="70" rx="8" fill="{INK}"/>'
+    for cx in (270, 480):
+        b += f'<circle cx="{cx}" cy="211" r="30" fill="{PAPER}"/><circle cx="{cx}" cy="211" r="12" fill="{INK}"/>'
+    b += f'<polygon points="200,410 230,330 520,330 550,410" fill="{INK}" stroke="{COPPER}" stroke-width="3"/>'
+    b += t(375, 316, 'tape, 3.81 mm wide', 26, GOLD, 'middle', weight=600)
+    b += t(375, 462, 'Compact Cassette, shown at Berlin, 1963', 26, PAPER, 'middle')
+    b += t(375, 68, 'Pocket size was the aim', 30, PAPER, 'middle', SERIF, style='italic')
+    return frame('A cassette, drawn', 'A compact cassette with two reels and a note that the tape is 3.81 millimetres wide.', b)
+
+
+def mus036():
+    b = f'<rect x="150" y="60" width="450" height="340" rx="40" fill="#3a2418" stroke="{COPPER}" stroke-width="5"/>'
+    b += f'<rect x="185" y="95" width="380" height="270" rx="26" fill="#17202a" stroke="{LINE}" stroke-width="3"/>'
+    b += f'<polygon points="375,60 300,10 320,6 375,48 430,6 450,10" fill="none" stroke="{COPPER}" stroke-width="4"/>'
+    for i, x in enumerate((250, 320, 430, 500)):
+        b += figure(x, 365, 190, 30)
+    b += f'<rect x="215" y="330" width="320" height="8" fill="{GOLD}" fill-opacity=".5"/>'
+    b += f'<rect x="250" y="400" width="250" height="26" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/>'
+    b += t(375, 476, 'Reported audience: 73 million', 28, GOLD, 'middle', weight=600)
+    return frame('A television audience, illustrated', 'A television set showing four silhouettes on a stage.', b)
+
+
+def mus037():
+    b = ''
+    b += box(20, 60, 330, 160, PANEL, COPPER) + t(185, 112, 'Keyboard', 30, GOLD, 'middle', weight=700) + t(185, 146, '36.75 in wide', 24, PAPER, 'middle')
+    for i in range(14):
+        x = 40 + i * 22
+        b += f'<rect x="{x}" y="164" width="20" height="46" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>'
+        if i % 7 not in (2, 6):
+            b += f'<rect x="{x + 14}" y="164" width="12" height="28" fill="{INK}"/>'
+    b += arrow(356, 140, 410, 140)
+    b += box(414, 60, 316, 160, PANEL, LINE) + t(572, 112, 'Generator and', 27, GOLD, 'middle', weight=700) + t(572, 146, 'amplifier', 27, GOLD, 'middle', weight=700) + t(572, 188, '19 by 10 by 7 in', 23, PAPER, 'middle')
+    b += arrow(572, 226, 572, 296)
+    b += box(414, 300, 316, 120, PANEL, LINE) + t(572, 352, 'Power supply', 27, GOLD, 'middle', weight=700) + t(572, 390, '19 by 10.1 by 10 in', 23, PAPER, 'middle')
+    b += t(185, 330, 'The Henry Ford', 28, PAPER, 'middle') + t(185, 364, 'prototype, 1964 to 1965', 25, MUTED, 'middle')
+    b += t(375, 470, 'Solid state, lighter than valve systems', 26, GOLD, 'middle')
+    return frame('The parts of the prototype', 'Three blocks: a keyboard, a generator and amplifier, and a power supply, with measurements from the museum record.', b)
+
+
+def mus038():
+    b = t(375, 52, 'Newport, 25 July 1965: why the booing?', 28, PAPER, 'middle', weight=600)
+    items = [('Poor sound mix', 'Eric von Schmidt'), ('A very short set', 'Al Kooper'), ('Electric guitars', 'Other accounts')]
+    for i, (a, w) in enumerate(items):
+        x = 30 + i * 235
+        b += box(x, 100, 215, 230, PANEL, COPPER if i == 2 else LINE)
+        b += t(x + 107, 190, a.split(' ', 1)[0], 29, GOLD, 'middle', weight=700) + t(x + 107, 228, a.split(' ', 1)[1], 29, GOLD, 'middle', weight=700)
+        b += t(x + 107, 288, w, 23, MUTED, 'middle')
+    b += t(375, 392, 'Three songs rehearsed. Accounts differ.', 27, PAPER, 'middle')
+    b += t(375, 440, 'Dylan then played two acoustic songs', 25, MUTED, 'middle')
+    return frame('Rival explanations', 'Three boxes: poor sound mix, a very short set, electric guitars, each linked to who offered the explanation.', b)
+
+
+def mus039():
+    b = box(30, 70, 320, 300, PANEL, LINE)
+    b += t(190, 120, 'Otis Redding', 30, GOLD, 'middle', weight=700) + t(190, 156, '1965, Stax', 25, MUTED, 'middle')
+    b += t(190, 276, '#35', 90, PAPER, 'middle', SERIF, style='italic')
+    b += arrow(358, 220, 394, 220)
+    b += box(400, 70, 320, 300, PANEL, COPPER)
+    b += t(560, 120, 'Aretha Franklin', 30, GOLD, 'middle', weight=700) + t(560, 156, '1967', 25, MUTED, 'middle')
+    b += lines(560, 214, ['a new bridge', 'the spelling', 'the TCB line'], 26, 38, anchor='middle')
+    b += t(560, 346, 'reached #1', 30, GOLD, 'middle', weight=700)
+    b += t(375, 440, 'The Library of Congress does not name the chart', 24, MUTED, 'middle')
+    return frame('One song, two versions', 'Two panels comparing Otis Redding in 1965 at number 35 with Aretha Franklin in 1967 at number one, with her additions listed.', b)
+
+
+def mus040():
+    b = ''
+    def tape(x, y, name, fills):
+        d = box(x, y, 300, 250, PANEL, LINE) + t(x + 150, y + 38, name, 26, GOLD, 'middle', weight=700)
+        for i in range(4):
+            yy = y + 66 + i * 44
+            d += f'<rect x="{x + 24}" y="{yy}" width="252" height="30" rx="4" fill="{COPPER if fills[i] else INKB}" stroke="{LINE}" stroke-width="2"/>'
+            d += t(x + 40, yy + 23, str(i + 1), 21, PAPER if fills[i] else MUTED, weight=700)
+        return d
+    b += tape(30, 70, 'Machine 1', [1, 1, 1, 1])
+    b += tape(420, 70, 'Machine 2', [1, 0, 0, 0])
+    b += arrow(336, 170, 414, 170) + t(375, 146, 'bounce', 23, GOLD, 'middle', weight=700)
+    b += t(375, 372, '"4 to 4"', 34, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 412, 'Four tracks became one, leaving three free', 25, MUTED, 'middle')
+    b += t(375, 462, 'Each bounce cost some sound quality', 25, PAPER, 'middle')
+    return frame('Bouncing on four tracks', 'Two tape machines drawn as four lanes each: a full machine feeding one track of a second machine.', b)
+
+
+def mus041():
+    b = '<defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ba82" stop-opacity=".3"/><stop offset="1" stop-color="#f3ba82" stop-opacity=".03"/></linearGradient></defs>'
+    b += '<polygon points="250,0 500,0 700,440 60,440" fill="url(#beam)"/>'
+    b += f'<rect x="0" y="420" width="750" height="80" fill="#120c16"/><line x1="0" y1="420" x2="750" y2="420" stroke="{LINE}" stroke-width="2"/>'
+    b += f'<path d="M 120 420 L 120 300 Q 375 190 630 300 L 630 420 Z" fill="#2c202e" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<rect x="300" y="290" width="14" height="86" fill="{COPPER}"/>'
+    b += f'<ellipse cx="307" cy="392" rx="46" ry="30" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/><circle cx="307" cy="392" r="9" fill="{INKB}"/>'
+    b += f'<path d="M 307 296 C 270 260 300 220 330 180 C 336 220 360 230 350 270 C 372 246 372 214 358 190 C 400 220 400 270 360 300 Z" fill="#e0662c" stroke="{GOLD}" stroke-width="3" transform="translate(-26 4)"/>'
+    for i in range(30):
+        b += f'<circle cx="{40 + (i * 53) % 680}" cy="{448 + (i * 7) % 40}" r="{8 + i % 3}" fill="{INKB}"/>'
+    b += t(375, 70, 'June 1967', 44, GOLD, 'middle', SERIF, style='italic')
+    return frame('A festival stage, illustrated', 'A curved stage under lights with a burning guitar in the centre and the audience in silhouette at the bottom.', b)
+
+
+def mus042():
+    b = f'<rect x="0" y="0" width="750" height="500" fill="#23301f" fill-opacity=".35"/>'
+    b += f'<path d="M 0 360 Q 190 300 375 340 T 750 320 L 750 500 L 0 500 Z" fill="#2e3a24" fill-opacity=".7"/>'
+    b += f'<rect x="300" y="60" width="150" height="70" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/>' + t(375, 105, 'Stage', 28, PAPER, 'middle', weight=700)
+    for i in range(260):
+        x = 40 + (i * 97) % 670
+        y = 150 + (i * 53) % 280
+        if abs(x - 375) < 90 and y < 190:
+            continue
+        b += f'<circle cx="{x}" cy="{y}" r="4" fill="{GOLD}" fill-opacity=".75"/>'
+    b += t(30, 60, '15 to 18', 34, GOLD, font=SERIF, style='italic') + t(30, 94, 'August 1969', 28, PAPER)
+    b += box(480, 380, 250, 90, PANEL, COPPER) + t(605, 418, 'About 450,000', 28, GOLD, 'middle', weight=700) + t(605, 452, '(an estimate)', 24, PAPER, 'middle')
+    return frame('A field and a stage, illustrated', 'A rural field with a stage at the top and dots for an estimated crowd of 450,000.', b)
+
+
+def edition04_cover():
+    b = f'<rect x="40" y="250" width="120" height="200" rx="10" fill="#a8392f" stroke="{GOLD}" stroke-width="3"/>' + t(100, 322, '1', 100, GOLD, 'middle', SERIF, style='italic')
+    for i, h in enumerate((200, 150, 110, 80, 60)):
+        b += f'<rect x="{190 + i * 52}" y="{450 - h}" width="42" height="{h}" fill="{COPPER if i else GOLD}"/>'
+    b += disc(500, 140, 110, 6, 36, 4)
+    b += f'<rect x="560" y="300" width="150" height="100" rx="14" fill="#3a2a40" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<circle cx="610" cy="350" r="18" fill="{PAPER}"/><circle cx="660" cy="350" r="18" fill="{PAPER}"/>'
+    b += t(40, 60, '1958', 52, GOLD, font=SERIF, style='italic') + t(710, 478, '1969', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Charts, labels and festivals, 1958 to 1969', 'A chart topper, a seven inch disc, a cassette and a rising list.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
-                       'mus-027': mus027, 'mus-028': mus028, 'edition-03': edition03_cover}}
+                       'mus-027': mus027, 'mus-028': mus028, 'edition-03': edition03_cover},
+        'edition_04': {'mus-029': mus029, 'mus-030': mus030, 'mus-031': mus031, 'mus-032': mus032, 'mus-033': mus033, 'mus-034': mus034,
+                       'mus-035': mus035, 'mus-036': mus036, 'mus-037': mus037, 'mus-038': mus038, 'mus-039': mus039, 'mus-040': mus040,
+                       'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])
