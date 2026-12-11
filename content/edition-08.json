@@ -1,0 +1,669 @@
+{
+ "number": "08",
+ "title": "Downloads to streaming",
+ "headline": "When music stopped being a thing you bought.",
+ "intro": "A player that held a thousand songs, a store that charged 99 cents, and a band that let fans choose the price. A video site, a phone, a singer made of software and a streaming service followed. Each opened a new route from the maker to the listener.",
+ "arc": "From 2001 to 2008 the copy became a download and then a stream, as new devices and sites changed who could be heard.",
+ "cover_image": {
+  "image": "edition-08.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 08: a portable player with a screen and wheel at left, a cloud shape above a row of sound bars at right, with the years 2001 and 2008 at the corners.",
+  "caption": "A player, a cloud and a row of sound bars, 2001 to 2008.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-073",
+   "title": "Apple launches the iPod",
+   "year": "2001",
+   "country": "United States",
+   "image": "mus-073.svg",
+   "kind": "Original diagram",
+   "verb": "Putting a thousand songs in a pocket",
+   "alt": "Four tiles: price 399 dollars, 5 gigabytes, 6.5 ounces and 10 hours of battery, with the dates 23 October and 10 November 2001.",
+   "caption": "The specification as Apple’s own announcement gives it. Every claim is the company’s.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Apple’s first iPod held about a thousand songs, according to the company’s own announcement.",
+   "people": [
+    "Steve Jobs",
+    "John Mayer"
+   ],
+   "topics": [
+    "iPod",
+    "portable player",
+    "Apple",
+    "hard drive"
+   ],
+   "sections": [
+    [
+     "The announcement",
+     "Apple’s press release is dated 23 October 2001 and says the iPod would be available from Saturday 10 November. It gives a suggested price of 399 dollars, a 5 gigabyte hard drive that holds up to 1,000 CD quality songs, a weight of 6.5 ounces and a rechargeable lithium polymer battery lasting up to ten hours of continuous music. A built in FireWire port moves music across. Apple says a CD can be copied in under ten seconds and 1,000 songs in under ten minutes, and calls this thirty times faster than players using USB."
+    ],
+    [
+     "How it was described",
+     "Steve Jobs is quoted in the release as saying that with iPod, listening to music would never be the same again. The release says the player is only 20 per cent of the volume of existing hard drive players, without naming them. It describes automatic syncing and charging only in terms of a Mac running iTunes 2 and does not say whether Windows computers were supported."
+    ],
+    [
+     "Five years on",
+     "A second Apple release, dated 9 April 2007, says the 100 millionth iPod had been sold, which the company called the fastest selling music player in history, about five and a half years after the first sale in November 2001. It reports that the iTunes store had sold over 2.5 billion songs. The singer John Mayer is quoted saying that without the iPod, digital music might have been organised around files and folders and not songs and albums. These are the company’s selected testimonials."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the arrival of a library you could carry as a consumer product, with the price and size stated. That reading is ours. The documents are promotional, and none supplies independent testing, sales in the first year or a comparison with other players. The 100 million figure is Apple’s and has no stated time period beyond the dates given."
+    ]
+   ],
+   "limit": "Both sources are Apple press releases, so every claim is the company’s own. Dimensions, Windows support and first year sales are not given. The comparison with other players and the speed claim are not independently checked. A TechCrunch article on the research list was not opened.",
+   "sources": [
+    [
+     "Apple · Apple presents iPod",
+     "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/"
+    ],
+    [
+     "Apple · 100 million iPods sold",
+     "https://www.apple.com/newsroom/2007/04/09100-Million-iPods-Sold/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-006",
+   "title": "Apple opens the iTunes Music Store",
+   "year": "2003",
+   "country": "United States",
+   "image": "mus-006.svg",
+   "kind": "Original diagram",
+   "verb": "Pricing a song at 99 cents",
+   "alt": "Three steps: the store opens on 28 April 2003, over 200,000 songs from five major labels, and over a million songs sold in the first week.",
+   "caption": "The launch and the first week, from two Apple press releases.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A song cost 99 cents and the store was open only to people in the United States with a Mac.",
+   "people": [
+    "Steve Jobs",
+    "Roger Ames",
+    "Doug Morris"
+   ],
+   "topics": [
+    "iTunes",
+    "downloads",
+    "Apple",
+    "record labels",
+    "pricing"
+   ],
+   "sections": [
+    [
+     "The launch",
+     "Apple’s release of 28 April 2003 says the iTunes Music Store opened with over 200,000 songs at 99 cents each and no subscription. It lists BMG, EMI, Sony Music Entertainment, Universal and Warner as the labels, adds exclusive tracks from over 20 artists, and says every song has a free 30 second preview. The release says customers needed a Mac running iTunes 4, a recent version of Mac OS X and a credit card with a US billing address. It names no Windows version."
+    ],
+    [
+     "The rules",
+     "Buyers could burn songs to an unlimited number of CDs for personal use, play them on an unlimited number of iPods and on up to three Macs. The audio was AAC at 128 kilobits a second. Steve Jobs is quoted saying that consumers do not want to be treated like criminals and that artists do not want their valuable work stolen. The release does not say whether all 200,000 songs came from the five named labels."
+    ],
+    [
+     "The first week",
+     "A second release dated 5 May 2003 says over one million songs were sold in the first week and that over half of the sales were full albums. It quotes Warner Music’s chairman Roger Ames calling the total totally unexpected and Universal’s Doug Morris calling it an over the top success. No money totals are given."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a fixed price and a set of usage rules agreed with the major labels for a legal download. That is the sequence the releases document. They do not show how many sales displaced file sharing, and they are the company’s account. The numbers are the first week only, and we make no claim about the longer run of the service."
+    ]
+   ],
+   "limit": "Both sources are Apple’s own releases. No revenue is given, and the later five million download milestone on the research list was not opened. Windows availability and the album price are not stated. The quotations are the company’s selected ones.",
+   "sources": [
+    [
+     "Apple · Apple launches the iTunes Music Store",
+     "https://www.apple.com/uk/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    ],
+    [
+     "Apple · iTunes Music Store sells over one million songs in first week",
+     "https://www.apple.com/newsroom/2003/05/05iTunes-Music-Store-Sells-Over-One-Million-Songs-in-First-Week/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-074",
+   "title": "MySpace as a music discovery platform",
+   "year": "2003",
+   "country": "United States",
+   "image": "mus-074.svg",
+   "kind": "Original diagram",
+   "verb": "Giving bands a page",
+   "alt": "A band page with five labelled boxes for music, photos, show dates, blog and bulletins, and notes on 49 million members in January 2006.",
+   "caption": "What a band could put on a MySpace page, as one newspaper described it in 2006.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Pages on MySpace were free, and bands used them for music, photos and show dates.",
+   "people": [
+    "Chris Cannon",
+    "Greg Joseph",
+    "Matt Hanzes",
+    "Gary Strutt"
+   ],
+   "topics": [
+    "MySpace",
+    "social networking",
+    "unsigned bands",
+    "online promotion"
+   ],
+   "sections": [
+    [
+     "What bands did",
+     "The Pittsburgh Post-Gazette, writing on 15 January 2006, says bands set up personal pages with music, photos, show dates, blogs and messages, and that the friend list is the key feature. Bands send bulletins to friends to promote shows or recordings, and add friends to similar artists’ pages hoping fans click through. Pages are free, and the paper quotes Matt Hanzes of Black Tie Revue saying some bands have only a MySpace page and no website."
+    ],
+    [
+     "Scale",
+     "The article says membership was quickly approaching 49 million and growing by about 4 million a month. It cites The Shins with about 22,300 friends, says Beck and Madonna used the site to build buzz for albums, and reports that a MySpace label was distributed through Interscope and that some bands were signed after being found there. The article gives no detail of those arrangements."
+    ],
+    [
+     "Voices from the scene",
+     "Greg Joseph of the Clarks says mailing show flyers used to take three days and now takes about five minutes. Gary Strutt of Science Fiction Idols says the roughly 1,100 friends include people who are not fans. In late 2004, according to the article, Chris Cannon of Johnsons Big Band thought the site young enough to be dismissed as another Friendster."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is that a band could reach listeners without a record deal or a website. That is our reading of the examples. The article treats MySpace as a general social network in which bands were users, and gives no figure for how many of the members were musicians or how much listening happened there."
+    ]
+   ],
+   "limit": "The supplied label, 2003, is kept, but the article gives no launch year and does not say MySpace began as a music platform. It describes it as a general social network. Founders, launch date and the Interscope arrangement are not covered. The Post-Gazette piece is a 2006 snapshot. Claims about discovery outcomes rest on examples the paper chose.",
+   "sources": [
+    [
+     "Pittsburgh Post-Gazette · MySpace, a must place for those in the bands",
+     "https://www.post-gazette.com/business/tech-news/2006/01/15/MySpace-a-must-place-for-those-in-the-bands/stories/200601150210"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-075",
+   "title": "YouTube is founded",
+   "year": "2005",
+   "country": "United States",
+   "image": "mus-075.svg",
+   "kind": "Original diagram",
+   "verb": "Starting a video site",
+   "alt": "Three steps: founded on 14 February 2005, first video uploaded on 23 April, and a Google deal worth 1.65 billion dollars that closed in 2006.",
+   "caption": "The founding story as Tubefilter tells it. The upload year is implied, not stated.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Three former PayPal employees founded YouTube on 14 February 2005, according to Tubefilter.",
+   "people": [
+    "Steve Chen",
+    "Chad Hurley",
+    "Jawed Karim"
+   ],
+   "topics": [
+    "YouTube",
+    "video",
+    "Google",
+    "platforms"
+   ],
+   "sections": [
+    [
+     "The founders",
+     "Tubefilter names Steve Chen, Chad Hurley and Jawed Karim, describes them as former PayPal employees and says they officially founded YouTube on 14 February 2005. It says the site began, as the story goes, as a video dating site before becoming a home for user generated videos. Karim is quoted saying the fallout from a Super Bowl halftime incident involving Janet Jackson and Justin Timberlake influenced the decision to build an on demand video service."
+    ],
+    [
+     "First video and sale",
+     "The page says Karim uploaded the video Me at the Zoo on 23 April and gives no year, though the context implies 2005. The founders ceded control to Google after a deal worth 1.65 billion dollars that closed in 2006, a figure the page attributes to NBC News. It does not give the announcement date."
+    ],
+    [
+     "What the source does not say",
+     "The page does not mention music. Nothing in it describes music videos, labels, artists or listening. Its value to this case is the founding date, the people and the sale, and the page does not say when the domain was registered or who chose the name."
+    ],
+    [
+     "The editorial reading",
+     "The turning point for music, in our reading, is that a general video site became a place where songs could be heard on demand. The source does not make that argument."
+    ]
+   ],
+   "limit": "One article was opened and it contains no music content. The domain registration date, funding and early traffic are not covered. The dating site origin is told as a story, and the sale price is attributed to NBC News. No source opened here shows how the site changed music listening.",
+   "sources": [
+    [
+     "Tubefilter · February 14 marks the 20th anniversary of YouTube’s founding",
+     "https://www.tubefilter.com/2025/02/11/youtube-founded-20-years-ago-february-2005/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-076",
+   "title": "Guitar Hero",
+   "year": "2005",
+   "country": "United States",
+   "image": "mus-076.svg",
+   "kind": "Original diagram",
+   "verb": "Turning the game into a concert",
+   "alt": "Four tiles: released 8 November 2005, 47 tracks, about 1 million dollars to make and over 45 million dollars in sales in 2005.",
+   "caption": "The numbers Ultimate Classic Rock reports. The budget is one designer’s recollection.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Guitar Hero reached shops on 8 November 2005 with 47 songs, and every one was a cover version.",
+   "people": [
+    "Rob Kay"
+   ],
+   "topics": [
+    "Guitar Hero",
+    "video games",
+    "Harmonix",
+    "cover versions"
+   ],
+   "sections": [
+    [
+     "The game",
+     "Ultimate Classic Rock says Guitar Hero was released on 8 November 2005 and made by Harmonix, a small Boston software company, with RedOctane, a controller and accessories firm. Teams from both spent about nine months on it. The Harmonix designer Rob Kay recalled the budget as about a million dollars. The game had 47 tracks across five decades, including Iron Man, Ace of Spades, Killer Queen and Smoke on the Water, and they were cover versions and not the original recordings."
+    ],
+    [
+     "Sales and what followed",
+     "The page says the game made more than 45 million dollars in 2005 and that the franchise eventually earned over a billion. It says MTV Networks bought Harmonix for 175 million dollars in 2006, that Harmonix then made Rock Band, which debuted in 2007, and that the franchise’s last instalment came in 2015. It gives no sales after 2005 and no figures for individual later titles."
+    ],
+    [
+     "What is missing",
+     "The page gives no price, does not name the console and describes RedOctane as the company that approached Harmonix and not as the publisher. It says nothing about whether the game changed how many people bought the songs it used."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a game that made playing along a mass pastime, with a back catalogue as its material. That reading is ours. The article supports the release, the setting and the money. It does not give any link from the game to catalogue sales or to new players of real guitars, and we do not claim one."
+    ]
+   ],
+   "limit": "One retrospective was opened. The budget is a single recollection. Sales after 2005 are not given, and the franchise figure of over a billion dollars is stated without a source. No evidence about effects on catalogue sales or guitar sales is in the page.",
+   "sources": [
+    [
+     "Ultimate Classic Rock · Guitar Hero anniversary",
+     "https://ultimateclassicrock.com/guitar-hero-anniversary/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-077",
+   "title": "Arctic Monkeys’ debut album and digital word of mouth",
+   "year": "2006",
+   "country": "United Kingdom",
+   "image": "mus-077.svg",
+   "kind": "Original diagram",
+   "verb": "Letting fans share the demos",
+   "alt": "Three steps: 18 demos handed out in 2004, fans sharing the music online, and the album released on 23 January 2006 with 363,735 sold in its first week.",
+   "caption": "The sequence the two articles describe. Neither mentions MySpace.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Before the album came out, the band had been giving its demos away at gigs.",
+   "people": [
+    "Alex Turner"
+   ],
+   "topics": [
+    "Arctic Monkeys",
+    "demos",
+    "online sharing",
+    "Domino"
+   ],
+   "sections": [
+    [
+     "The demos",
+     "Paste says the band handed out free copies of Beneath the Boardwalk, a 2004 collection of 18 demos, at its earliest shows. Far Out says the band gave physical copies to fans it met on the road and that those fans shared the music online, adding that the band was among the first to use the internet this way. The sources do not say what format the copies were."
+    ],
+    [
+     "The album",
+     "Both pages place the release on 23 January 2006 and Paste notes that the label Domino moved the release up by a week, without a stated reason, and links it to leaks as happened with another band’s debut. Far Out says the album sold 363,735 copies in its first week in the United Kingdom, with over 100,000 on release day, and calls it the best selling debut in a first week in British history. It does not name the source of the figure or the previous record holder."
+    ],
+    [
+     "The framing",
+     "Paste says the album quickly became one of the fastest selling debut albums of all time, without a figure. Neither article mentions MySpace, and the claim that the album was built on social networking is not made in either. It is a widely repeated account, and these sources only support the part about fans sharing the demos."
+    ],
+    [
+     "The editorial reading",
+     "The turning point we draw is that sharing was part of the release, not an enemy of it. That is our reading. The sources support free demos, online sharing by fans and very high first week sales, in that order. They do not show that the sharing caused the sales, and the early release date may owe something to leaks, which Paste mentions as the author’s inference."
+    ]
+   ],
+   "limit": "Two articles were opened. The first week figure and record claim are Far Out’s and are unsourced. Neither source mentions MySpace, so the digital word of mouth in the case title rests on the fans sharing music online and nothing more specific. The label gave no reason for bringing the release forward. The chart name and position are not stated.",
+   "sources": [
+    [
+     "Paste · Arctic Monkeys’ debut turns 20",
+     "https://www.pastemagazine.com/music/arctic-monkeys/arctic-monkeys-debut-whatever-people-say-i-am-thats-what-im-not-turns-20"
+    ],
+    [
+     "Far Out · What is the fastest selling debut album in UK history?",
+     "https://faroutmagazine.co.uk/fastest-selling-debut-album-uk-history/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-078",
+   "title": "Radiohead’s In Rainbows pay what you want release",
+   "year": "2007",
+   "country": "United Kingdom",
+   "image": "mus-078.svg",
+   "kind": "Original diagram",
+   "verb": "Letting buyers set the price",
+   "alt": "A slider labelled pay what you like, from nothing to whatever the fan chose, with the release date 10 October 2007.",
+   "caption": "The terms as NPR describes them. The page gives no average price or buyer count.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Radiohead let buyers pay whatever they liked, including nothing, for an album it released itself.",
+   "people": [
+    "Thom Yorke",
+    "Eric Garland",
+    "Will Page"
+   ],
+   "topics": [
+    "Radiohead",
+    "pay what you want",
+    "self release",
+    "downloads"
+   ],
+   "sections": [
+    [
+     "The release",
+     "NPR says In Rainbows came out digitally on 10 October 2007 through the band’s own website, with no label, and that fans could pay whatever they wanted, including nothing. A CD followed through a label a few months later, which the page does not name. Thom Yorke says the release responded to the end of the band’s contract and the costs of its own studio and server, and that people took it as it was meant."
+    ],
+    [
+     "What was counted",
+     "The page says the band’s management hired the analyst Eric Garland of Big Champagne and the economist Will Page, who found that more than two million people downloaded the album from unauthorised sources in the month after release. Yorke says the web release earned more than all of Radiohead’s other digital releases combined. The page does not say what that comparison covers."
+    ],
+    [
+     "A disputed success",
+     "Garland calls it a very pragmatic experiment and says a great number pay very little, though a niche pays more than expected. Some read the two million unauthorised downloads as failure, and Garland argues they show that a popular album gets both purchases and downloads. The page does not give the average price paid, the number of paying buyers, revenue or chart positions."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the band setting the price and the channel itself. That reading is ours. The documented items are the terms, the date and the competing readings of the results. Without sales figures the page cannot show whether the experiment paid, and we do not claim that it did."
+    ]
+   ],
+   "limit": "One NPR page was opened. No average price, buyer count or revenue is stated, and the claim about earnings against other digital releases is Yorke’s. The CD label is not named. The figure of two million unauthorised downloads is from the analysts hired by the band and its method is not described.",
+   "sources": [
+    [
+     "NPR · In Rainbows: a pragmatic experiment",
+     "https://www.npr.org/2009/12/30/122006767/in-rainbows-a-pragmatic-experiment"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-079",
+   "title": "The iPhone and how music is consumed",
+   "year": "2007",
+   "country": "United States",
+   "image": "mus-079.svg",
+   "kind": "Original diagram",
+   "verb": "Putting the player in the phone",
+   "alt": "Three steps: the iPod in 2001, the iPhone released on 29 June 2007 and over a million sold in just over two months by Apple’s claim.",
+   "caption": "What the one opened source supports. It offers no listening data.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Apple said it sold more than a million iPhones in just over two months.",
+   "people": [
+    "Steve Jobs"
+   ],
+   "topics": [
+    "iPhone",
+    "smartphone",
+    "Apple",
+    "portable listening"
+   ],
+   "sections": [
+    [
+     "The device",
+     "American Songwriter says the iPhone was released on 29 June 2007, calls it the first version released to the masses and says it could take photos, play music, reach the internet and make calls through a touch screen. It describes the iPod as Apple’s earlier premier portable music device, introduced in 2001. The page says Apple claimed over a million iPhones sold in just over two months."
+    ],
+    [
+     "The claim about music",
+     "The article says the phone combined music listening with a telephone and created new opportunities for distribution and even recording for musicians. It says music consumption has since evolved, pointing to apps such as Spotify and YouTube Music. It offers no data, no named artists and no source for these statements."
+    ],
+    [
+     "What the page does not say",
+     "It gives no price, does not quote Steve Jobs on music and does not give the announcement date. It does not show that listening shifted from dedicated players to phones or when. A single sales claim by the company is the only number."
+    ],
+    [
+     "The editorial reading",
+     "The case is placed in the archive because a phone that also played music is widely treated as the end of the separate music player. That framing is ours, and the source asserts it without evidence. We keep the case narrow: a device launch and a sales claim, with the effect on listening left unproved by what we opened."
+    ]
+   ],
+   "limit": "This case rests on one short anniversary article without data, so it is the thinnest in the edition. The case is therefore kept narrow. The sales figure is Apple’s claim.",
+   "sources": [
+    [
+     "American Songwriter · On this day in 2007, Apple debuts the iPhone",
+     "https://americansongwriter.com/on-this-day-in-2007-apple-debuts-the-iphone-and-changes-the-way-music-is-consumed-forever"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-099",
+   "title": "Hatsune Miku and Vocaloid",
+   "year": "2007",
+   "country": "Japan",
+   "image": "mus-099.svg",
+   "kind": "Original diagram",
+   "verb": "Giving the voice to fans",
+   "alt": "Three steps: Vocaloid software on sale in 2003, Hatsune Miku on 31 August 2007, and fans making songs shared on the video site Niconico.",
+   "caption": "The sequence the Japan Times describes. It gives no sales totals.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Hatsune Miku debuted on 31 August 2007, and the software behind her had sold few copies until then.",
+   "people": [
+    "Hatsune Miku",
+    "Yasutaka Nakata"
+   ],
+   "topics": [
+    "Vocaloid",
+    "Hatsune Miku",
+    "Niconico",
+    "user generated music"
+   ],
+   "sections": [
+    [
+     "The software and the character",
+     "The Japan Times says the Vocaloid voice software had been on sale since 2003 but sold few units until Miku arrived. Yamaha developed the software and Crypton Future Media runs the line of Vocaloid products she represents. The software generates human like vocals on a computer, so users could make music on their own and video sites let them share it."
+    ],
+    [
+     "The fans",
+     "The article says many users made their own pop songs with Miku and that the video site Nico Nico Douga, now Niconico, became the hub for songs and videos made by users. It says she became a phenomenon that cannot be kept in stock, without giving a number. It also describes hologram concerts reported by American news outlets and her 2014 appearance on a late night television show."
+    ],
+    [
+     "Framing",
+     "The author says Miku has mostly been noticed abroad through a weird Japan story, and a Bandcamp Daily writer is cited reporting a Vocaloid scene outside Japan. The article credits the Perfume producer Yasutaka Nakata with a home studio approach but treats that as a separate project."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is that the singer was a tool in fans’ hands, not a product of a record company’s songwriters. That is our reading of what the article describes. The page does not name who supplied the voice, give sales or view counts or explain the engine, so we say nothing about those."
+    ]
+   ],
+   "limit": "One article was opened. No sales totals, user counts, view counts, voice provider or pricing are given. The anniversary concerts are mentioned without a year. The author’s remark about the weird Japan narrative is reported and not endorsed.",
+   "sources": [
+    [
+     "The Japan Times · Animated pop star Hatsune Miku, 10 years of huge impact on music",
+     "https://www.japantimes.co.jp/culture/2017/08/24/music/animated-pop-star-hatsune-miku-10-huge-impact-music"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-007",
+   "title": "Spotify launches and streaming takes over",
+   "year": "2008",
+   "country": "Sweden",
+   "image": "mus-007.svg",
+   "kind": "Original diagram",
+   "verb": "Trading ownership for access",
+   "alt": "Two boxes: launch on 7 October 2008 in a handful of European regions, and paying users growing from 8 million in 2013 to 83 million in June 2018.",
+   "caption": "Figures from two sources. They count different things in different years, so the table gives each its caveat.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Spotify launched on 7 October 2008 in a handful of European regions.",
+   "people": [
+    "Daniel Ek",
+    "Martin Lorentzon",
+    "Taylor Swift",
+    "Thom Yorke"
+   ],
+   "topics": [
+    "Spotify",
+    "streaming",
+    "subscriptions",
+    "royalties"
+   ],
+   "sections": [
+    [
+     "The start",
+     "Britannica says the Swedish entrepreneurs Daniel Ek and Martin Lorentzon founded Spotify in 2006 and that it launched two years later, and that it reached the United Kingdom in 2009 and the United States around 2011. Silicon Republic gives the launch as 7 October 2008 in a handful of EU regions. Britannica says the free tier is paid for by advertising and does not allow downloads, while paying subscribers have no adverts and can listen offline. It says Ek and Lorentzon made agreements with labels, naming none and giving no terms."
+    ],
+    [
+     "The numbers",
+     "The table sets out the figures each source gives. Britannica reports 1 million paying subscribers in March 2011, 15 million active users with 4 million paying in August 2012, and 159 million monthly active users with 71 million paying at the end of 2017. Silicon Republic gives 30 million active users and 8 million premium subscribers in 2013, and 180 million free and 83 million paying users in June 2018. It also reports, using Statista figures, streaming at about 1 per cent of global recorded music revenue in 2007 and 6.6 billion dollars, nearly 40 per cent, in 2017."
+    ],
+    [
+     "The criticism",
+     "Silicon Republic says Taylor Swift and Thom Yorke have spoken about payment rates, that smaller independent artists say it is hard to earn money on the platform, and that some find the business model pays them very little. It does not give per stream rates. Britannica does not discuss royalties."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the shift from owning copies to renting access, and the figures support a very large change in revenue mix between 2007 and 2017. That is our reading. The sources do not isolate Spotify’s part in it from other services, and they do not settle whether artists were paid fairly, so we leave that question to the criticism the page reports."
+    ]
+   ],
+   "limit": "Britannica gives no launch date and Silicon Republic gives no explanation of how labels were persuaded. Figures come from different dates and measures, and the Statista market figures are reported without a method. Per stream payment rates are not given. The Qz and Music Business Worldwide pages on the research list were not opened.",
+   "sources": [
+    [
+     "Britannica · Spotify",
+     "https://www.britannica.com/topic/Spotify"
+    ],
+    [
+     "Silicon Republic · Spotify, ten years of streaming",
+     "https://siliconrepublic.com/business/spotify-ten-years-streaming"
+    ]
+   ],
+   "table": {
+    "after": 1,
+    "caption": "Spotify and streaming figures as two sources report them. The measures and dates differ.",
+    "head": [
+     "Source and date",
+     "Figure",
+     "Measure",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "Silicon Republic, 2007",
+      "About 1 per cent",
+      "Streaming share of global recorded music revenue",
+      "Statista figure, method not given"
+     ],
+     [
+      "Britannica, March 2011",
+      "1 million",
+      "Paying subscribers in Europe",
+      "Region limited"
+     ],
+     [
+      "Britannica, August 2012",
+      "15 million active, 4 million paying",
+      "Users",
+      "Counts differ from other years"
+     ],
+     [
+      "Silicon Republic, 2013",
+      "30 million active, 8 million premium",
+      "Users",
+      "Premium is Spotify’s paid tier"
+     ],
+     [
+      "Britannica, end of 2017",
+      "159 million monthly active, 71 million paid",
+      "Users",
+      "Monthly active, not total accounts"
+     ],
+     [
+      "Silicon Republic, 2017",
+      "Nearly 40 per cent",
+      "Streaming share of recorded music revenue",
+      "Statista figure, method not given"
+     ],
+     [
+      "Silicon Republic, June 2018",
+      "180 million free, 83 million paying",
+      "Users",
+      "Not directly comparable with 2017 monthly active"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-080",
+   "title": "Bandcamp as a direct to fan platform",
+   "year": "2008",
+   "country": "United States",
+   "image": "mus-080.svg",
+   "kind": "Original diagram",
+   "verb": "Paying the artist directly",
+   "alt": "A fan box and an artist box joined by an arrow, with the figure over 425 million dollars paid out and the note that NPR does not say as of when.",
+   "caption": "The model NPR describes. The amount is not dated.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Bandcamp lets fans name their price, and its pitch is that the money goes straight to the artist or label.",
+   "people": [
+    "Ethan Diamond",
+    "Sadie Dupuis",
+    "Paula Mejía"
+   ],
+   "topics": [
+    "Bandcamp",
+    "direct to fan",
+    "pay what you want",
+    "independent artists"
+   ],
+   "sections": [
+    [
+     "What it is",
+     "NPR says Bandcamp was founded in 2008 and names Ethan Diamond as its chief executive and co founder. It describes a pay what you want pricing model in which money from purchases goes straight to the artist or label, and says over 425 million dollars had been paid directly to musicians and labels. The page does not say as of when, and gives neither the revenue share nor the fee structure."
+    ],
+    [
+     "The contrast with streaming",
+     "The NPR Music writer Paula Mejía contrasts it with subscription services, where royalty payouts tilt the whole system towards those who, in some ways, need it least. Diamond says that when an artist succeeds on Bandcamp, Bandcamp succeeds. The page gives no per stream comparison."
+    ],
+    [
+     "Artists’ accounts",
+     "Sadie Dupuis of Speedy Ortiz says Bandcamp helped book her band’s first tour, and that name your price gives steady income and a way to raise money for causes. Chaka V. Grier, a Bandcamp Daily contributor, says it helped her discover music in her own backyard."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a storefront aimed at artists keeping a larger share and fans paying more by choice. That is our reading. The page offers three accounts and one payout figure, and does not show how typical they are, what the median artist earns or how the platform compares with other stores."
+    ]
+   ],
+   "limit": "One NPR page was opened. The 425 million dollar figure has no stated period. The revenue share, the later Bandcamp Fridays and any co founders are not in the page. The accounts of artists are individual experiences.",
+   "sources": [
+    [
+     "NPR · The 2010s, the rise of Bandcamp",
+     "https://www.npr.org/2019/10/07/767904054/the-2010s-the-rise-of-bandcamp"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-100",
+   "title": "SoundCloud launches",
+   "year": "2008",
+   "country": "Sweden; Germany",
+   "image": "mus-100.svg",
+   "kind": "Original diagram",
+   "verb": "Uploading and commenting",
+   "alt": "A row of waveform bars with a comment box above, and notes on SoundCloud’s 2008 launch by Alexander Ljung and Eric Wahlforss.",
+   "caption": "The site as Britannica describes it. The waveform is an illustration, not a screenshot.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "SoundCloud began in 2008 as a place where anyone could upload sound and attract comments on it.",
+   "people": [
+    "Alexander Ljung",
+    "Eric Wahlforss",
+    "Billie Eilish"
+   ],
+   "topics": [
+    "SoundCloud",
+    "streaming",
+    "independent artists",
+    "licensing"
+   ],
+   "sections": [
+    [
+     "What it is",
+     "Britannica says the Swedish sound designer Alexander Ljung and the electronic music artist Eric Wahlforss launched the site in 2008 and that its headquarters are in Berlin. Users upload and promote their own music and audio, so artists without a label or distributor can release directly to fans, and comments and sharing give it social media features. It reports 175 million users as of 2023."
+    ],
+    [
+     "Labels and money",
+     "The page says that in January 2014 SoundCloud announced plans to seek licensing deals with major labels, that a possible Twitter partnership collapsed in March 2014 for lack of label arrangements, and that deals with Universal and Sony in early 2016 limited some material to paid subscribers. It says the company partnered with a copyright tracking firm in 2015, and that since 2021 royalties have been based on subscription and advertising revenue and not stream counts."
+    ],
+    [
+     "Notable uses",
+     "Britannica says Billie Eilish released her debut Ocean Eyes on SoundCloud in 2015 at the age of 13, and that the platform was central to SoundCloud rap with artists such as Lil Uzi Vert and Post Malone. It reports that Twitter reportedly considered buying it for about 2 billion dollars in 2015 and that a planned Spotify acquisition announced in 2016 fell through, giving no reasons. It says some artists and fans criticised the licensing deals and the shift towards mainstream audiences and venture capital."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is that sharing and commenting became attached to the sound itself, and that a platform for unsigned artists later had to negotiate with the labels. That is our reading. The page documents the launch, the labels’ terms and the uses, but gives no funding history and no dates for user growth beyond 2023."
+    ]
+   ],
+   "limit": "One encyclopaedia entry was opened. Wikipedia was also on the research list and was not used. Funding rounds, investors and user figures for years other than 2023 are not given. The 2 billion dollar Twitter figure is reported as reported. The entry is a summary and the claims about notable uses are not independently checked.",
+   "sources": [
+    [
+     "Britannica · SoundCloud",
+     "https://www.britannica.com:443/topic/SoundCloud"
+    ]
+   ]
+  }
+ ]
+}

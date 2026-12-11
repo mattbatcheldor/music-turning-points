@@ -1076,6 +1076,145 @@ def edition07_cover():
     return frame('Alternative, sampling and the file, 1991 to 2001', 'A network of linked dots, a bar code and a stepped pitch line.', b)
 
 
+# ---------------------------------------------------------------- Edition 08
+def _tiles(items, y=100, h=200, size=46, label=24, sub=21, top=24):
+    n = len(items)
+    gap = 18
+    w = (710 - gap * (n - 1)) // n
+    b = ''
+    for i, (a, c, d) in enumerate(items):
+        x = 20 + i * (w + gap)
+        b += box(x, y, w, h, PANEL, COPPER if i == 0 else LINE)
+        b += t(x + w // 2, y + 50, a, label, GOLD, 'middle', weight=700) if top else ''
+        b += t(x + w // 2, y + 118, c, size, PAPER, 'middle', SERIF)
+        b += t(x + w // 2, y + 168, d, sub, MUTED, 'middle')
+    return b
+
+
+def mus073():
+    b = _tiles([('Price', '$399', 'suggested, US'), ('Storage', '5 GB', 'up to 1,000 songs'), ('Weight', '6.5 oz', 'about 185 grams'), ('Battery', '10 hrs', 'continuous music')], size=40, label=24, sub=19)
+    b += t(375, 372, 'Announced 23 October 2001', 31, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'On sale from 10 November', 26, PAPER, 'middle')
+    b += t(375, 462, 'Apple’s own press release', 22, MUTED, 'middle')
+    return frame('The first iPod on paper', 'Four tiles: price 399 dollars, 5 gigabytes, 6.5 ounces and 10 hours of battery.', b)
+
+
+def mus006():
+    b = _steps('', [('28 Apr 2003', 'store opens', '99 cents a song'), ('Over 200,000', 'songs offered', 'five major labels'), ('5 May 2003', 'over 1 million', 'songs in a week')], y=100, h=180, size=24, sub=21)
+    b += t(375, 350, 'Over half of those sales were albums', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 400, 'At launch it needed a Mac and a US card', 25, GOLD, 'middle')
+    b += t(375, 448, 'Apple press releases, as opened', 22, MUTED, 'middle')
+    return frame('A store for 99 cents', 'Three steps: the store opens on 28 April 2003, over 200,000 songs from five labels, and over a million songs sold in the first week.', b)
+
+
+def mus074():
+    b = box(150, 40, 450, 300, PANEL, COPPER)
+    b += f'<circle cx="215" cy="105" r="30" fill="{LINE}"/>' + t(265, 100, 'Band page', 28, GOLD, weight=700) + t(265, 132, 'free to set up', 21, MUTED)
+    for i, w in enumerate(['music', 'photos', 'show dates', 'blog', 'bulletins']):
+        b += box(180 + (i % 3) * 140, 170 + (i // 3) * 70, 130, 54, INKB, LINE) + t(245 + (i % 3) * 140, 205 + (i // 3) * 70, w, 21, PAPER, 'middle')
+    b += t(375, 392, 'About 49 million members in January 2006', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 434, 'growing by about 4 million a month', 25, PAPER, 'middle')
+    b += t(375, 474, 'Post-Gazette; no launch year given', 22, MUTED, 'middle')
+    return frame('A page for every band', 'A band page with five labelled boxes for music, photos, show dates, blog and bulletins.', b)
+
+
+def mus075():
+    b = _steps('', [('14 Feb 2005', 'founded', 'Chen, Hurley, Karim'), ('23 April', 'first upload', '“me at the zoo”'), ('2006', 'Google deal', '$1.65 billion')], y=110, h=180, size=26, sub=22)
+    b += t(375, 362, 'Three former PayPal employees', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'The upload year is implied, not stated', 23, MUTED, 'middle')
+    b += t(375, 450, 'Tubefilter, which cites NBC News for the price', 22, MUTED, 'middle')
+    return frame('Founding YouTube', 'Three steps: founded on 14 February 2005, first video uploaded on 23 April, and a Google deal that closed in 2006.', b)
+
+
+def mus076():
+    b = _tiles([('Released', '8 Nov', '2005'), ('Tracks', '47', 'five decades'), ('Cost', '~$1m', 'per Rob Kay'), ('Sales', '$45m+', 'in 2005')], size=38, label=22, sub=19)
+    b += t(375, 372, 'The songs were cover versions', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'MTV bought Harmonix for $175 million in 2006', 24, PAPER, 'middle')
+    b += t(375, 462, 'Ultimate Classic Rock', 22, MUTED, 'middle')
+    return frame('Guitar Hero in numbers', 'Four tiles: released 8 November 2005, 47 tracks, about 1 million dollars to make and over 45 million dollars in sales in 2005.', b)
+
+
+def mus077():
+    b = _steps('', [('2004', '18 demos', 'handed out free'), ('Shared online', 'by fans', 'per Far Out'), ('23 Jan 2006', 'the album', '363,735 first week')], y=110, h=180, size=25, sub=21)
+    b += t(375, 362, 'Called the fastest selling British debut', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'Paste and Far Out do not mention MySpace', 24, GOLD, 'middle')
+    b += t(375, 452, 'Sales source is not named', 22, MUTED, 'middle')
+    return frame('From demos to a debut', 'Three steps: 18 demos handed out in 2004, fans sharing the music online, and the album released on 23 January 2006.', b)
+
+
+def mus078():
+    b = t(375, 70, 'Pay what you like', 44, GOLD, 'middle', SERIF, style='italic')
+    b += f'<line x1="90" y1="170" x2="660" y2="170" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+    b += f'<circle cx="150" cy="170" r="22" fill="{COPPER}"/>' + t(90, 230, 'including nothing', 24, PAPER) + t(660, 230, 'whatever they chose', 24, PAPER, 'end')
+    b += t(375, 310, '10 October 2007, on the band’s own site', 28, PAPER, 'middle')
+    b += t(375, 358, 'More than 2 million unauthorised downloads in a month', 25, PAPER, 'middle')
+    b += t(375, 406, 'A CD followed a few months later', 25, PAPER, 'middle')
+    b += t(375, 458, 'No average price or buyer count is published in the NPR page', 21, MUTED, 'middle')
+    return frame('Pay what you like', 'A slider labelled pay what you like, from nothing to whatever the fan chose, with the release date 10 October 2007.', b)
+
+
+def mus079():
+    b = _steps('', [('2001', 'the iPod', 'came first'), ('29 June 2007', 'released', 'per American Songwriter'), ('Two months', 'over a million', 'Apple’s claim')], y=110, h=180, size=24, sub=20)
+    b += t(375, 362, 'Music, calls, web and a touch screen in one', 27, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'The source gives no data on listening', 24, GOLD, 'middle')
+    b += t(375, 452, 'Sales claim is Apple’s own', 21, MUTED, 'middle')
+    return frame('The iPhone and music', 'Three steps: the iPhone released on 29 June 2007 and sold over a million in just over two months by Apple’s claim.', b)
+
+
+def mus099():
+    b = _steps('', [('2003', 'Vocaloid', 'software on sale'), ('31 Aug 2007', 'Hatsune Miku', 'Crypton Future Media'), ('Fans', 'make songs', 'shared on Niconico')], y=110, h=180, size=25, sub=21)
+    b += t(375, 362, 'The software sold few copies before Miku', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'Yamaha made the voice software', 25, PAPER, 'middle')
+    b += t(375, 452, 'Japan Times gives no sales totals', 22, MUTED, 'middle')
+    return frame('A singer made of software', 'Three steps: Vocaloid on sale in 2003, Hatsune Miku on 31 August 2007, and fans making songs shared on Niconico.', b)
+
+
+def mus007():
+    b = box(20, 70, 340, 190, PANEL, COPPER) + t(190, 120, 'Launch', 28, GOLD, 'middle', weight=700) + t(190, 172, '7 Oct 2008', 40, PAPER, 'middle', SERIF) + t(190, 222, 'a handful of EU regions', 21, MUTED, 'middle')
+    b += box(380, 70, 350, 190, PANEL, LINE) + t(555, 120, 'Paying users', 28, GOLD, 'middle', weight=700) + t(555, 172, '8m to 83m', 40, PAPER, 'middle', SERIF) + t(555, 222, 'Premium 2013, paid June 2018', 21, MUTED, 'middle')
+    b += t(375, 328, 'Streaming: about 1% of global revenue in 2007', 28, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 372, 'nearly 40% in 2017, Silicon Republic says', 25, PAPER, 'middle')
+    b += t(375, 440, 'Figures are for different measures and years', 23, MUTED, 'middle')
+    return frame('Spotify in figures', 'Two boxes: launch on 7 October 2008 and paying users growing from 8 million in 2013 to 83 million in June 2018.', b)
+
+
+def mus080():
+    b = t(375, 80, 'Bandcamp, 2008', 40, GOLD, 'middle', SERIF, style='italic')
+    b += box(60, 120, 270, 130, PANEL, LINE) + t(195, 175, 'Fan pays', 30, PAPER, 'middle', weight=700) + t(195, 215, 'name your price', 22, MUTED, 'middle')
+    b += arrow(336, 185, 414, 185)
+    b += box(420, 120, 270, 130, PANEL, COPPER) + t(555, 175, 'Artist or label', 30, GOLD, 'middle', weight=700) + t(555, 215, 'paid directly, NPR says', 21, MUTED, 'middle')
+    b += t(375, 320, 'Over $425 million paid out', 34, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 366, 'NPR does not say as of when', 25, GOLD, 'middle')
+    b += t(375, 440, 'The revenue share is not stated', 23, MUTED, 'middle')
+    return frame('Paying the artist directly', 'A fan box and an artist box joined by an arrow, with the figure over 425 million dollars paid out.', b)
+
+
+def mus100():
+    import math
+    b = ''
+    for i in range(60):
+        h = 20 + 70 * abs(math.sin(i / 5.3) * math.cos(i / 11))
+        b += f'<rect x="{50 + i * 11}" y="{170 - h / 2:.0f}" width="6" height="{h:.0f}" fill="{COPPER}"/>'
+    b += box(250, 70, 130, 36, INKB, LINE) + t(315, 95, 'comment', 19, PAPER, 'middle')
+    b += t(375, 270, 'Upload, share and comment on sound', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 322, 'Launched 2008 by Alexander Ljung and Eric Wahlforss', 24, GOLD, 'middle')
+    b += t(375, 372, '175 million users as of 2023, Britannica says', 26, PAPER, 'middle')
+    b += t(375, 424, 'Label licensing talks reported from 2014', 24, PAPER, 'middle')
+    b += t(375, 466, 'Berlin headquarters', 22, MUTED, 'middle')
+    return frame('A waveform with comments', 'A row of waveform bars with a comment box above, and notes on SoundCloud’s 2008 launch.', b)
+
+
+def edition08_cover():
+    b = f'<rect x="60" y="90" width="190" height="320" rx="28" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/><circle cx="155" cy="300" r="62" fill="{INKB}" stroke="{COPPER}" stroke-width="4"/><circle cx="155" cy="300" r="20" fill="{COPPER}"/><rect x="85" y="115" width="140" height="100" rx="8" fill="#12202e"/>'
+    b += f'<polygon points="130,140 130,190 175,165" fill="{GOLD}"/>'
+    b += f'<path d="M 330 250 q 30 -70 90 -30 q 40 -60 100 -10 q 70 0 70 50 q 0 50 -70 50 h -170 q -50 0 -50 -30 q 0 -30 30 -30" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/>'
+    for i in range(18):
+        h = 20 + (i * 37) % 60
+        b += f'<rect x="{340 + i * 20}" y="{420 - h}" width="10" height="{h}" fill="{PAPER}" fill-opacity=".8"/>'
+    b += t(40, 478, '2001', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2008', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Downloads to streaming, 2001 to 2008', 'A portable player at left, a cloud shape above a row of sound bars at right.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
@@ -1085,7 +1224,8 @@ SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 
                        'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover},
         'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover},
         'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover},
-        'edition_07': {'mus-064': mus064, 'mus-065': mus065, 'mus-066': mus066, 'mus-010': mus010, 'mus-067': mus067, 'mus-068': mus068, 'mus-098': mus098, 'mus-069': mus069, 'mus-070': mus070, 'mus-071': mus071, 'mus-072': mus072, 'mus-005': mus005, 'edition-07': edition07_cover}}
+        'edition_07': {'mus-064': mus064, 'mus-065': mus065, 'mus-066': mus066, 'mus-010': mus010, 'mus-067': mus067, 'mus-068': mus068, 'mus-098': mus098, 'mus-069': mus069, 'mus-070': mus070, 'mus-071': mus071, 'mus-072': mus072, 'mus-005': mus005, 'edition-07': edition07_cover},
+        'edition_08': {'mus-073': mus073, 'mus-006': mus006, 'mus-074': mus074, 'mus-075': mus075, 'mus-076': mus076, 'mus-077': mus077, 'mus-078': mus078, 'mus-079': mus079, 'mus-099': mus099, 'mus-007': mus007, 'mus-080': mus080, 'mus-100': mus100, 'edition-08': edition08_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])
