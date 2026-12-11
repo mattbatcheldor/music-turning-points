@@ -752,6 +752,189 @@ def edition05_cover():
     return frame('Records, rooms and rebels, 1971 to 1979', 'A turntable, a pocket cassette player and a record sleeve.', b)
 
 
+
+# ---------------------------------------------------------------- Edition 06
+
+def _steps(b, items, y=130, h=170, widths=None, size=29, sub=24):
+    n = len(items)
+    gap = 28
+    w = (710 - gap * (n - 1)) // n
+    for i, (a, c, d) in enumerate(items):
+        x = 20 + i * (w + gap)
+        b += box(x, y, w, h, PANEL, COPPER if i == n - 1 else LINE)
+        b += t(x + w // 2, y + 52, a, size, GOLD, 'middle', weight=700)
+        b += t(x + w // 2, y + 96, c, sub, PAPER, 'middle')
+        if d:
+            b += t(x + w // 2, y + 130, d, sub - 2, MUTED, 'middle')
+        if i < n - 1:
+            b += arrow(x + w + 3, y + h // 2, x + w + gap - 3, y + h // 2)
+    return b
+
+
+def mus004():
+    b = _steps('', [('17 Aug 1982', 'first CD made', 'Hanover plant'), ('1 Oct 1982', 'player on sale', 'Japan, Sony CDP-101'), ('March 1983', 'other markets', 'per Time')], size=26, sub=22)
+    b += disc(150, 400, 52, 3, 14, 3, '#2a2a3a') + t(250, 396, 'About US$750 for the player', 26, PAPER) + t(250, 430, 'in Japan, Global News says', 24, MUTED)
+    b += t(375, 70, 'First pressed, then first sold', 32, PAPER, 'middle', SERIF, style='italic')
+    return frame('Pressed, then sold', 'Three steps: first CD made in August 1982, first player on sale in Japan in October 1982, and other markets in March 1983.', b)
+
+
+def mus009():
+    b = box(20, 150, 250, 150, PANEL, LINE) + t(145, 210, 'Wembley', 32, GOLD, 'middle', weight=700) + t(145, 250, 'London', 27, PAPER, 'middle')
+    b += box(480, 150, 250, 150, PANEL, LINE) + t(605, 210, 'JFK Stadium', 32, GOLD, 'middle', weight=700) + t(605, 250, 'Philadelphia', 27, PAPER, 'middle')
+    b += f'<path d="M 145 148 Q 375 -20 605 148" fill="none" stroke="{COPPER}" stroke-width="4" stroke-dasharray="10 8"/>'
+    b += f'<rect x="345" y="50" width="60" height="30" rx="4" fill="{COPPER}"/><rect x="310" y="56" width="30" height="18" fill="{GOLD}"/><rect x="410" y="56" width="30" height="18" fill="{GOLD}"/>'
+    b += t(375, 372, '13 July 1985, one broadcast', 31, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'Thirteen satellites, the Smithsonian says', 25, MUTED, 'middle')
+    return frame('Two stadiums, one broadcast', 'Two boxes for Wembley and the JFK Stadium joined by a dashed line through a satellite at the top.', b)
+
+
+def mus053():
+    items = [('$1,200', 'launch price', 'Smithsonian'), ('12,000', 'about this many sold', 'then production ended'), ('$100', 'or less, used', 'by the mid 1980s')]
+    b = ''
+    for i, (a, c, d) in enumerate(items):
+        h = 250 - i * 70
+        x = 30 + i * 240
+        b += f'<rect x="{x}" y="{360 - h}" width="210" height="{h}" rx="6" fill="{COPPER if i == 0 else PANEL}" stroke="{LINE}" stroke-width="2"/>'
+        b += t(x + 105, 360 - h + 70, a, 46, INK if i == 0 else GOLD, 'middle', SERIF, weight=700)
+        b += t(x + 105, 396, c, 24, PAPER, 'middle') + t(x + 105, 428, d, 22, MUTED, 'middle')
+    b += t(375, 56, 'A drum machine that fell in price', 30, PAPER, 'middle', SERIF, style='italic')
+    return frame('A price that fell', 'Three falling bars: 1,200 dollars at launch, about 12,000 sold, and 100 dollars or less second hand by the mid 1980s.', b)
+
+
+def mus054():
+    b = box(30, 90, 320, 190, PANEL, LINE, dash='7 6') + t(190, 150, 'Upscale', 30, MUTED, 'middle', weight=700) + t(190, 190, 'record stores', 28, MUTED, 'middle') + t(190, 236, 'before', 24, MUTED, 'middle')
+    b += arrow(358, 185, 402, 185)
+    b += box(408, 90, 312, 190, PANEL, COPPER) + t(564, 140, 'Paan stalls and', 28, GOLD, 'middle', weight=700) + t(564, 176, 'neighbourhood', 28, GOLD, 'middle', weight=700) + t(564, 212, 'grocers', 28, GOLD, 'middle', weight=700) + t(564, 256, 'cheap cassettes', 24, PAPER, 'middle')
+    b += t(375, 350, 'Super Cassettes Industries, 1983', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 400, 'later T-Series', 27, MUTED, 'middle')
+    b += t(375, 450, 'Where the cassettes were sold changed', 25, PAPER, 'middle')
+    return frame('A new place to buy', 'Upscale record stores in a dashed box, an arrow, and paan stalls and neighbourhood grocers where cheap cassettes were sold.', b)
+
+
+def mus055():
+    b = _steps('', [('Warehouse', 'after hours club', 'Frankie Knuckles'), ('Basements', 'drum machine and', 'cassettes, about $2'), ('1984, 1986', 'On & On, then a', 'UK top 10 hit')], size=27, sub=22)
+    b += t(375, 76, 'Chicago, late 1970s to 1986', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 390, 'Trax Records pressed many early house records', 26, GOLD, 'middle')
+    b += t(375, 430, 'DJ Mag, with disputes over who was paid', 24, MUTED, 'middle')
+    return frame('From club to record', 'Three steps: the Warehouse club, basement parties with drum machine and cassettes, and the 1984 and 1986 records.', b)
+
+
+def mus056():
+    b = f'<rect x="130" y="60" width="490" height="330" rx="40" fill="#3a2418" stroke="{COPPER}" stroke-width="5"/>'
+    b += f'<rect x="170" y="100" width="410" height="250" rx="24" fill="#12202e" stroke="{LINE}" stroke-width="3"/>'
+    b += t(375, 188, 'MTV', 70, '#e8503a', 'middle', SERIF, weight=700)
+    b += t(375, 250, 'Video Killed the', 28, PAPER, 'middle') + t(375, 284, 'Radio Star', 28, PAPER, 'middle')
+    b += t(375, 330, '1 August 1981', 24, GOLD, 'middle')
+    b += f'<rect x="250" y="390" width="250" height="24" fill="#3a2418" stroke="{COPPER}" stroke-width="3"/>'
+    b += t(375, 462, 'The first video shown, by The Buggles', 26, PAPER, 'middle')
+    return frame('A television, illustrated', 'A television screen with the letters MTV and the title of the first video shown, dated 1 August 1981.', b)
+
+
+def mus057():
+    items = [('8', 'Grammys', 'record setting'), ('40 million', 'copies sold', 'more than'), ('2 years', 'on the charts', 'more than')]
+    b = t(375, 62, 'Britannica’s figures, unsourced', 28, PAPER, 'middle', SERIF, style='italic')
+    for i, (a, c, d) in enumerate(items):
+        x = 30 + i * 240
+        b += box(x, 110, 210, 250, PANEL, COPPER if i == 1 else LINE)
+        b += t(x + 105, 168, d, 23, MUTED, 'middle') + t(x + 105, 244, a, 42 if len(a) > 2 else 90, GOLD, 'middle', SERIF, style='italic') + t(x + 105, 322, c, 26, PAPER, 'middle')
+    b += t(375, 430, 'Thriller, 1982', 34, PAPER, 'middle', SERIF)
+    return frame('Three claims', 'Three tiles giving the claims Britannica makes for Thriller: eight Grammys, more than 40 million copies sold and more than two years on the charts.', b)
+
+
+def mus058():
+    b = box(20, 90, 340, 270, PANEL, LINE) + t(190, 136, 'Yamaha GS1', 30, GOLD, 'middle', weight=700) + t(190, 170, 'April 1981', 24, MUTED, 'middle')
+    for i in range(4):
+        b += f'<circle cx="{86 + i * 70}" cy="248" r="26" fill="{COPPER}" stroke="{PAPER}" stroke-width="2"/>'
+    b += t(190, 330, 'four operators', 26, PAPER, 'middle')
+    b += arrow(366, 225, 398, 225)
+    b += box(404, 90, 326, 270, PANEL, COPPER) + t(567, 136, 'Yamaha DX7', 30, GOLD, 'middle', weight=700) + t(567, 170, 'two years later', 24, MUTED, 'middle')
+    for i in range(6):
+        b += f'<circle cx="{454 + (i % 3) * 70}" cy="{222 + (i // 3) * 58}" r="24" fill="{COPPER}" stroke="{PAPER}" stroke-width="2"/>'
+    b += t(567, 336, 'six operators', 26, PAPER, 'middle')
+    b += t(375, 430, 'About a tenth of the GS1’s cost', 29, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 470, 'Yamaha’s own comparison', 24, MUTED, 'middle')
+    return frame('Four operators to six', 'Two panels: the GS1 with four operator circles and the DX7 with six, with a note that the DX7 cost about a tenth as much.', b)
+
+
+def mus059():
+    def keys(x, y, lab):
+        d = box(x, y, 300, 140, PANEL, LINE) + t(x + 150, y + 38, lab, 26, GOLD, 'middle', weight=700)
+        for i in range(11):
+            d += f'<rect x="{x + 18 + i * 24}" y="{y + 58}" width="22" height="64" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>'
+        for i in (0, 1, 3, 4, 5, 7, 8):
+            d += f'<rect x="{x + 30 + i * 24}" y="{y + 58}" width="14" height="38" fill="{INK}"/>'
+        return d
+    b = t(375, 54, 'NAMM show, Los Angeles, 1983', 30, PAPER, 'middle', SERIF, style='italic')
+    b += keys(30, 90, 'Prophet-600') + keys(420, 90, 'A Roland keyboard')
+    b += f'<path d="M 330 190 C 360 300 390 300 420 190" fill="none" stroke="{COPPER}" stroke-width="6"/>'
+    b += box(260, 300, 230, 60, PANEL, COPPER) + t(375, 340, 'a 5 pin cable', 28, GOLD, 'middle', weight=700)
+    b += t(375, 420, 'One maker’s keyboard played another’s', 27, PAPER, 'middle')
+    b += t(375, 458, 'Driven principally by Roland’s Kakehashi', 23, MUTED, 'middle')
+    return frame('Two makers, one cable', 'Two keyboards labelled Sequential Prophet-600 and a Roland keyboard joined by a curved cable labelled a 5 pin cable.', b)
+
+
+def mus060():
+    b = box(20, 100, 210, 140, PANEL, LINE) + t(125, 150, 'Rubin and', 27, GOLD, 'middle', weight=700) + t(125, 184, 'Simmons', 27, GOLD, 'middle', weight=700) + t(125, 218, 'managers of rap acts', 20, MUTED, 'middle')
+    b += arrow(236, 170, 272, 170)
+    b += box(278, 100, 200, 140, PANEL, COPPER) + t(378, 160, 'Def Jam', 34, GOLD, 'middle', weight=700) + t(378, 204, '1984', 28, PAPER, 'middle')
+    b += arrow(484, 170, 520, 170)
+    b += box(526, 100, 204, 140, PANEL, LINE) + t(628, 150, 'Columbia', 28, GOLD, 'middle', weight=700) + t(628, 190, 'distribution', 25, PAPER, 'middle') + t(628, 222, 'deal', 25, PAPER, 'middle')
+    b += t(375, 330, 'First success: LL Cool J', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 380, 'then the Beastie Boys and Public Enemy', 26, PAPER, 'middle')
+    b += t(375, 440, 'Britannica names no first release', 24, MUTED, 'middle')
+    return frame('A label and its distributor', 'Three boxes: Rubin and Simmons, Def Jam founded in 1984, and a Columbia distribution deal.', b)
+
+
+def mus061():
+    b = f'<circle cx="270" cy="230" r="150" fill="{COPPER}" fill-opacity=".28" stroke="{COPPER}" stroke-width="4"/><circle cx="480" cy="230" r="150" fill="{GOLD}" fill-opacity=".22" stroke="{GOLD}" stroke-width="4"/>'
+    b += t(215, 220, 'Run-D.M.C.', 28, PAPER, 'middle', weight=700) + t(215, 256, '1986', 24, MUTED, 'middle')
+    b += t(540, 220, 'Aerosmith', 28, PAPER, 'middle', weight=700) + t(540, 256, 'song from 1975', 22, MUTED, 'middle')
+    b += t(375, 214, 'Walk', 30, GOLD, 'middle', SERIF, style='italic') + t(375, 250, 'This', 30, GOLD, 'middle', SERIF, style='italic') + t(375, 286, 'Way', 30, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 430, 'Released July 1986, reached No. 4', 28, PAPER, 'middle')
+    b += t(375, 470, 'Billboard, as Ultimate Classic Rock says', 23, MUTED, 'middle')
+    return frame('A song shared', 'Two overlapping circles for Run-D.M.C. and Aerosmith with the words Walk This Way in the overlap.', b)
+
+
+def mus062():
+    b = t(40, 70, '1989', 40, GOLD, font=SERIF, style='italic') + t(40, 104, 'about 150 people', 25, PAPER)
+    for i in range(30):
+        b += f'<circle cx="{60 + (i * 23) % 200}" cy="{150 + (i * 11) % 44}" r="5" fill="{PAPER}"/>'
+    b += f'<rect x="270" y="150" width="70" height="40" rx="6" fill="{COPPER}"/><circle cx="288" cy="196" r="8" fill="{INKB}"/><circle cx="322" cy="196" r="8" fill="{INKB}"/>'
+    b += t(40, 262, '1999', 40, GOLD, font=SERIF, style='italic') + t(40, 296, 'over 1.5 million at its height', 25, PAPER)
+    import random
+    rnd = random.Random(7)
+    for i in range(420):
+        b += f'<circle cx="{rnd.randint(40, 710)}" cy="{rnd.randint(320, 450)}" r="3.5" fill="{PAPER}" fill-opacity=".8"/>'
+    b += t(710, 480, 'not to scale', 22, MUTED, 'end')
+    return frame('From a van to a million', 'Above, a small group of dots with a van for 1989. Below, a huge crowd of dots for 1999.', b)
+
+
+def mus063():
+    b = t(375, 56, 'Skits as glue', 32, GOLD, 'middle', SERIF, style='italic')
+    xs = 30
+    for i in range(9):
+        skit = i % 2 == 1
+        w = 40 if skit else 80
+        b += f'<rect x="{xs}" y="120" width="{w}" height="86" rx="6" fill="{GOLD if skit else PANEL}" stroke="{LINE}" stroke-width="2"/>'
+        xs += w + 6
+    b += t(40, 252, 'Songs', 25, PAPER) + t(40, 286, 'in dark boxes', 22, MUTED) + t(400, 252, 'Skits', 25, GOLD) + t(400, 286, 'in gold, shorter', 22, MUTED)
+    b += box(30, 330, 330, 120, PANEL, COPPER) + t(195, 380, '$13,000', 44, GOLD, 'middle', SERIF, weight=700) + t(195, 420, 'cost, per Posdnuos', 24, PAPER, 'middle')
+    b += box(390, 330, 330, 120, PANEL, LINE) + t(555, 378, 'Unlicensed sample', 26, PAPER, 'middle') + t(555, 414, 'led to a lawsuit', 26, PAPER, 'middle')
+    return frame('Songs and skits', 'A strip of alternating long and short blocks for songs and skits, with notes on the $13,000 cost and a lawsuit over an unlicensed sample.', b)
+
+
+def edition06_cover():
+    b = disc(215, 250, 170, 5, 40, 12, '#20243a')
+    b += f'<path d="M 120 140 A 130 130 0 0 1 200 98" fill="none" stroke="#9fb4ff" stroke-width="5" stroke-opacity=".6"/>'
+    b += f'<rect x="440" y="110" width="250" height="180" rx="26" fill="#3a2418" stroke="{COPPER}" stroke-width="4"/><rect x="465" y="135" width="200" height="130" rx="14" fill="#12202e"/>' + t(565, 214, 'MTV', 54, '#e8503a', 'middle', SERIF, weight=700)
+    for i in range(14):
+        b += f'<rect x="{430 + i * 20}" y="340" width="18" height="80" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>'
+    for i in (0, 1, 3, 4, 5, 7, 8, 10, 11, 12):
+        b += f'<rect x="{442 + i * 20}" y="340" width="12" height="48" fill="{INK}"/>'
+    b += t(40, 478, '1980', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '1989', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Digital sound and the music video, 1980 to 1989', 'A compact disc, a television showing MTV and a synthesiser keyboard.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
@@ -759,7 +942,8 @@ SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 
         'edition_04': {'mus-029': mus029, 'mus-030': mus030, 'mus-031': mus031, 'mus-032': mus032, 'mus-033': mus033, 'mus-034': mus034,
                        'mus-035': mus035, 'mus-036': mus036, 'mus-037': mus037, 'mus-038': mus038, 'mus-039': mus039, 'mus-040': mus040,
                        'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover},
-        'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover}}
+        'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover},
+        'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])

@@ -31,4 +31,4 @@ Edition 02 uses original diagrams drawn in code with AI assistance (tools/art/di
 
 ## Ordering
 
-Cases are ordered by the start year of their displayed date label, then the end year, then the case ID. Labels such as "mid 1980s" or "1948 to 1957" are shown exactly as supplied. No exact date is invented.
+Cases are ordered by the start year of their displayed date label, then the end year, then the case ID. Labels such as "mid 1980s" or "1948 to 1957" are shown exactly as supplied. No exact date is invented. A case may carry an optional `sort_year`, used only to place an imprecise label such as "mid 1980s" in sequence (for example 1985). It never changes the displayed label.

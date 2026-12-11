@@ -1,0 +1,748 @@
+{
+ "number": "06",
+ "title": "Digital sound, video and the global stage",
+ "headline": "When music learned to look and travel.",
+ "intro": "A drum machine nobody wanted became a standard, and a cable let one maker’s keyboard play another’s. A disc, a channel and a million sold albums changed what counted as a record. A family business sold cassettes in corner shops, a van led a parade in Berlin, and one concert was beamed from two stadiums to the world.",
+ "arc": "Between 1980 and 1989 sound went digital, television became part of the record, and the audience became global, as electronic machines and borrowed sounds built new forms.",
+ "cover_image": {
+  "image": "edition-06.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 06: a compact disc at the left, a television showing MTV at the upper right and a synthesiser keyboard below, with the years 1980 and 1989 at the corners.",
+  "caption": "A compact disc, a television and a keyboard, 1980 to 1989.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-053",
+   "title": "The Roland TR-808",
+   "year": "1980",
+   "country": "Japan",
+   "image": "mus-053.svg",
+   "kind": "Original diagram",
+   "verb": "Priced out, then adopted",
+   "alt": "Diagram of three bars falling in height: 1,200 dollars launch price, about 12,000 sold, and 100 dollars or less second hand by the mid 1980s.",
+   "caption": "The Smithsonian’s three figures, drawn as falling bars. They are not on one scale.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Roland’s drum machine sold about 12,000 units and then went out of production, and its life as a musical instrument began after that.",
+   "people": [
+    "Ikutaro Kakehashi",
+    "Tadao Kikumoto",
+    "Marvin Gaye",
+    "Afrika Bambaataa",
+    "Arthur Baker"
+   ],
+   "topics": [
+    "drum machine",
+    "Roland",
+    "analogue synthesis",
+    "electro"
+   ],
+   "sections": [
+    [
+     "What it was",
+     "The Smithsonian says the TR-808 used analogue synthesis to imitate hand claps, bass notes and studio drums. It cost 1,200 dollars, and critics said its sounds did not resemble real drums, that it was expensive and that its semiconductors became impossible to stock. After about 12,000 units were sold, Roland stopped production. The article credits a Roland engineering team led by Tadao Kikumoto. RNZ credits the development in 1980 to Ikutaro Kakehashi, and quotes his 2015 documentary remark about not going back."
+    ],
+    [
+     "The afterlife",
+     "The Smithsonian says used machines fell to 100 dollars or less by the mid 1980s once musicians sold them. It says the 808 played a major role in the chart success of Marvin Gaye’s Sexual Healing in 1982, and that producer Arthur Baker experimented with one and made Planet Rock with Afrika Bambaataa and Soul Sonic Force, which reached number 48 on the Billboard chart that year. RNZ calls Sexual Healing the first hit single to feature the 808, and names Phil Collins and Whitney Houston among later users."
+    ],
+    [
+     "A story about a transistor",
+     "RNZ reports that Kakehashi credited the machine’s sound to a defective transistor, and that production ended when those ran out. The Smithsonian gives a different reason for the machine’s limits, listing semiconductors that became impossible to stock. The two accounts both involve parts, and neither is checked against Roland’s production records."
+    ],
+    [
+     "The editorial reading",
+     "A machine that was a failed product became a standard sound because it was cheap second hand and unlike anything else. The sources support the price fall and the early uses. They do not give a count of how many records used it or show that its sound was the reason for those records’ success, so the stronger claim is ours."
+    ]
+   ],
+   "limit": "The supplied label, 1980, follows RNZ’s statement that the machine was developed in 1980. The Smithsonian says only that it was released about 40 years before its article. Neither gives the exact launch date or a launch month. Credit is given differently by the two sources, to a team led by Kikumoto and to Kakehashi, and we report both. The 12,000 figure appears in both sources, without a stated basis.",
+   "sources": [
+    [
+     "Smithsonian Magazine · The history of the TR-808 drum machine",
+     "https://www.smithsonianmag.com/arts-culture/history-tr-808-drum-machine-180975205/"
+    ],
+    [
+     "RNZ · The Roland TR-808 turns 40 years old",
+     "https://www.rnz.co.nz/summer-2020/music/features/roland-tr-808-turns-40-years-old"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-054",
+   "title": "Cassette culture and T-Series",
+   "year": "1980s",
+   "country": "India",
+   "image": "mus-054.svg",
+   "kind": "Original diagram",
+   "verb": "Selling where people shop",
+   "alt": "Diagram of upscale record stores in a dashed box with an arrow to paan stalls and neighbourhood grocers in a solid box, with the note Super Cassettes Industries, 1983.",
+   "caption": "A change of retail channel, as ThePrint describes it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A family that sold fruit juice in Delhi went into cassettes, and sold them in the shops people already visited every day.",
+   "people": [
+    "Gulshan Kumar"
+   ],
+   "topics": [
+    "cassette",
+    "T-Series",
+    "distribution",
+    "Bollywood",
+    "piracy"
+   ],
+   "sections": [
+    [
+     "The company",
+     "ThePrint says Gulshan Kumar Dua was born in Delhi in 1956 to a family that sold fruit juice, and that in 1983 he founded Super Cassettes Industries, an audio cassette manufacturer that later became T-Series. His family had earlier bought a store selling records and cheap cassettes. The article credits him with selling cassettes cheaply and moving distribution from upscale record stores to paan sellers and neighbourhood grocers."
+    ],
+    [
+     "How it grew",
+     "The article says T-Series used singers such as Anuradha Paudwal, Mohammed Aziz, Kumar Sanu and Alka Yagnik for cover versions, paying them much less than established singers. It says the company’s first legitimate hit was Qayamat Se Qayamat Tak in 1988, followed by Aashiqui in 1990. It cites a book for the claim that T-Series brought the audio cassette to India and ended HMV’s dominance, which the article does not itself verify."
+    ],
+    [
+     "Piracy",
+     "ThePrint says the company gained a reputation for pirated music through exemptions in the Copyright Act, and elsewhere calls the piracy claims alleged. The article also states that the enterprise was built on pirated music, which is the author’s characterisation and not an attributed finding. We do not repeat that as fact. The only named source is a general reference to filmmakers who said illegal cassettes cut their profits."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is distribution. A cheap cassette sold at a corner shop reached people that a record store did not, and the company’s growth is tied to that reach. The article supports the pricing, the channel and the later success. It does not give sales figures, and the question of how far copyright law or practice shaped the growth is left open by its own wording."
+    ]
+   ],
+   "limit": "One profile was opened. The date label, the 1980s, is kept; the article dates the company’s founding to 1983 and its first hit to 1988. The HMV claim and the piracy allegations are not independently confirmed. The article’s mention of the company’s later YouTube subscriber count, and its account of the founder’s murder in 1997, are not used here.",
+   "sources": [
+    [
+     "ThePrint · How cassette king Gulshan Kumar hit the right notes with T-Series",
+     "https://theprint.in/theprint-profile/how-cassette-king-gulshan-kumar-hit-the-right-notes-with-t-series-became-mumbais-music-mogul/1557055"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-056",
+   "title": "MTV launches",
+   "year": "1981",
+   "country": "United States",
+   "image": "mus-056.svg",
+   "kind": "Original illustration",
+   "verb": "Playing the video",
+   "alt": "Illustration of a television screen showing the letters MTV above the words Video Killed the Radio Star and the date 1 August 1981.",
+   "caption": "An artist’s impression of a screen on launch day. It is not a screenshot of the channel.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "On 1 August 1981 a cable channel began and its first video was a song about the end of radio.",
+   "people": [
+    "The Buggles",
+    "John Lack"
+   ],
+   "topics": [
+    "MTV",
+    "music video",
+    "television",
+    "cable"
+   ],
+   "sections": [
+    [
+     "The launch",
+     "History.com says MTV: Music Television went on air for the first time on 1 August 1981, opening with the words “Ladies and gentlemen, rock and roll” from one of its creators, John Lack. The first video shown was The Buggles’ Video Killed the Radio Star. It was at first available only to households in parts of New Jersey, and the page gives no number of homes."
+    ],
+    [
+     "What it showed",
+     "History.com says the early programming was basic music videos introduced by video jockeys, with the videos supplied free by record companies. It says that once record labels saw the channel’s value as a promotional vehicle they invested in more creative, cutting edge videos. It credits MTV with promoting Madonna, Michael Jackson, Prince and Duran Duran."
+    ],
+    [
+     "The claim of revolution",
+     "The page says MTV went on to revolutionise the music industry and became an influential source of pop culture. That is the page’s summary. It gives no sales or audience data to back the claim, and the frequently repeated stories about MTV’s early treatment of Black artists are not in this source."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a new place to be heard, with a visual requirement. A record now had to be seen as well as heard, and labels paid for the pictures. That is our reading of the sequence the page describes. The page does not show which acts MTV made, and we do not claim it as proof that the channel decided any particular career."
+    ]
+   ],
+   "limit": "One history page was opened. It does not give a number of homes, viewers or videos in the first year. Claims about its effect on specific artists are limited to what the page says. A Britannica entry on Thriller, used elsewhere in this edition, says MTV exposure could propel an artist to stardom and that videos broadened the channel’s programming to include Black artists; that entry gives no detail and is not used to expand this case.",
+   "sources": [
+    [
+     "History.com · MTV launches",
+     "https://www.history.com/this-day-in-history/august-1/mtv-launches"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-057",
+   "title": "Michael Jackson’s Thriller",
+   "year": "1982",
+   "country": "United States",
+   "image": "mus-057.svg",
+   "kind": "Original diagram",
+   "verb": "Counting the biggest",
+   "alt": "Diagram of three tiles for Thriller: eight Grammys, more than 40 million copies sold, and more than two years on the charts, headed Britannica’s figures, unsourced.",
+   "caption": "Three claims from one encyclopaedia entry, none of which it sources.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Michael Jackson’s sixth solo album is described by Britannica as the best selling album of all time.",
+   "people": [
+    "Michael Jackson",
+    "Quincy Jones"
+   ],
+   "topics": [
+    "Thriller",
+    "album",
+    "music video",
+    "Grammys"
+   ],
+   "sections": [
+    [
+     "The album",
+     "Britannica says Thriller is a 1982 album by Michael Jackson, produced by Quincy Jones with an array of guest stars. It says the album won a record setting eight Grammys, remained on the charts for more than two years and sold more than 40 million copies. It calls it the best selling album of all time. None of these figures is sourced on the page."
+    ],
+    [
+     "The videos",
+     "The entry says Jackson’s videos for the album were dance oriented minimusicals, that they helped make the album a multimillion seller and that they broadened MTV’s programming to include Black artists. It adds that a single from the album showed that MTV exposure could propel an artist to superstardom. The title of that single is cut off in the opened text."
+    ],
+    [
+     "What is not in the source",
+     "The entry as opened does not give a release date, the titles of the singles or the sources for its sales claims. We use the 1982 date as supplied and the claims as Britannica states them."
+    ],
+    [
+     "The editorial reading",
+     "The case is about an album sold and promoted as an event, with video as part of the product. That reading is ours. The documented items are the producer, the videos, the awards claim and the sales claim. Whether the sales rank holds depends on counting methods the source does not describe, so we do not rank it against other albums."
+    ]
+   ],
+   "limit": "A single encyclopaedia entry, whose figures are unsourced. The sales claim is given as Britannica states it, and not checked against an industry body’s certifications. No release date or single titles are given by the opened text. The statement about MTV and Black artists is the entry’s, and is not independently confirmed here.",
+   "sources": [
+    [
+     "Britannica · Thriller, recording by Jackson",
+     "https://www.britannica.com/topic/Thriller-recording-by-Jackson"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-004",
+   "title": "The compact disc goes on sale",
+   "year": "1982 to 1983",
+   "country": "Japan; West Germany; Netherlands",
+   "image": "mus-004.svg",
+   "kind": "Original diagram",
+   "verb": "Pressed, then sold",
+   "alt": "Diagram of three steps: the first CD made at a German plant on 17 August 1982, the first player on sale in Japan on 1 October 1982, and other markets in March 1983.",
+   "caption": "Which was first depends on what is counted: first pressed, first player, or first album released.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "What counts as the first compact disc depends on whether you mean the first one pressed, the first one sold, or the first album released.",
+   "people": [
+    "Billy Joel",
+    "ABBA"
+   ],
+   "topics": [
+    "compact disc",
+    "Sony",
+    "Philips",
+    "digital audio",
+    "format"
+   ],
+   "sections": [
+    [
+     "Pressed in Germany",
+     "Global News says Sony of Japan and Philips of the Netherlands developed the compact disc after more than a decade of work. It says the first store bound CD was made on 17 August 1982 at the Philips plant in Germany, and that this was ABBA’s The Visitors, which ABBA had released on vinyl a year earlier. Time dates the same pressing to 17 August 1982 at a factory outside Hanover and attributes the claim to Philips."
+    ],
+    [
+     "Sold in Japan",
+     "Global News says Sony’s CDP-101, the first consumer CD player, went on sale in Japan on 1 October 1982 for about 750 US dollars, and that launch discs cost from 15 dollars to over 20. American Songwriter says Billy Joel’s 52nd Street was the first album released on CD, in Japan in October 1982, alongside the CDP-101, and that it was not the first CD pressed. Time says the technology went on sale in Japan later in 1982 and in other markets the following March."
+    ],
+    [
+     "Where the sources part",
+     "American Songwriter says the ABBA disc was pressed but never released. Global News describes it as the first store bound CD, which implies a different meaning of released. The sources also give different pictures of cost. Time says players cost hundreds of dollars, up to 1,000 dollars when it reported on the American introduction, and discs about 17 dollars. Global News says that over 1983 and 1984 about a million players and 22.5 million CDs were sold."
+    ],
+    [
+     "The editorial reading",
+     "We use precise wording because the claim of a first can be made three ways. A pressing is a factory event, a player on sale is a consumer event and an album release is a product event. The turning point is the move from a prototype format to something on a shop shelf, and the sources agree it happened in 1982 and 1983. The role of individual engineers, which appears in popular histories, is not in the pages opened."
+    ]
+   ],
+   "limit": "The Sound and Vision article listed with this case could not be opened because its site refused access. The sources opened agree on the dates and give different accounts of whether the ABBA disc reached shops. Prices are as each source states them, in US dollars, and are not adjusted. Sales totals for 1983 and 1984 are one source’s. The people named in the original research, including Joop Sinjou, Kees Schouhamer Immink, Toshitada Doi and Norio Ohga, are not discussed in the pages opened and are not described here.",
+   "sources": [
+    [
+     "Global News · Happy 40th birthday, compact disc",
+     "https://globalnews.ca/news/9068777/happy-40th-birthday-compact-disc"
+    ],
+    [
+     "Time · The history of the compact disc",
+     "https://time.com/3971914/cd-history-music"
+    ],
+    [
+     "American Songwriter · Billy Joel was the first artist released on CD",
+     "https://americansongwriter.com/did-you-know-billy-joel-was-the-first-artist-released-on-cd-in-1982"
+    ],
+    [
+     "The Next Web · The first commercially available CD player",
+     "https://thenextweb.com/news/the-first-commerically-available-cd-album-player-released-30-years-ago-today"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-058",
+   "title": "The Yamaha DX7",
+   "year": "1983",
+   "country": "Japan",
+   "image": "mus-058.svg",
+   "kind": "Original diagram",
+   "verb": "Six operators",
+   "alt": "Two panels: the Yamaha GS1 of April 1981 with four operator circles and the DX7 two years later with six, with a note that the DX7 cost about a tenth as much.",
+   "caption": "The operators are the building blocks of FM synthesis. Yamaha gives four for the GS1 and six for the DX7.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Yamaha took a way of making sounds developed at a university and put it in a keyboard that cost about a tenth of its larger predecessor.",
+   "people": [],
+   "topics": [
+    "synthesizer",
+    "FM synthesis",
+    "Yamaha",
+    "digital"
+   ],
+   "sections": [
+    [
+     "The instrument",
+     "Yamaha’s history page says the DX7 is a digital FM synthesizer, labelled on its top panel a Digital Programmable Algorithm Synthesizer. It came two years after the GS1, which the page dates to April 1981, and had six operators against the GS1’s four and 32 algorithms. It stored 32 internal voices, with 64 more on a ROM cartridge, had a two line LCD display and supported MIDI. The page says it cost around a tenth as much as the GS1, and gives no absolute price."
+    ],
+    [
+     "Where FM came from",
+     "Yamaha says FM tone generation was originally developed at Stanford University and that it signed an exclusive licensing contract with the university in 1973. A second Yamaha page says the company began work in 1972 on applying the FM research, and dates the DX7 to 1983. The first page gives the year only through the two year gap, so the 1983 label rests on that and on the second page."
+    ],
+    [
+     "What the source does not give",
+     "The company page does not state the DX7’s polyphony or sales, and it describes the instrument in promotional terms, calling it an instant global sensation. We do not repeat that language. Neither page names John Chowning in connection with the DX7."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the move of a laboratory technique into a product within reach of working musicians. That reading is ours, and the cost relation to the GS1 is Yamaha’s own comparison. The sources do not trace how widely the DX7 was used or which records featured it, so we make no claim about the sound of the decade."
+    ]
+   ],
+   "limit": "Both sources are Yamaha’s own history pages. The 1983 date is stated directly on one and inferred from a two year gap on the other. The price comparison is the company’s. The dates of the Stanford contract (1973) and the start of Yamaha’s work (1972) are both Yamaha’s statements and sit side by side without reconciliation.",
+   "sources": [
+    [
+     "Yamaha · Chapter 2: FM tone generators and the dawn of home music production",
+     "https://usa.yamaha.com/products/contents/music_production/synth_50th/history/chapter002.html"
+    ],
+    [
+     "Yamaha · The dawn of digital musical instruments",
+     "https://www.yamaha.com/en/about/history/innovation/episode-15"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-059",
+   "title": "MIDI standard agreed",
+   "year": "1983",
+   "country": "United States; Japan",
+   "image": "mus-059.svg",
+   "kind": "Original diagram",
+   "verb": "One cable",
+   "alt": "Two keyboards labelled Prophet-600 and a Roland keyboard joined by a curved cable labelled a 5 pin cable, under the heading NAMM show, Los Angeles, 1983.",
+   "caption": "The public debut described by the MIDI Association: two makers’ keyboards connected by a small cable.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In January 1983 a keyboard made by one company played a keyboard made by another, through a small cable.",
+   "people": [
+    "Dave Smith",
+    "Ikutaro Kakehashi",
+    "Tom Oberheim"
+   ],
+   "topics": [
+    "MIDI",
+    "standards",
+    "synthesizers",
+    "Roland",
+    "Sequential Circuits"
+   ],
+   "sections": [
+    [
+     "The proposal",
+     "The MIDI Association’s history says that in 1981 Dave Smith of Sequential Circuits presented a paper at the Audio Engineering Society on a Universal Synthesizer Interface. It says MIDI was co developed with other companies in an effort driven principally by Ikutaro Kakehashi of Roland."
+    ],
+    [
+     "The demonstration",
+     "The page says MIDI’s public debut came at the 1983 NAMM show in Los Angeles, when a Sequential Circuits Prophet-600 communicated with a Roland keyboard over a small five pin cable. It adds that Tom Oberheim had introduced a system that linked a drum machine, a sequencer and a synthesiser over a fast parallel bus, and feared MIDI would be too slow. The page says both Roland and Oberheim dropped their own systems in favour of MIDI."
+    ],
+    [
+     "What the source leaves out",
+     "The page does not mention Yamaha, name the Roland model used in the demonstration or give the data rate. Details of the technical specification, popularly quoted, are therefore not given here."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is an agreement between competing companies to use one connection. Instruments that had each spoken their own language could now be linked, and manufacturers abandoned their own systems to join. That is our reading of the page. The page is a brief history by a technology writer and does not describe how widely the standard was adopted afterwards."
+    ]
+   ],
+   "limit": "One specialist history page was opened, and it is the MIDI Association’s. The supplied label, 1983, is the public debut; the proposal was in 1981 on the page’s account. The Roland model, Yamaha’s role and the technical specification are not covered and not stated. Kakehashi’s particular contributions are described only as driving the effort.",
+   "sources": [
+    [
+     "MIDI Association · Craig Anderton’s brief history of MIDI",
+     "https://midi.org/craig-andertons-brief-history-of-midi"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-060",
+   "title": "Def Jam is founded",
+   "year": "1984",
+   "country": "United States",
+   "image": "mus-060.svg",
+   "kind": "Original diagram",
+   "verb": "A label and a distributor",
+   "alt": "Three boxes: Rubin and Simmons, Def Jam founded in 1984, and a Columbia distribution deal, with a note that LL Cool J was the first success.",
+   "caption": "Britannica’s account of how the label was set up and distributed.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Two men who had been working with the same acts started a label in 1984 and found a major company willing to distribute it.",
+   "people": [
+    "Rick Rubin",
+    "Russell Simmons",
+    "LL Cool J"
+   ],
+   "topics": [
+    "hip hop",
+    "record labels",
+    "Def Jam",
+    "Columbia Records"
+   ],
+   "sections": [
+    [
+     "The founders",
+     "Britannica says Rick Rubin and Russell Simmons set up Def Jam in 1984. They had earlier managed acts including Run-D.M.C. through Rush Management. Columbia Records made a deal with the label soon after it was founded and became its distributor. The roster began with LL Cool J, who was its first success, then the Beastie Boys, and then Public Enemy, which the page calls the label’s next substantial act."
+    ],
+    [
+     "How the label began",
+     "NPR says Rubin and Simmons met at a party for Graffiti Rock, a television pilot in which Run-D.M.C. appeared. NPR describes Rubin as a 21 year old art student at New York University from Long Island making music in his dorm room. It says the first release was LL Cool J’s I Need a Beat, which Rubin had remixed after producing T La Rock’s It’s Yours, with Simmons putting in a small amount of money. The page says LL Cool J was 17 when he signed."
+    ],
+    [
+     "Where the sources part",
+     "Britannica does not mention the first release or the dorm room, and NPR does not mention Columbia. We give each source’s account as it stands. Rubin later left to form Def American, and Simmons kept Def Jam going, according to Britannica."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is an independent label of a new genre acquiring a major distributor in its first months. The documented sequence is founding, a distribution deal and a roster of the acts that came to define the label. Whether the deal shaped what the label released is a question the sources do not address."
+    ]
+   ],
+   "limit": "Two sources, an encyclopaedia entry and an NPR radio feature. The dorm room story is told by Rubin on NPR and not confirmed by Britannica. The first release is NPR’s account. Terms of the Columbia deal are not given. No financial figures or sales are used. Later disputes between the founders are not covered.",
+   "sources": [
+    [
+     "Britannica · Def Jam Records: hip hop harbingers",
+     "https://www.britannica.com/money/Def-Jam-Records-Hip-Hop-Harbingers-1688344"
+    ],
+    [
+     "NPR · Rick Rubin and Russell Simmons: Def Jam’s first 25 years",
+     "https://www.npr.org/2011/10/09/141181876/rick-rubin-russell-simmons-def-jams-first-25-years"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-009",
+   "title": "Live Aid and the global broadcast",
+   "year": "1985",
+   "country": "United Kingdom; United States",
+   "image": "mus-009.svg",
+   "kind": "Original diagram",
+   "verb": "Counting the audience",
+   "alt": "Two boxes for Wembley in London and JFK Stadium in Philadelphia joined by a dashed line through a satellite, with the date 13 July 1985.",
+   "caption": "Two stadiums on one broadcast. The size of the audience is given differently by each source.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "On 13 July 1985 two stadiums on two continents were joined by satellite for one concert, and the reported size of its audience depends on who is counting.",
+   "people": [
+    "Bob Geldof",
+    "Midge Ure",
+    "Phil Collins"
+   ],
+   "topics": [
+    "Live Aid",
+    "charity",
+    "satellite broadcast",
+    "Band Aid"
+   ],
+   "sections": [
+    [
+     "The event",
+     "Britannica says Live Aid was held on 13 July 1985 at Wembley Stadium in London and JFK Stadium in Philadelphia at the same time, organised by Bob Geldof and Midge Ure. It followed the Band Aid single Do They Know It’s Christmas, which Geldof wrote after seeing a television report on the Ethiopian famine, and Ure set to music. History.com says the concert was organised in about ten weeks and gives the crowds as 70,000 at Wembley and 100,000 in Philadelphia. The Smithsonian says over 170,000 attended and that 13 satellites carried the broadcast."
+    ],
+    [
+     "How many watched, how much it raised",
+     "The sources give different totals for both. The table sets out each figure with its caveat. The audience estimates run from more than a billion to about two billion, in 110 to 150 countries, and the money from more than 100 million dollars to more than 150 million pounds. None cites a method. The Smithsonian says the 150 million pounds was donated as a direct result of the event, while History.com does not say whether its 100 million dollars includes the sales of related singles."
+    ],
+    [
+     "The broadcast",
+     "Britannica says the BBC carried the signal in Britain and ABC in the United States, with a separate feed for MTV, and that artists were given no more than 20 minutes each. It says Phil Collins played at Wembley and then flew to Philadelphia by Concorde to play there, and was the only artist to appear on both stages. The Smithsonian calls the event the most ambitious international satellite television venture attempted up to that time."
+    ],
+    [
+     "The editorial reading",
+     "Live Aid is a documented example of television as a single room. The turning point is the simultaneous broadcast, and the figures for its audience are all estimates. The Smithsonian piece we opened contains no criticism of the event, so this case does not weigh its effects on famine relief. That would need other sources, and we do not make that argument."
+    ]
+   ],
+   "limit": "Every audience and money figure here is an estimate that no source explains. The Smithsonian page is a celebratory retrospective, and Britannica gives only “millions of dollars”. Neither History.com nor Britannica says what counts as the audience. The number of acts and the full lineup are not given in this case. Guinness World Records’ page is a record entry whose method is not stated.",
+   "sources": [
+    [
+     "Britannica · Live Aid",
+     "https://www.britannica.com/event/Live-Aid"
+    ],
+    [
+     "Guinness World Records · Largest simultaneous rock concert TV audience",
+     "https://www.guinnessworldrecords.com/world-records/77835-largest-simultaneous-rock-concert-tv-audience"
+    ],
+    [
+     "History.com · Live Aid concert",
+     "https://www.history.com/this-day-in-history/July-13/live-aid-concert"
+    ],
+    [
+     "Smithsonian Magazine · Live Aid, 25 years later",
+     "https://www.smithsonianmag.com/smithsonian-institution/live-aid-25-years-later-47113/"
+    ]
+   ],
+   "table": {
+    "after": 1,
+    "caption": "Reported Live Aid audience and money. Every figure is an estimate and none states its method.",
+    "head": [
+     "Source",
+     "Reported figure",
+     "What it measures",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "Britannica",
+      "About 1.5 billion viewers",
+      "Television audience",
+      "Called an estimate; no method given"
+     ],
+     [
+      "Guinness World Records",
+      "1.9 billion in 150 countries",
+      "Television audience",
+      "Estimate; the estimator is not named"
+     ],
+     [
+      "History.com",
+      "More than 1 billion in 110 countries",
+      "Television audience",
+      "Presented as fact; no source"
+     ],
+     [
+      "Smithsonian Magazine",
+      "About 2 billion in 110 countries",
+      "Television audience",
+      "Called an estimate; no method given"
+     ],
+     [
+      "History.com",
+      "More than 100 million dollars",
+      "Money raised",
+      "Unclear whether the Band Aid and USA for Africa singles are included"
+     ],
+     [
+      "Smithsonian Magazine",
+      "More than 150 million pounds (283.6 million dollars)",
+      "Donations as a direct result",
+      "No breakdown or date of the count"
+     ],
+     [
+      "Britannica",
+      "Millions of dollars",
+      "Money raised",
+      "No total given"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-055",
+   "title": "Chicago house and Trax Records",
+   "year": "mid 1980s",
+   "country": "United States",
+   "image": "mus-055.svg",
+   "kind": "Original diagram",
+   "verb": "From club to pressing plant",
+   "alt": "Three steps: the Warehouse, an after hours club; basement parties with a drum machine and cassettes; and the records of 1984 and 1986, with a note on Trax Records.",
+   "caption": "The path NPR describes from club to record, with Trax Records added from DJ Mag.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "House music grew out of a club in Chicago and out of basement parties where a drum machine and a cassette deck did the work of a band.",
+   "people": [
+    "Frankie Knuckles",
+    "Vince Lawrence",
+    "Jesse Saunders",
+    "Larry Sherman"
+   ],
+   "topics": [
+    "house music",
+    "Chicago",
+    "Trax Records",
+    "drum machine",
+    "DJ culture"
+   ],
+   "sections": [
+    [
+     "The club",
+     "NPR says house was invented by Black and mostly gay DJs in Chicago in the late 1970s and 1980s, in small clubs and basement parties. Frankie Knuckles moved from New York to DJ at the Warehouse, an after hours private club, mixing disco, funk and German electronic pop with obscure records, sound effects and drum machines. Knuckles recalled seeing a tavern sign reading “We play house music” and also said the Warehouse was nicknamed “the House”. The page presents the name story as his recollection."
+    ],
+    [
+     "The records",
+     "Vince Lawrence and friends used a drum machine and played songs on cassette at basement parties with a cover charge of about two dollars, NPR says. In 1984 Lawrence and Jesse Saunders made On & On, which the page says many consider the first real house record. Love Can’t Turn Around, released in 1986 and credited to Farley Jackmaster Funk with vocals by Darryl Pandy, became a top 10 hit in the UK."
+    ],
+    [
+     "Trax Records",
+     "DJ Mag says Larry Sherman bought Chicago’s only vinyl pressing plant at the time in 1983, and that Trax began when he agreed to front the costs of pressing records others would sell. It says Trax’s first releases came in 1985, and lists later records including Adonis’s No Way Back, Marshall Jefferson’s Move Your Body and Frankie Knuckles and Jamie Principle’s Baby Wants to Ride. The founding of Trax is credited differently: Lawrence says he co founded the label, and the article says it is more often reported that Sherman founded it with Lawrence and Saunders."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is how a club sound became a pressed record, through cheap machines at parties and a pressing plant willing to make small runs. That reading is ours. DJ Mag also reports disputes: artists including Jefferson and DJ Pierre say they were never paid royalties, and two musicians won a copyright suit in 2022. These are allegations and legal claims reported by the article, and Trax’s lawyer disputes some of them. We record that they exist and do not judge them."
+    ]
+   ],
+   "limit": "The supplied label, mid 1980s, is kept and the case is placed at 1985 for ordering only. NPR does not cover Trax Records, and DJ Mag does not cover the club. The date and the founders of Trax are disputed in the sources. The article’s own dates for Phuture’s Acid Tracks are inconsistent and are not used. Payment and misconduct claims are allegations as reported.",
+   "sources": [
+    [
+     "NPR · The birth of house music in Chicago",
+     "https://www.npr.org/2023/03/02/1160484070/chicago-birth-of-house-music"
+    ],
+    [
+     "DJ Mag · A history of Trax Records",
+     "https://djmag.com/features/history-trax-records-and-fight-chicagos-house-pioneers-royalties"
+    ]
+   ],
+   "sort_year": 1985
+  },
+  {
+   "id": "MUS-061",
+   "title": "Run-D.M.C. and Aerosmith, Walk This Way",
+   "year": "1986",
+   "country": "United States",
+   "image": "mus-061.svg",
+   "kind": "Original diagram",
+   "verb": "Swapping genres",
+   "alt": "Two overlapping circles for Run-D.M.C. and Aerosmith with the words Walk This Way in the overlap, and a note that the single was released in July 1986 and reached number four.",
+   "caption": "A record shared between two acts. The chart position is Ultimate Classic Rock’s, which does not name the chart.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A rap group did not know the rock song it had been asked to cover, and the record became one of the best known crossovers of its decade.",
+   "people": [
+    "Run-D.M.C.",
+    "Steven Tyler",
+    "Joe Perry",
+    "Rick Rubin"
+   ],
+   "topics": [
+    "hip hop",
+    "rock",
+    "collaboration",
+    "MTV",
+    "cover version"
+   ],
+   "sections": [
+    [
+     "The idea",
+     "Ultimate Classic Rock says the producer Rick Rubin came up with the idea of bringing Joe Perry and Steven Tyler of Aerosmith into the Run-D.M.C. album Raising Hell, which was otherwise essentially finished by early March 1986. Perry and Tyler stopped at a New York studio between concerts. The page says it was not certain the song would appear on the album. Run-D.M.C. at first thought the song came from a band called Toys in the Attic, which was in fact the title of the 1975 album that contained it."
+    ],
+    [
+     "The record",
+     "The page says the single was released in July 1986 as the second from Raising Hell and reached number four on the Billboard chart, without naming the chart. The video was shown more than a dozen times a day at its peak on MTV. It says the record opened the door for the Beastie Boys’ Licensed to Ill, and preceded the Public Enemy and Anthrax collaboration Bring the Noise five years later."
+    ],
+    [
+     "Who gained",
+     "Aerosmith released Dude (Looks Like a Lady) and Rag Doll the following year. The page says the effect on Aerosmith has been the subject of endless debate, since the band’s sobriety and outside songwriters also played a part. Run-D.M.C.’s DMC argued the video earned the group a 40 million dollar record deal and that Aerosmith should have given them ten percent. That is his claim, reported by the page."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a collaboration across audiences, made visible through video. The sources document who proposed it, when it came out, how it did and the debate about who benefited. What they do not show is how the two audiences actually mixed. Russell Simmons is not mentioned in the page opened, so we make no claim about his role."
+    ]
+   ],
+   "limit": "One trade history feature was opened. Accounts of how much the collaboration restored Aerosmith’s career conflict, and the page says the mythology has muddied the facts. The chart is not named. DMC’s 40 million dollar claim is his own, and is not checked. The page contains no sales figure.",
+   "sources": [
+    [
+     "Ultimate Classic Rock · Run-D.M.C. and Aerosmith, Walk This Way",
+     "https://ultimateclassicrock.com/run-dmc-walk-this-way-aerosmith/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-062",
+   "title": "Love Parade, Berlin",
+   "year": "1989",
+   "country": "West Germany",
+   "image": "mus-062.svg",
+   "kind": "Original illustration",
+   "verb": "From a van to a million",
+   "alt": "Illustration with a small group of dots and a van for 1989, and below it a huge crowd of dots for 1999, with the note not to scale.",
+   "caption": "An artist’s impression of the scale change. The dots are not a count.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The first Love Parade in 1989 was an improvised march of about 150 people and a converted van through West Berlin.",
+   "people": [
+    "Dr Motte (Matthias Roeingh)"
+   ],
+   "topics": [
+    "techno",
+    "Berlin",
+    "festival",
+    "Love Parade"
+   ],
+   "sections": [
+    [
+     "The start",
+     "The Irish Times says the Love Parade began in 1989 in West Berlin, when the city was still divided, as an improvised march of about 150 people and a converted Volkswagen van. Matthias Roeingh, known as Dr Motte, is named as its founder."
+    ],
+    [
+     "Growth",
+     "By the late 1990s the parade was Berlin’s largest annual event, with over 1.5 million attendees at its height in 1999, according to the paper. It says its popularity rose as techno and trance moved from underground clubs into the mainstream, and that heavy drinking and drug use tested even liberal Berliners, with the Tiergarten park damaged each year."
+    ],
+    [
+     "A demonstration",
+     "The parade was registered as a political demonstration, to promote peace and understanding through love and music. The Irish Times says this meant the city, not the organisers, had to pay for security and clean up. It reports that the official event ended in 2006, that a new event called Love Parade was held in Essen in 2007 and Dortmund in 2008, and that the travelling parade was 21 years old when the article was written in July 2010."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a legal form: registering a party as a demonstration let it use the streets, and shifted its costs onto the city. That reading is ours. The article gives the legal basis, the growth figures and the founder, and does not say how many of the million visitors came for the music rather than the occasion. The later history of the event is outside this case."
+    ]
+   ],
+   "limit": "One newspaper article was opened. The size of the first parade and the 1999 attendance are its figures, and attendance figures for such events are estimates. The article’s later material about the event’s end is not described beyond what is stated.",
+   "sources": [
+    [
+     "The Irish Times · Love Parade: colourful and controversial",
+     "https://www.irishtimes.com/news/love-parade-colourful-and-controversial-1.627441"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-063",
+   "title": "De La Soul’s 3 Feet High and Rising",
+   "year": "1989",
+   "country": "United States",
+   "image": "mus-063.svg",
+   "kind": "Original diagram",
+   "verb": "Sampling and the bill",
+   "alt": "A strip of alternating long and short blocks for songs and skits, with notes on the 13,000 dollar cost and a lawsuit over an unlicensed sample.",
+   "caption": "Skits tie the songs together, as Posdnuos describes them. The strip is schematic and not the real track order.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A debut album that cost, by its rapper’s account, about 13,000 dollars drew on samples from many sources, and at least one of them led to a lawsuit.",
+   "people": [
+    "Posdnuos",
+    "Trugoy",
+    "Maseo",
+    "Prince Paul"
+   ],
+   "topics": [
+    "hip hop",
+    "sampling",
+    "copyright",
+    "De La Soul",
+    "skits"
+   ],
+   "sections": [
+    [
+     "The album",
+     "Rock the Bells says Prince Paul, a former member of Stetsasonic, was the guiding force behind 3 Feet High and Rising, and that the album drew on snippets from many sources. Posdnuos says it was made for 13,000 dollars with a Casio RZ-1 drum machine and sampler and an Eventide harmonizer. Short comedic skits, including a rolling game show, tie the album together, and Posdnuos says the skit idea, suggested by Prince Paul, gave the album its glue."
+    ],
+    [
+     "The lawsuit",
+     "The Turtles sued over an unlicensed 12 second sample of their 1969 hit You Showed Me, used in Transmitting Live from Mars. The page does not give the outcome. It describes sampling as a continuing debate in music and does not settle it."
+    ],
+    [
+     "Reception",
+     "The page says critics praised the album heavily and that magazines called Prince Paul a genius. Me, Myself and I was a hit, and the album became a global success after play on college radio. It gives no release date beyond placing the album in 1989, and no sales figures."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the album as a collage of borrowed sound, built cheaply and noticed for its invention, followed by a legal claim that exposed the lack of rules. That reading is ours. The sources document the cost, the sample, the lawsuit and the reception. They do not give the settlement or show how the law changed afterwards, and we do not describe either."
+    ]
+   ],
+   "limit": "One classic album feature was opened. The lawsuit’s outcome and any settlement terms are not on the page and are not stated. The 13,000 dollar figure is Posdnuos’s own account. No release date or sales numbers are given. Claims about the album’s later availability are not covered.",
+   "sources": [
+    [
+     "Rock the Bells · Classic albums: 3 Feet High and Rising",
+     "https://rockthebells.com/articles/classic-albums-3-feet-high-and-rising-by-de-la-soul"
+    ]
+   ]
+  }
+ ]
+}
