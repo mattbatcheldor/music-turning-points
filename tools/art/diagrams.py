@@ -588,13 +588,178 @@ def edition04_cover():
     return frame('Charts, labels and festivals, 1958 to 1969', 'A chart topper, a seven inch disc, a cassette and a rising list.', b)
 
 
+
+# ---------------------------------------------------------------- Edition 05
+
+def mus003():
+    b = box(20, 90, 200, 150, PANEL, LINE) + t(120, 140, 'Pressman', 30, GOLD, 'middle', weight=700) + t(120, 178, 'mono recorder', 24, PAPER, 'middle') + t(120, 210, 'plays and records', 23, MUTED, 'middle')
+    b += arrow(226, 165, 276, 165)
+    b += box(282, 90, 190, 150, PANEL, LINE, dash='6 5') + t(377, 140, 'Remove', 28, GOLD, 'middle', weight=700) + t(377, 178, 'recording', 28, PAPER, 'middle') + t(377, 212, 'add stereo', 24, MUTED, 'middle')
+    b += arrow(478, 165, 528, 165)
+    b += box(534, 90, 196, 150, PANEL, COPPER) + t(632, 140, 'TPS-L2', 32, GOLD, 'middle', weight=700) + t(632, 178, 'stereo player', 24, PAPER, 'middle') + t(632, 210, 'with headphones', 23, MUTED, 'middle')
+    b += f'<rect x="270" y="296" width="210" height="130" rx="14" fill="#2f5a7a" stroke="{PAPER}" stroke-width="3"/><rect x="290" y="316" width="170" height="52" rx="6" fill="#c9d2d8"/><circle cx="330" cy="342" r="14" fill="{INK}"/><circle cx="420" cy="342" r="14" fill="{INK}"/>'
+    b += f'<path d="M 240 400 C 190 400 190 300 250 300" fill="none" stroke="{GOLD}" stroke-width="5"/><path d="M 510 400 C 560 400 560 300 500 300" fill="none" stroke="{GOLD}" stroke-width="5"/>'
+    b += t(375, 468, '1 July 1979, Japan', 28, PAPER, 'middle', SERIF, style='italic')
+    return frame('From recorder to player', 'A mono recorder, the removal of recording and the addition of stereo, and the resulting player with headphones.', b)
+
+
+def mus008():
+    b = ''
+    for cx, lab in ((190, 'Copy 1'), (560, 'Copy 2')):
+        b += f'<rect x="{cx - 150}" y="100" width="300" height="250" rx="12" fill="{PANEL}" stroke="{LINE}" stroke-width="3"/>'
+        b += disc(cx, 225, 100, 6, 30, 4) + t(cx, 392, lab, 28, PAPER, 'middle', weight=600)
+        b += f'<path d="M {cx + 86} 130 L {cx + 38} 214" stroke="{GOLD}" stroke-width="6" stroke-linecap="round"/>'
+    b += f'<path d="M 340 190 L 410 190" stroke="{COPPER}" stroke-width="4"/>{arrow(340, 262, 410, 262)}{arrow(410, 226, 340, 226)}'
+    b += t(375, 62, 'The same record, twice', 30, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 452, 'Switch between them to extend the break', 27, PAPER, 'middle')
+    return frame('Extending the break', 'Two turntables each holding a copy of the same record, with arrows passing back and forth between them.', b)
+
+
+def mus043():
+    b = t(375, 56, 'Wholy Holy: Gaye layered twice', 30, GOLD, 'middle', weight=700)
+    for i, (y, lab, col) in enumerate(((110, 'First vocal', COPPER), (250, 'Second vocal, overdubbed', GOLD))):
+        b += box(30, y, 690, 110, PANEL, LINE) + t(50, y + 36, lab, 26, PAPER, weight=600)
+        pts = ' '.join(f'{60 + k * 8},{y + 74 + math.sin(k * (0.5 + 0.12 * i)) * (22 - i * 6):.1f}' for k in range(80))
+        b += f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="4"/>'
+    b += arrow(375, 366, 375, 398)
+    b += box(190, 404, 370, 70, PANEL, COPPER) + t(375, 450, 'One voice, two parts', 30, PAPER, 'middle', weight=700)
+    return frame('Layering one voice', 'Two wave lines, one above the other, labelled first vocal and second vocal, combining into one voice with two parts.', b)
+
+
+def mus044():
+    b = t(375, 54, 'Madison Square Garden, 1 August 1971', 28, PAPER, 'middle', weight=600)
+    items = [('Two shows', '2.30 pm and 8 pm'), ('Album', 'a three LP set'), ('Film', 'of the concerts'), ('UNICEF', 'received the funds')]
+    for i, (a, c) in enumerate(items):
+        x = 20 + i * 180
+        b += box(x, 130, 160, 180, PANEL, COPPER if i == 3 else LINE)
+        b += t(x + 80, 200, a, 25, GOLD, 'middle', weight=700) + t(x + 80, 248, c.split(' ', 1)[0], 24, PAPER, 'middle') + t(x + 80, 278, c.split(' ', 1)[1], 24, PAPER, 'middle')
+        if i < 3:
+            b += arrow(x + 164, 220, x + 176, 220)
+    b += t(375, 400, 'The page gives no exact total raised', 27, MUTED, 'middle')
+    b += t(375, 450, 'Millions of dollars, it says', 27, PAPER, 'middle')
+    return frame('From one night to a fund', 'Four boxes: two shows, an album, a film, and UNICEF receiving the funds.', b)
+
+
+def mus045():
+    b = f'<rect x="45" y="85" width="430" height="340" rx="26" fill="#3a2a40" stroke="{COPPER}" stroke-width="4"/>'
+    b += disc(260, 250, 138, 8, 0, 6, '#1d1620') + f'<circle cx="260" cy="250" r="38" fill="{COPPER}"/><circle cx="260" cy="250" r="6" fill="{INKB}"/>'
+    b += f'<line x1="445" y1="100" x2="330" y2="230" stroke="{GOLD}" stroke-width="8" stroke-linecap="round"/><circle cx="455" cy="92" r="16" fill="{GOLD}"/>'
+    b += f'<rect x="505" y="120" width="40" height="250" rx="8" fill="{PANEL}" stroke="{LINE}" stroke-width="3"/><rect x="498" y="190" width="54" height="30" rx="6" fill="{COPPER}"/>'
+    b += t(525, 410, 'Pitch', 28, GOLD, 'middle', weight=700) + t(525, 442, 'control', 28, GOLD, 'middle', weight=700)
+    b += box(580, 120, 150, 120, PANEL, COPPER) + t(655, 168, 'Direct', 28, PAPER, 'middle', weight=700) + t(655, 202, 'drive', 28, PAPER, 'middle', weight=700) + t(655, 230, '1972', 24, MUTED, 'middle')
+    b += t(40, 478, 'Reaches speed in half a turn', 25, PAPER)
+    return frame('A direct drive turntable', 'A turntable seen from above with its platter, tonearm and a pitch control slider.', b)
+
+
+def mus046():
+    b = t(375, 160, '937', 150, GOLD, 'middle', SERIF, style='italic') + t(375, 210, 'weeks on the Billboard 200', 30, PAPER, 'middle')
+    b += f'<line x1="50" y1="300" x2="700" y2="300" stroke="{COPPER}" stroke-width="6"/>'
+    b += f'<circle cx="50" cy="300" r="11" fill="{GOLD}"/><circle cx="700" cy="300" r="11" fill="{GOLD}"/>'
+    b += t(50, 348, '17 Mar 1973', 25, PAPER) + t(50, 378, 'entered at 95', 24, MUTED)
+    b += t(700, 348, '24 Mar 2018', 25, PAPER, 'end') + t(700, 378, 'total counted', 24, MUTED, 'end')
+    b += f'<circle cx="62" cy="300" r="8" fill="#a8392f"/>' + t(120, 266, 'No. 1 for one week, 28 April 1973', 24, PAPER)
+    b += t(375, 440, 'Catalog chart weeks are not counted', 26, MUTED, 'middle')
+    return frame('A very long stay', 'A line from the entry date in March 1973 to the count date in March 2018 with a note that the album reached number one for one week.', b)
+
+
+def mus047():
+    b = t(375, 60, 'Autobahn, 1974', 34, GOLD, 'middle', SERIF, style='italic')
+    b += box(30, 110, 690, 90, PANEL, COPPER) + f'<rect x="38" y="118" width="674" height="74" rx="6" fill="{COPPER}" fill-opacity=".75"/>' + t(375, 166, 'Album side: about 22 minutes', 31, INK, 'middle', weight=700)
+    b += box(30, 250, 690, 90, PANEL, LINE) + f'<rect x="38" y="258" width="92" height="74" rx="6" fill="{GOLD}"/>' + t(150, 306, 'Radio edit: about 3 minutes', 29, PAPER)
+    b += t(375, 410, 'A whole side of vinyl for one track', 27, PAPER, 'middle')
+    b += t(375, 450, 'A short edit reached the US top 30', 27, MUTED, 'middle')
+    return frame('A long track and its short edit', 'Two horizontal bars: a long one for the 22 minute album track and a short one for the 3 minute radio edit.', b)
+
+
+def mus048():
+    b = f'<line x1="60" y1="240" x2="690" y2="240" stroke="{COPPER}" stroke-width="5"/>'
+    for x, a, c, d, e in ((110, '1976', 'Zombie', 'released', ''), (365, '18 Feb 1977', 'Raid on', 'Kalakuta', ''), (610, '13 Apr 1978', 'Funmilayo', 'Ransome-Kuti', 'dies')):
+        b += f'<circle cx="{x}" cy="240" r="14" fill="{GOLD}"/>' + t(x, 196, a, 29, GOLD, 'middle', weight=700) + t(x, 300, c, 27, PAPER, 'middle') + t(x, 332, d, 27, PAPER, 'middle') + (t(x, 364, e, 27, PAPER, 'middle') if e else '')
+    b += t(375, 76, 'Three dates in the sources', 32, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 440, 'The sources do not agree on every detail', 26, MUTED, 'middle')
+    return frame('Three dates', 'A timeline with three points: Zombie released in 1976, the raid on 18 February 1977, and Funmilayo Ransome-Kuti dying on 13 April 1978.', b)
+
+
+def mus049():
+    b = t(375, 56, 'Reported chart, Jubilee week 1977', 28, PAPER, 'middle', weight=600)
+    b += box(60, 100, 630, 90, PANEL, LINE) + t(90, 158, '1', 40, GOLD, font=SERIF, weight=700) + t(160, 156, 'I Don’t Want to Talk About It', 29, PAPER)
+    b += box(60, 210, 630, 90, PANEL, COPPER, dash='8 6') + t(90, 268, '2', 40, GOLD, font=SERIF, weight=700) + t(160, 266, '(a blank entry, as reported)', 29, GOLD, style='italic')
+    b += t(375, 372, 'BBC ban: 31 May 1977', 30, PAPER, 'middle', weight=600)
+    b += t(375, 424, 'History.com says the chart story is unresolved', 25, MUTED, 'middle')
+    return frame('The blank on the chart', 'A chart with Rod Stewart at number one and a blank dashed entry at number two.', b)
+
+
+def mus050():
+    b = t(375, 50, 'A synthesiser locked to tape', 30, GOLD, 'middle', weight=700)
+    for i in range(8):
+        y = 86 + i * 44
+        sync = i == 7
+        b += f'<rect x="40" y="{y}" width="440" height="32" rx="4" fill="{GOLD if sync else PANEL}" stroke="{LINE}" stroke-width="2"/>'
+        b += t(58, y + 24, 'Track 16' if sync else f'Track {i + 1}', 21, INK if sync else MUTED, weight=700 if sync else 400)
+    b += t(500, 360, 'Pulse on track 16', 25, PAPER) + t(500, 392, 'keeps the Moog', 25, PAPER) + t(500, 424, 'and tape in step', 25, PAPER)
+    b += box(500, 100, 220, 120, PANEL, COPPER) + t(610, 150, 'Moog', 32, GOLD, 'middle', weight=700) + t(610, 188, 'rhythm and bass', 24, PAPER, 'middle')
+    b += box(500, 232, 220, 70, PANEL, LINE) + t(610, 276, 'Vocal: live', 28, PAPER, 'middle', weight=600)
+    return frame('Sync pulse and sequenced bass', 'A tape track list with track 16 highlighted for the sync pulse, beside labels for the Moog rhythm and bass and a live vocal.', b)
+
+
+def mus051():
+    b = ''
+    steps = [('Friday', 'trio recruited', 20), ('Monday', 'studio booked', 235), ('5 Jan 1980', 'No. 37', 450)]
+    for i, (a, c, x) in enumerate(steps):
+        w = 200 if i < 2 else 280
+        b += box(x, 130, w, 160, PANEL, COPPER if i == 2 else LINE)
+        b += t(x + w // 2, 196, a, 32, GOLD, 'middle', weight=700) + t(x + w // 2, 242, c, 25, PAPER, 'middle')
+        if i < 2:
+            b += arrow(x + w + 4, 210, x + w + 26, 210)
+    b += t(375, 70, 'Backing track: Chic, Good Times', 29, PAPER, 'middle')
+    b += t(375, 372, 'First hip hop single in the US top 40', 30, GOLD, 'middle', SERIF, style='italic')
+    b += t(375, 424, 'Billboard chart, as History.com reports', 25, MUTED, 'middle')
+    return frame('A fast recording', 'Three boxes: a Friday when the trio was recruited, a Monday when studio time was booked, and number 37 on 5 January 1980.', b)
+
+
+def mus052():
+    b = f'<path d="M 375 485 L 60 270 A 420 420 0 0 1 690 270 Z" fill="#2f4a2a" fill-opacity=".8" stroke="{COPPER}" stroke-width="3"/>'
+    b += f'<polygon points="375,430 300,350 375,270 450,350" fill="#6b4a2a" stroke="{PAPER}" stroke-width="3"/>'
+    b += f'<circle cx="375" cy="190" r="38" fill="#e0662c" stroke="{GOLD}" stroke-width="4"/><circle cx="375" cy="190" r="20" fill="{INKB}"/>'
+    for i in range(70):
+        a = i * 0.7
+        x = 375 + math.cos(a) * (60 + (i * 17) % 220)
+        y = 300 + math.sin(a) * (30 + (i * 13) % 110)
+        b += f'<circle cx="{x:.0f}" cy="{min(max(y + 20, 225), 450):.0f}" r="5" fill="{PAPER}" fill-opacity=".85"/>'
+    b += t(30, 56, '12 July 1979', 34, GOLD, font=SERIF, style='italic')
+    b += t(30, 96, 'Comiskey Park, Chicago', 25, PAPER)
+    return frame('A baseball field, illustrated', 'A baseball field seen from above with a burning crater in the outfield and white dots for fans crossing the grass.', b)
+
+
+def mus097():
+    b = box(20, 110, 210, 190, PANEL, LINE) + t(125, 160, 'Kingston', 30, GOLD, 'middle', weight=700) + t(125, 200, 'three eight', 24, PAPER, 'middle') + t(125, 230, 'track studios', 24, PAPER, 'middle') + t(125, 270, 'The Wailers', 24, MUTED, 'middle')
+    b += arrow(236, 205, 278, 205)
+    b += box(284, 110, 210, 190, PANEL, COPPER) + t(389, 160, 'London', 30, GOLD, 'middle', weight=700) + t(389, 200, 'Blackwell takes', 24, PAPER, 'middle') + t(389, 230, 'over; guitar', 24, PAPER, 'middle') + t(389, 260, 'overdubs added', 24, PAPER, 'middle')
+    b += arrow(500, 205, 542, 205)
+    b += box(548, 110, 182, 190, PANEL, LINE) + t(639, 160, 'Island', 30, GOLD, 'middle', weight=700) + t(639, 200, 'April 1973', 26, PAPER, 'middle') + t(639, 244, 'Catch a Fire', 24, MUTED, 'middle')
+    b += t(375, 392, 'Made in two places for two audiences', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 440, 'One feature is the only source', 25, MUTED, 'middle')
+    return frame('Two cities', 'Three boxes: recording in Kingston, overdubs and production in London, release on Island Records in April 1973.', b)
+
+
+def edition05_cover():
+    b = disc(220, 250, 190, 9, 60, 5)
+    b += f'<line x1="400" y1="60" x2="280" y2="230" stroke="{GOLD}" stroke-width="9" stroke-linecap="round"/><circle cx="412" cy="50" r="18" fill="{GOLD}"/>'
+    b += f'<rect x="470" y="230" width="150" height="200" rx="16" fill="#2f5a7a" stroke="{PAPER}" stroke-width="3"/><rect x="490" y="255" width="110" height="60" rx="6" fill="#c9d2d8"/><circle cx="520" cy="285" r="14" fill="{INK}"/><circle cx="572" cy="285" r="14" fill="{INK}"/>'
+    b += f'<path d="M 470 400 C 420 400 420 300 480 300" fill="none" stroke="{GOLD}" stroke-width="6"/>'
+    b += f'<rect x="590" y="110" width="110" height="80" rx="8" fill="#a8392f" stroke="{GOLD}" stroke-width="3"/>' + t(645, 164, '45', 44, PAPER, 'middle', SERIF, style='italic')
+    b += t(710, 56, '1979', 52, GOLD, 'end', SERIF, style='italic') + t(40, 478, '1971', 52, GOLD, font=SERIF, style='italic')
+    return frame('Records, rooms and rebels, 1971 to 1979', 'A turntable, a pocket cassette player and a record sleeve.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
                        'mus-027': mus027, 'mus-028': mus028, 'edition-03': edition03_cover},
         'edition_04': {'mus-029': mus029, 'mus-030': mus030, 'mus-031': mus031, 'mus-032': mus032, 'mus-033': mus033, 'mus-034': mus034,
                        'mus-035': mus035, 'mus-036': mus036, 'mus-037': mus037, 'mus-038': mus038, 'mus-039': mus039, 'mus-040': mus040,
-                       'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover}}
+                       'mus-041': mus041, 'mus-042': mus042, 'edition-04': edition04_cover},
+        'edition_05': {'mus-003': mus003, 'mus-008': mus008, 'mus-043': mus043, 'mus-044': mus044, 'mus-045': mus045, 'mus-046': mus046, 'mus-047': mus047, 'mus-048': mus048, 'mus-049': mus049, 'mus-050': mus050, 'mus-051': mus051, 'mus-052': mus052, 'mus-097': mus097, 'edition-05': edition05_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])

@@ -1,0 +1,749 @@
+{
+ "number": "05",
+ "title": "Records, rooms and rebels",
+ "headline": "When the sound left the studio.",
+ "intro": "A singer took the controls at Motown and a benefit concert became a fund. A turntable was built to keep time and a party in the Bronx used two copies of one record. A reggae band was finished in London, a German track left the radio behind, a ban failed, a sequencer replaced a rhythm section, and the player lost its recorder.",
+ "arc": "In nine years the studio, the club and the street each gave the audience a different way to hear: a mixer that repeats, a machine that plays alone, and a record sent out against a ban.",
+ "cover_image": {
+  "image": "edition-05.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 05: a large record on a turntable arm, a blue pocket cassette player with headphones and a red 45 label, with the years 1971 and 1979 at the corners.",
+  "caption": "A record, a pocket player and a single, 1971 to 1979.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-043",
+   "title": "Marvin Gaye’s What’s Going On",
+   "year": "1971",
+   "country": "United States",
+   "image": "mus-043.svg",
+   "kind": "Original diagram",
+   "verb": "Taking the controls",
+   "alt": "Diagram of two wavy lines, one labelled first vocal and one labelled second vocal overdubbed, with an arrow down to a box reading one voice, two parts.",
+   "caption": "Layering a singer’s own voice twice, the technique the Smithsonian describes on Wholy Holy.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Marvin Gaye produced his own album, and at Motown that counted as a revolutionary act.",
+   "people": [
+    "Marvin Gaye",
+    "Berry Gordy"
+   ],
+   "topics": [
+    "Motown",
+    "album",
+    "multitracking",
+    "artist control"
+   ],
+   "sections": [
+    [
+     "The album",
+     "The Smithsonian says What’s Going On was released on 21 May 1971, at the height of the Vietnam War. It became Motown’s best selling album to that point and produced three hit singles. The title track reached number one on Billboard’s rhythm and blues chart and number two on the Hot 100, and the album stayed on the charts for 58 weeks. The article does not name the chart for that last figure."
+    ],
+    [
+     "Control",
+     "Gaye produced the album himself, which the article calls a revolutionary act at Motown, where pressure from artists to have more control over their output had been growing. It says Berry Gordy was at first reluctant to embrace Gaye’s new direction, but that Motown could not ignore the album’s success. The article lists the surrounding events it ties to the record: the Vietnam War, anti-war protests, the draft, Black Power, the first Earth Day in 1970 and an unemployment rate of about six percent."
+    ],
+    [
+     "One recorded detail",
+     "The one production detail the article gives is that Wholy Holy uses multitracking to layer two versions of Gaye’s own vocals. It does not describe overdubbing on other tracks. It gives no recording dates."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a shift in who decides. A company that had built its name on a managed process released an album shaped by the singer’s own choices, and the market backed him. That reading is ours. The article supports the facts of control, release and chart success. It does not show how the Motown contracts or studio routines changed, and we do not claim they did."
+    ]
+   ],
+   "limit": "One magazine feature was opened. It gives the release date, chart positions and the 58 week figure without naming a chart for the weeks. It does not give recording dates, name the musicians, or confirm accounts found elsewhere of what inspired the title song, so those are not used. Descriptions of Gordy’s reluctance are the article’s and are not detailed.",
+   "sources": [
+    [
+     "Smithsonian Magazine · Marvin Gaye’s What’s Going On",
+     "https://www.smithsonianmag.com/history/marvin-gayes-whats-going-relevant-today-it-was-1971-180977750/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-044",
+   "title": "The Concert for Bangladesh",
+   "year": "1971",
+   "country": "United States",
+   "image": "mus-044.svg",
+   "kind": "Original diagram",
+   "verb": "Playing for a cause",
+   "alt": "Diagram of four boxes in a row reading two shows, album, film and UNICEF received the funds, headed Madison Square Garden, 1 August 1971, with a note that no exact total is given.",
+   "caption": "How the one day became an album, a film and a fund, as Ultimate Classic Rock describes it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A request from a musician who had learned about a humanitarian crisis became two sold out shows in New York on 1 August 1971.",
+   "people": [
+    "George Harrison",
+    "Ravi Shankar",
+    "Ringo Starr",
+    "Bob Dylan",
+    "Eric Clapton",
+    "Billy Preston",
+    "Leon Russell"
+   ],
+   "topics": [
+    "benefit concert",
+    "UNICEF",
+    "live album",
+    "film"
+   ],
+   "sections": [
+    [
+     "How it began",
+     "Ultimate Classic Rock says George Harrison hosted and headlined the Concert for Bangladesh, and that Ravi Shankar planted the idea after learning of the humanitarian crisis in Bengal. The two then put the lineup together. There were two shows on 1 August 1971 at Madison Square Garden, at 2.30 pm and 8 pm. Ringo Starr, Bob Dylan, Eric Clapton, Billy Preston, Leon Russell and Badfinger are among the performers named. The page calls the shows sold out and gives no attendance figure."
+    ],
+    [
+     "What it produced",
+     "The page says the concerts were documented by a three record album and a film, and that “millions of dollars” were raised by the concert and the later album and film, with the funds going to UNICEF. It gives no exact total. The album reached number two on Billboard’s chart, number one in the United Kingdom and won the Grammy for Album of the Year. A single, Bangla Desh, was released beforehand and reached the top 30."
+    ],
+    [
+     "A format for fundraising",
+     "NPR describes the concert as an event that changed the celebrity fundraiser. The page we could open is a short summary of a radio story and gives no further detail, so the argument itself is not available to us."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the form: a benefit concert led by working musicians, documented as a record and a film so that the money kept coming after the night. That is our summary. The sources document the date, the venue, the performers and the products. They do not give audited totals or describe how much of the money reached its aim, and we do not make claims about either."
+    ]
+   ],
+   "limit": "No audited financial figures were found. Ultimate Classic Rock says millions of dollars were raised and gives no total. NPR’s page opened is a teaser and supports only the date and its framing of the concert as a model for celebrity fundraising. Accounts of tax or distribution difficulties are common in popular histories, but were not on the pages opened and are not repeated.",
+   "sources": [
+    [
+     "Ultimate Classic Rock · Concert for Bangladesh",
+     "https://ultimateclassicrock.com/concert-for-bangladesh/"
+    ],
+    [
+     "NPR · Five decades ago, the Concert for Bangladesh changed the celebrity fundraiser",
+     "https://www.npr.org/2021/07/30/1022642092/5-decades-ago-the-concert-for-bangladesh-changed-the-celebrity-fundraiser"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-045",
+   "title": "The Technics SL-1200 turntable",
+   "year": "1972",
+   "country": "Japan",
+   "image": "mus-045.svg",
+   "kind": "Original illustration",
+   "verb": "Built to keep time",
+   "alt": "Illustration of a turntable seen from above with a record on the platter, a tonearm, a vertical pitch control slider and a label reading direct drive, 1972.",
+   "caption": "A drawing of the turntable’s main parts. It is not a diagram of the real SL-1200 casing.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A turntable launched in 1972 as a piece of precision equipment became, in its makers’ telling, the one that disc jockeys expected to find.",
+   "people": [
+    "Shuichi Obata"
+   ],
+   "topics": [
+    "turntable",
+    "direct drive",
+    "DJ equipment",
+    "Technics"
+   ],
+   "sections": [
+    [
+     "The machine",
+     "Technics says the SL-1200 was released to the market in 1972, with a direct drive system in a compact die cast aluminium cabinet. The platter reached its rated speed in half a turn. The first model had a pitch adjustment dial, which the company says DJs used to control the tempo of a record, and a cabinet that absorbed vibration. IEEE Spectrum agrees on 1972 and the direct drive, and credits Shuichi Obata with the design of the SL-1200 and of the earlier SP-10."
+    ],
+    [
+     "Why direct drive mattered",
+     "IEEE Spectrum explains that direct drive gives high torque, fast spin up and steady speed, and says it virtually eliminates wow and flutter, the audible pitch variations from uneven rotation. It adds that by the early 1970s radio and club DJs and recording engineers had started adopting direct drive turntables, and calls the SL-1200 the favoured turntable of professional DJs. Technics says its first generation model had many functions DJs wanted and quickly became a standard."
+    ],
+    [
+     "The later model",
+     "Technics dates the SL-1200 MK2 to 1979 and says it was designed with input from DJs, with company staff visiting clubs in Chicago. The MK2 added a quartz lock system, which the page says gave more accurate rotation control. IEEE Spectrum says production ended in 2010, attributing this to declining sales, and resumed in 2016."
+    ],
+    [
+     "The editorial reading",
+     "The case is about a tool becoming a standard because its engineering suited a use its makers had not necessarily set out to serve. That is our reading and it is not demonstrated. Both sources are brand or journalistic summaries and neither dates when DJs first adopted this model, who did, or how many were sold in the first decade. The link to hip hop that is often made is not in either source."
+    ]
+   ],
+   "limit": "Technics is describing its own product, and the page uses promotional language that is not repeated here. IEEE Spectrum is an overview article and gives no sales figures. Neither source names DJ Kool Herc or any early adopter, so the case makes no claim about him. The 1972 launch is confirmed by both sources. When DJs adopted the model is not documented in either.",
+   "sources": [
+    [
+     "Technics · SL-1200 heritage",
+     "https://www.technics.com/global/sl1200/heritage/"
+    ],
+    [
+     "IEEE Spectrum · The Matsushita/Technics SL-1200",
+     "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-the-matsushitatechnics-sl1200"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-008",
+   "title": "DJ Kool Herc at 1520 Sedgwick Avenue",
+   "year": "1973",
+   "country": "United States",
+   "image": "mus-008.svg",
+   "kind": "Original diagram",
+   "verb": "Looping the break",
+   "alt": "Diagram of two turntables side by side, each with a copy of the same record, and arrows passing back and forth between them, titled the same record, twice.",
+   "caption": "The technique described in the sources: two copies of one record, switched to extend a drum break.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "On 11 August 1973 a sister wanted money for new school clothes, and her brother played the records.",
+   "people": [
+    "DJ Kool Herc",
+    "Cindy Campbell",
+    "Coke La Rock",
+    "Jeff Chang"
+   ],
+   "topics": [
+    "hip hop",
+    "breakbeat",
+    "DJing",
+    "the Bronx",
+    "turntables"
+   ],
+   "sections": [
+    [
+     "The party",
+     "Several sources agree on the occasion. On 11 August 1973 a back to school party was held in the recreation room of an apartment building at 1520 Sedgwick Avenue in the west Bronx. Cindy Campbell organised it to raise money for school clothes, one source says, and her brother Clive Campbell, DJ Kool Herc, played the records. Admission was 25 cents for girls and 50 cents for boys. One of the pages spells her name Carol, and the rest give Cindy."
+    ],
+    [
+     "The technique",
+     "The Rock and Roll Hall of Fame says Herc used two turntables, a mixer and two McIntosh amplifiers. He played two copies of the same record to extend the percussion, concentrating on the part he called the “get down part”, which others later called the break. NPR’s account says he played the drum break from one record and then the break from another, alternating. A further page uses the name “Merry Go Round”. Dancers, the sources say, waited for those passages. The Hall of Fame says Coke La Rock rapped over the music at the party and is often left out of the story."
+    ],
+    [
+     "What the sources do not agree on",
+     "The Hall of Fame describes Herc as a 16 year old immigrant from Jamaica. NPR says he was 18. The crowd size is given by Jeff Chang, quoted on one page, as approaching a hundred at most. Chang also calls the birth of hip hop at this party a “creation myth”, and another source says there is a strong case that hip hop came to life at this event. NPR notes that similar developments were happening at other parties and that the term hip hop was not used until several years later."
+    ],
+    [
+     "The editorial reading",
+     "We treat the party as a documented demonstration of a technique rather than a birth certificate. Extending a break by repeating it hands the dancer’s favourite moment back to the dancer, and that is a clear mechanism. Calling this the single origin of hip hop is a symbolic claim that the sources themselves qualify. The building was saved from sale in 2010 with a loan of 5.6 million dollars, according to the Smithsonian, which shows how much weight the site now carries."
+    ]
+   ],
+   "limit": "The “birthplace” framing is symbolic and the sources qualify it. Herc’s age and his sister’s first name differ between pages. Accounts of the sound system, the first record played and the crowd come from recollection, and the opened pages do not give the records played that night. The Rock and Roll Hall of Fame essay is based partly on Herc’s own interviews. No recording of the party is used.",
+   "sources": [
+    [
+     "Rock and Roll Hall of Fame · DJ Kool Herc induction essay",
+     "https://rockhall.com/wp-content/uploads/2024/03/DJ_Kool_Herc_Induction_Essay.pdf"
+    ],
+    [
+     "NPR · 50 years ago teenagers partied in the Bronx",
+     "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop"
+    ],
+    [
+     "History.com · Hip hop is born at a birthday party in the Bronx",
+     "https://www.history.com/this-day-in-history/august-11/hip-hop-is-born-at-a-birthday-party-in-the-bronx"
+    ],
+    [
+     "JSTOR Daily · The rec room party where hip hop was born",
+     "https://daily.jstor.org/the-rec-room-party-where-hip-hop-was-born"
+    ],
+    [
+     "Smithsonian Magazine · A back to school party in an apartment rec room",
+     "https://www.smithsonianmag.com/arts-culture/they-were-just-having-back-school-party-apartment-rec-room-little-did-know-creating-hip-hip-180988814/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-046",
+   "title": "The Dark Side of the Moon",
+   "year": "1973",
+   "country": "United Kingdom",
+   "image": "mus-046.svg",
+   "kind": "Original diagram",
+   "verb": "Staying put",
+   "alt": "Diagram with the figure 937 weeks on the Billboard 200 above a line from 17 March 1973 to 24 March 2018, with a note that the album was number one for one week.",
+   "caption": "The count as Guinness World Records gives it. Catalog chart weeks are not included.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The case for this album rests on how long it stayed on a chart, not on how it was made.",
+   "people": [
+    "Pink Floyd"
+   ],
+   "topics": [
+    "Billboard 200",
+    "album",
+    "chart records",
+    "catalogue albums"
+   ],
+   "sections": [
+    [
+     "The count",
+     "Guinness World Records says The Dark Side of the Moon had spent 937 weeks, or 18 years and a week, on the Billboard 200 as of 24 March 2018. It debuted at number 95 on 17 March 1973 and reached number one for a single week, on 28 April 1973. Its most recent chart week on the page was 13 January 2018."
+    ],
+    [
+     "What is not counted",
+     "The page says the total excludes weeks on Billboard’s Catalog Albums chart, which stood at 1,201 weeks as of 13 January 2018. It also says catalogue albums were barred from the Billboard 200 between May 1991 and December 2009. For comparison it lists Bob Marley and The Wailers’ Legend at 513 weeks and Journey’s Greatest Hits at 503."
+    ],
+    [
+     "The qualification",
+     "The two figures measure different things. The first counts weeks on the main chart under its rules at the time, and the second counts weeks on the separate chart for older albums. The record is a statement about a chart’s method as much as about listening. Nothing opened for this case says why people kept buying the album."
+    ],
+    [
+     "The editorial reading",
+     "We read the case as an example of how an album became a long running commercial presence, measured by a rule set that changed during its life. That is our framing. The page does not discuss the recording, the sleeve, the sales total or the reasons for the album’s longevity, and we make no claim about them."
+    ]
+   ],
+   "limit": "One record page was opened, and it describes the state of the record as of 24 March 2018. Later weeks are not counted here. No source opened covers how the album was recorded, its release date or its sales totals, so none of these are given. The chart rules are as Guinness states them.",
+   "sources": [
+    [
+     "Guinness World Records · Longest stay on the US album chart",
+     "https://www.guinnessworldrecords.com/world-records/70027-longest-stay-on-us-album-chart"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-097",
+   "title": "Bob Marley and The Wailers, Catch a Fire",
+   "year": "1973",
+   "country": "Jamaica; United Kingdom",
+   "image": "mus-097.svg",
+   "kind": "Original diagram",
+   "verb": "Made for two audiences",
+   "alt": "Diagram of three boxes in a row: recording in Kingston, production and overdubs in London, and release on Island in April 1973.",
+   "caption": "The two stages the sources describe, with a London release. Dates other than the release month are not given.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A reggae band recorded in Kingston and then had its tapes finished in London for a rock audience.",
+   "people": [
+    "Bob Marley",
+    "Peter Tosh",
+    "Chris Blackwell",
+    "Wayne Perkins"
+   ],
+   "topics": [
+    "reggae",
+    "Island Records",
+    "overdubbing",
+    "album"
+   ],
+   "sections": [
+    [
+     "Two places",
+     "The uDiscoverMusic feature says The Wailers recorded Catch a Fire at three eight track studios in Kingston, and that the album was released in April 1973. MusicRadar agrees on the Kingston studios and the April date, describes the group as then known simply as The Wailers, fronted by Bob Marley, Peter Tosh and Bunny Wailer, and says the album was produced in London by Chris Blackwell of Island Records."
+    ],
+    [
+     "What Blackwell did",
+     "uDiscoverMusic says that when Marley returned to London with the master tapes, Blackwell said more work was needed and took over production. It says he adjusted arrangements and mixes, rolled back some heavier bass parts and shaped the sound for the mainstream rock market while staying close to the band’s roots. The session guitarist Wayne Perkins added overdubbed parts. MusicRadar calls Perkins a Muscle Shoals session guitarist and credits him with a solo on Concrete Jungle, slide guitar on Baby We’ve Got a Date and a wah wah lead on Stir It Up."
+    ],
+    [
+     "The package",
+     "MusicRadar says the sleeve, designed by Rod Dyer, opened like a Zippo lighter, and that the original pressing was 20,000 copies. It also says the album bridged Jamaica’s roots sound and the commercial rock market in the United States and the United Kingdom."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a decision about audience. The same songs were prepared in two places for two kinds of listener. Whether the London changes made the album more accessible or less true to the Kingston recordings is a judgement the sources do not settle, and we leave it open. The evidence is the sequence of studios, the added guitar and the producer’s stated aim."
+    ]
+   ],
+   "limit": "The key claims about Blackwell’s mix changes and Perkins’s overdubs come from a single uDiscoverMusic feature with no sources cited, and MusicRadar corroborates only the guitarist’s contributions and the production credit. No session records were opened, so the details of what was changed are not verified. The supplied country label, Jamaica and the United Kingdom, is kept.",
+   "sources": [
+    [
+     "uDiscoverMusic · Catch a Fire",
+     "https://www.udiscovermusic.com/bob-marley/bob-marley-catch-a-fire/"
+    ],
+    [
+     "MusicRadar · Catch a Fire, track by track",
+     "https://www.musicradar.com/artists/singles-albums/reggae-is-more-freeform-than-the-blues-but-more-important-reggae-is-for-everyone-bob-marley-and-the-wailers-catch-a-fire-track-by-track"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-047",
+   "title": "Kraftwerk’s Autobahn",
+   "year": "1974",
+   "country": "West Germany",
+   "image": "mus-047.svg",
+   "kind": "Original diagram",
+   "verb": "A whole side, one track",
+   "alt": "Diagram of two horizontal bars, a long one labelled album side about 22 minutes and a short one labelled radio edit about 3 minutes.",
+   "caption": "The album track and its radio edit, using the durations the New Statesman and De Gruyter give.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A 22 minute German language track about driving on a motorway reached the American top 30 in an edit of about three minutes.",
+   "people": [
+    "Ralf Hütter",
+    "Florian Schneider",
+    "Karl Bartos",
+    "Wolfgang Flür"
+   ],
+   "topics": [
+    "electronic music",
+    "vocoder",
+    "radio edit",
+    "Kraftwerk"
+   ],
+   "sections": [
+    [
+     "The record",
+     "The New Statesman says Autobahn was Kraftwerk’s fourth album, released in November 1974, by a group formed by Ralf Hütter and Florian Schneider in 1970. The title track runs 22 minutes and fills a side of vinyl, and is sung entirely in German. De Gruyter gives its length as nearly 23 minutes. A three minute radio edit reached number four in the UK in June 1975 and entered the US top 30. The synthesised voice repeating the title was made with a vocoder, which Karl Bartos says Schneider first used on the previous album."
+    ],
+    [
+     "How it was heard",
+     "The New Statesman says a Chicago station, Triad Radio, played the full length version in 1974, and quotes its director: “The phones went crazy.” The album reached the top 20 in several countries including Germany and Canada. De Gruyter says it met largely with disinterest in Germany at the time. Two British critics dismissed it, one calling the sound “spineless, emotionless”."
+    ],
+    [
+     "How electronic it was",
+     "De Gruyter qualifies a headline claim that Kraftwerk invented electronic music. It says the music on Autobahn was largely but not yet entirely produced with electronic instruments, and that Radio-Aktivität in 1975 was the first album made entirely with them. The New Statesman names Schneider’s flute on the second side."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a length. A track too long for the radio gained an audience through a short edit, and the long version still found fans where a station played it. The New Statesman credits Kraftwerk with laying foundations for hip hop, synth pop, techno and house and with influencing David Bowie’s Low. Those are the author’s claims and we report them as such. The sources document the release, the edit and the instruments but do not trace the influence."
+    ]
+   ],
+   "limit": "The recording studio, producer and equipment list are not given in either source and are not stated. The influence claims are the New Statesman author’s assertions. The UK number four position is the New Statesman’s, while De Gruyter says only that the edit was a UK top 20 hit. The supplied country label, West Germany, is kept.",
+   "sources": [
+    [
+     "New Statesman · How Kraftwerk’s Autobahn remade pop",
+     "https://www.newstatesman.com/culture/music/2024/10/how-kraftwerks-autobahn-remade-pop"
+    ],
+    [
+     "De Gruyter Brill · How Kraftwerk invented electronic music",
+     "https://blog.degruyter.com/how-kraftwerk-invented-electronic-music/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-048",
+   "title": "Fela Kuti’s Zombie",
+   "year": "1976",
+   "country": "Nigeria",
+   "image": "mus-048.svg",
+   "kind": "Original diagram",
+   "verb": "A song as evidence",
+   "alt": "Timeline with three dots: Zombie released in 1976, the raid on 18 February 1977, and Funmilayo Ransome-Kuti dying on 13 April 1978.",
+   "caption": "The three dates the sources support, with the limits of each source noted in the text.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A song that cast soldiers as obedient automatons was released in 1976, and the following year the army went to the compound where its singer lived.",
+   "people": [
+    "Fela Kuti",
+    "Funmilayo Ransome-Kuti"
+   ],
+   "topics": [
+    "Afrobeat",
+    "protest song",
+    "censorship",
+    "Nigeria",
+    "Kalakuta Republic"
+   ],
+   "sections": [
+    [
+     "The song",
+     "OkayAfrica says Zombie came out in 1976, one of six records Fela released that year, and that it was kept off the radio on release. Neither claim is sourced. The article reads the song as mocking military and paramilitary officers as mindless and obedient. The article also quotes Dele Edebiri recalling that his father broke his copy of the record, which is one personal recollection."
+    ],
+    [
+     "The raid",
+     "Al Jazeera says that on 18 February 1977 about 1,000 soldiers stormed Fela’s compound in Lagos. Britannica says a 1977 raid on his Kalakuta commune by Nigerian authorities led to a brief incarceration. OkayAfrica gives a longer account, including a stand off at the gate during which it says Fela performed Zombie from a balcony. It describes violence against residents and the burning of the commune without citing sources, and we do not repeat that detail."
+    ],
+    [
+     "Funmilayo Ransome-Kuti",
+     "Al Jazeera says Funmilayo Ransome-Kuti, then 76, was thrown from a second storey window during the raid and died of the injuries at the General Hospital in Lagos on 13 April 1978. Britannica says only that she died the following year from complications of a fall. OkayAfrica says she died a year after the raid. The sources agree on the sequence and not on every detail."
+    ],
+    [
+     "The editorial reading",
+     "A song became part of a public confrontation between a musician and the state, and its title became shorthand for the military. That reading is ours. The sources document a song, a raid and a death, and one of them links the song to the raid. None of the pages opened establishes a legal or official finding, and we do not state that the song caused the raid."
+    ]
+   ],
+   "limit": "OkayAfrica is the only source for the song’s release, its airplay ban and the account of the raid, and it cites nothing for most of its claims. Britannica and Al Jazeera confirm the raid and the death but do not discuss Zombie in the passages opened. No casualty figures are used. No inquiry or official account was found in the pages opened. The label 1976 is the song’s date; the raid and the death are later.",
+   "sources": [
+    [
+     "OkayAfrica · Zombie is Fela Kuti’s greatest protest song",
+     "https://www.okayafrica.com/zombie-is-fela-kutis-greatest-protest-song/1440729"
+    ],
+    [
+     "Britannica · Fela Kuti",
+     "https://www.britannica.com/biography/Fela-Kuti"
+    ],
+    [
+     "Al Jazeera · The lioness of Lisabi",
+     "https://www.aljazeera.com/amp/features/2020/10/1/the-lioness-of-lisabi-who-ended-unfair-taxes-for-nigerian-women"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-049",
+   "title": "The Sex Pistols’ God Save the Queen",
+   "year": "1977",
+   "country": "United Kingdom",
+   "image": "mus-049.svg",
+   "kind": "Original diagram",
+   "verb": "Banned and bought",
+   "alt": "Diagram of a chart with Rod Stewart at number one and a dashed blank entry at number two, above the note BBC ban, 31 May 1977.",
+   "caption": "The reported chart position, with the blank entry as History.com reports it. Official Charts does not mention it.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "In Jubilee week of 1977 a single that the BBC would not play was still one of the best selling records in the country.",
+   "people": [
+    "Johnny Rotten",
+    "Malcolm McLaren",
+    "Richard Branson"
+   ],
+   "topics": [
+    "punk",
+    "censorship",
+    "singles chart",
+    "BBC",
+    "Silver Jubilee"
+   ],
+   "sections": [
+    [
+     "The ban",
+     "History.com says the single was released to coincide with Queen Elizabeth II’s Silver Jubilee, and that on 31 May 1977 the BBC banned it from radio airplay, calling it an example of “gross bad taste”. Official Charts says the BBC blacklisted the track and several major retailers blocked its release, and that workers at Virgin’s pressing plant walked out in protest at its content. History.com adds that Woolworth refused to stock it."
+    ],
+    [
+     "The chart",
+     "Official Charts says the single peaked at number two on the Official Singles Chart, four weeks after release, during the week the Jubilee was observed, and lost the top spot to Rod Stewart’s I Don’t Want to Talk About It. History.com repeats the number two position and also says it appeared on the chart as a blank entry. Official Charts does not mention a blank entry. History.com reports sales of up to 150,000 copies a day in late May and early June, without a source."
+    ],
+    [
+     "The boat",
+     "History.com says the band tried to play the song from speakers on a boat chartered by Virgin’s Richard Branson, that police chased the boat, and that its passengers were arrested at the dock. It reports that some tabloids accused the band of treason, as press reaction and not as established fact."
+    ],
+    [
+     "The editorial reading",
+     "The documented turning point is a ban that failed to stop a record from being heard and bought. What it shows is a gap between what broadcasters and shops would handle and what the public wanted, and that is our reading. The sources do not settle whether the chart under counted the single’s sales, a claim that appears often in popular histories, and we do not make it."
+    ]
+   ],
+   "limit": "No exact release date appears on either page. The 150,000 a day figure is unsourced. The blank entry story is History.com’s and is not in the Official Charts account, so it is treated as reported and unconfirmed. We make no claim that the single was number one, because the Official Charts Company’s page says it peaked at number two.",
+   "sources": [
+    [
+     "History.com · The BBC bans the Sex Pistols’ God Save the Queen",
+     "https://www.history.com/this-day-in-history/may-31/the-bbc-bans-the-sex-pistols-god-save-the-queen"
+    ],
+    [
+     "Official Charts · Official chart flashback 1977",
+     "https://officialcharts.com/chart-news/official-chart-flashback-1977-the-sex-pistols-anti-monarchist-anthem-god-save-the-queen-misses-out-on-number-1-during-silver-jubilee-celebrations__36499"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-050",
+   "title": "Donna Summer’s I Feel Love",
+   "year": "1977",
+   "country": "United States",
+   "image": "mus-050.svg",
+   "kind": "Original diagram",
+   "verb": "Locked to the pulse",
+   "alt": "Diagram of a tape track list with track 16 highlighted for a sync pulse, beside labels for the Moog providing rhythm and bass and a live vocal.",
+   "caption": "The sync method Sound on Sound describes: a pulse on track 16 keeps the synthesiser and the tape machine in step.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A rhythm section that no one played was made on a synthesiser that had to be tied to a tape machine.",
+   "people": [
+    "Donna Summer",
+    "Giorgio Moroder",
+    "Pete Bellotte",
+    "Robbie Wedel"
+   ],
+   "topics": [
+    "disco",
+    "synthesiser",
+    "sequencer",
+    "Moog",
+    "Musicland"
+   ],
+   "sections": [
+    [
+     "How it was built",
+     "Sound on Sound says the track was produced by Giorgio Moroder and Pete Bellotte, with Bellotte writing the lyrics and Moroder largely the music, at Musicland, on a 16 track Studer A80 through a Harrison desk. Robbie Wedel, the synthesiser programmer and engineer, brought four cases containing a Moog system and synchronised it to the tape machine by recording a reference pulse on track 16. Moroder’s sequenced bass line was the foundation, and Wedel then simulated hi-hat, snare, bass drum and a swell pad on the Moog, which was fed directly into the desk."
+    ],
+    [
+     "What was live",
+     "The article says the rhythm and bass were synthesised and the recording was sequencer driven. Summer’s vocal was performed live, and the article describes her as a one take singer. The track was recorded in “two to three hours”, in the article’s words, and Bogart requested three edits, which it says improved the flow. The original edit tapes were discarded. It was released in 1977 from the album I Remember Yesterday."
+    ],
+    [
+     "Chart claims",
+     "The article says the single topped the UK chart and reached number six on the Billboard Hot 100, without citing a chart database. It also attributes a prediction about club music to Brian Eno without giving a source, and we do not use it."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the replacement of a rhythm section with a sequencer and a synthesiser held in step by a pulse on tape. That reading is ours. The documented method matters because a human voice sits on top of a machine part, which is the pattern later dance music made familiar. The article does not claim that history, and we do not trace it."
+    ]
+   ],
+   "limit": "One trade feature, based on interviews with Bellotte and Moroder given decades after the session. The recording location in Munich is not stated for this session. The chart positions and the UK number one claim are the article’s and are not independently confirmed. The Eno prediction is left out because no original source is given.",
+   "sources": [
+    [
+     "Sound on Sound · Classic Tracks: Donna Summer, I Feel Love",
+     "https://www.soundonsound.com/techniques/classic-tracks-donna-summer-feel-love"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-003",
+   "title": "Sony Walkman makes music personal",
+   "year": "1979",
+   "country": "Japan",
+   "image": "mus-003.svg",
+   "kind": "Original diagram",
+   "verb": "Taking out the recorder",
+   "alt": "Diagram of a mono recorder called Pressman, a dashed step reading remove recording and add stereo, and the TPS-L2 stereo player with headphones, with a small cassette player below dated 1 July 1979.",
+   "caption": "How the sources describe the first Walkman: a recorder with recording removed and stereo playback added.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The first Walkman did not record. Sony took the recording out of a portable recorder and sold the player that was left.",
+   "people": [
+    "Masaru Ibuka",
+    "Akio Morita",
+    "Norio Ohga",
+    "Kozo Ohsone"
+   ],
+   "topics": [
+    "Walkman",
+    "cassette",
+    "portable audio",
+    "Sony",
+    "headphones"
+   ],
+   "sections": [
+    [
+     "The idea",
+     "IEEE Spectrum says Sony co-founder Masaru Ibuka wanted to listen to opera while travelling and asked for an easier to carry player. Norio Ohga passed the task to Kozo Ohsone, the lead engineer on the Pressman recorder, who made a stripped down, play only version. IEEE Spectrum says Akio Morita, seeing sales of portable recorders falling, had Ohga and Ohsone make a cheaper one for release. Time says Ibuka asked Ohga for a playback only stereo version and then brought it to Morita."
+    ],
+    [
+     "The launch",
+     "Time says Sony introduced the TPS-L2 on 1 July 1979, first in Japan, and that it reached the United States in June 1980 as the Soundabout and Britain as the Stowaway. IET gives the same launch date. The weight is given as 14 ounces by Time, about 400 grams by IEEE Spectrum and 390 grams by IET. It ran on two AA batteries and had two headphone jacks. Time says the name played on Pressman. Mental Floss adds a link to Superman, tied to the 1978 film."
+    ],
+    [
+     "The numbers do not match",
+     "The price and early sales figures differ between sources. IEEE Spectrum says about 150 dollars in some markets, and Mental Floss gives about 200 dollars citing CBS News. Time says Sony expected to sell about 5,000 a month. For sales in the first two months, the table sets out what each source says, and the three do not agree."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a subtraction. Removing the recording function turned an office tool into a personal listening device, which Time connects to portability, privacy and the aerobics craze of the time. That is the sources’ explanation, not a measured one. Mental Floss reports that Andreas Pavel filed a patent in Milan in 1977 for a stereo belt, later sued Sony, and settled in 2003, reportedly for eight figures. It is a reminder that the idea had a prior claimant."
+    ]
+   ],
+   "limit": "Neither the price nor the first two months of sales can be settled from these pages. Time and the IET report more than 50,000 sold in the first two months and Mental Floss reports 30,000, and none of them gives its basis. The IET’s technical figures are uncited. The Pavel settlement amount is Mental Floss’s phrase. No later sales totals are used, because Time and IEEE Spectrum give different ones.",
+   "sources": [
+    [
+     "Time · The Walkman",
+     "https://time.com/archive/6914756/the-walkman/"
+    ],
+    [
+     "IEEE Spectrum · Consumer Electronics Hall of Fame: Sony Walkman",
+     "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman"
+    ],
+    [
+     "Mental Floss · July 1, 1979: Sony’s Walkman changes recorded history",
+     "https://www.mentalfloss.com/entertainment/music/july-1-1979-sonys-walkman-changes-recorded-history"
+    ],
+    [
+     "IET · The day music went mobile",
+     "https://engx.theiet.org/b/blogs/posts/the-day-music-went-mobile-the-engineering-behind-the-sony-walkman"
+    ]
+   ],
+   "table": {
+    "after": 2,
+    "caption": "Reported early Walkman sales. None of these figures is audited and none states its basis.",
+    "head": [
+     "Source",
+     "Reported figure",
+     "Period",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "Time",
+      "Upwards of 50,000",
+      "First two months",
+      "Market not specified"
+     ],
+     [
+      "IET",
+      "Over 50,000",
+      "First two months, Japan",
+      "The page cites no source for its figures"
+     ],
+     [
+      "Mental Floss",
+      "3,000 in July and 27,000 in August (30,000)",
+      "First two months",
+      "Says this used up the first run of 30,000; no basis given"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-051",
+   "title": "Sugarhill Gang’s Rapper’s Delight",
+   "year": "1979",
+   "country": "United States",
+   "image": "mus-051.svg",
+   "kind": "Original diagram",
+   "verb": "Fast and borrowed",
+   "alt": "Diagram of three boxes: Friday when the trio was recruited, Monday when studio time was booked, and 5 January 1980 at number 37, with a note that the backing track was Chic’s Good Times.",
+   "caption": "The sequence History.com describes, from recruitment to the chart.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A record executive heard someone rap in a Harlem club and sent her son to find someone who could do the same on tape.",
+   "people": [
+    "Sylvia Robinson",
+    "Big Bank Hank",
+    "Master Gee",
+    "Wonder Mike",
+    "Grandmaster Caz"
+   ],
+   "topics": [
+    "hip hop",
+    "All Platinum",
+    "Sugar Hill",
+    "credits",
+    "Chic"
+   ],
+   "sections": [
+    [
+     "A group assembled in days",
+     "History.com says Sylvia Robinson, a former singer who owned the small label All Platinum, heard a DJ rap over records in a Harlem club and asked her son Joey to find someone who could do it on tape. Joey recruited Big Bank Hank from a pizzeria in Englewood, New Jersey, and Master Gee and Wonder Mike from the neighbourhood, all on a Friday. Robinson named the trio after Harlem’s Sugar Hill section. The backing was Chic’s Good Times, and studio time was booked for the following Monday."
+    ],
+    [
+     "The chart",
+     "The page says Rapper’s Delight reached number 37 on the Billboard chart on 5 January 1980, making it the first hip hop single to reach the top 40. It does not name the chart, and it gives no sales figures or recording location."
+    ],
+    [
+     "A dispute over the words",
+     "History.com says Big Bank Hank borrowed his lyrics almost wholesale from the Harlem MC Grandmaster Caz’s notebook. It notes that this is controversial and that Caz is not credited on the record or on royalty cheques. The page does not say how it knows this, so we present it as the page’s account of a continuing dispute."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a transfer: a form that had lived at live events was turned into a record by a label that had not been part of that scene. The credit dispute shows how the move to recording could separate the words from the people who had written them. That reading is ours. The page does not follow what happened afterwards to the label, the group or the credits."
+    ]
+   ],
+   "limit": "The supplied label, 1979, is the year of the recording and the first release. The only date on the page is the chart date, 5 January 1980. One history page was opened, and it does not source the Grandmaster Caz claim or give sales. The licensing of Good Times is not covered. Group members’ own accounts were not opened.",
+   "sources": [
+    [
+     "History.com · The Sugarhill Gang’s Rapper’s Delight becomes hip hop’s first top 40 hit",
+     "https://www.history.com/this-day-in-history/january-5/the-sugarhill-gangs-rappers-delight-becomes-hip-hops-first-top-40-hit"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-052",
+   "title": "Disco Demolition Night",
+   "year": "1979",
+   "country": "United States",
+   "image": "mus-052.svg",
+   "kind": "Original illustration",
+   "verb": "A promotion goes wrong",
+   "alt": "Illustration of a baseball field seen from above with a burning crater in the outfield and many white dots for fans spreading across the grass, with the date 12 July 1979.",
+   "caption": "An artist’s impression of the field. The dots are not a count of fans.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A radio host and a baseball promotion turned a dislike of a musical style into a night that ended with a forfeit.",
+   "people": [
+    "Steve Dahl",
+    "Mike Veeck"
+   ],
+   "topics": [
+    "disco",
+    "radio",
+    "baseball",
+    "backlash"
+   ],
+   "sections": [
+    [
+     "The promotion",
+     "MLB.com says admission was 98 cents for anyone who brought a disco record, a nod to the radio station’s frequency. Steve Dahl, a Chicago disc jockey, and Mike Veeck, the White Sox promotions director, came up with the idea. The evening, 12 July 1979 at Comiskey Park, was also scheduled as half price Teen Night. The page says the stadium filled to capacity with about 20,000 people left outside, a figure it does not source. Dahl said in 2019 that the White Sox drew perhaps 9,000 on a good night, which is his recollection and not a count."
+    ],
+    [
+     "What happened",
+     "Dahl set off an explosion of the collected records in centre field, which left a crater and sent flames and vinyl shards into the air. Thousands of fans then poured onto the field, climbing foul poles, lighting bonfires, toppling batting cages and removing bases. Bill Veeck, Dahl and the announcer Harry Caray pleaded with the crowd to disperse, and it stayed until riot police arrived. Play was stopped several times during the first game, which the White Sox lost."
+    ],
+    [
+     "The forfeit",
+     "The second game was first postponed. The Tigers manager Sparky Anderson then demanded a forfeit, arguing that the White Sox had not provided suitable conditions. MLB.com says the forfeit was the fourth of the expansion era and the most recent in the American League, citing the Dodgers’ forfeit in 1995."
+    ],
+    [
+     "The editorial reading",
+     "The page presents Dahl as one of the most vehement opponents of disco and describes disco as moving from the underground in the 1960s to the mainstream by the middle of the 1970s. What the evening documents is a public expression of that hostility, organised by a radio personality and a sports promoter. Whether it damaged disco is a broader claim than the page makes, and the sources opened do not measure it."
+    ]
+   ],
+   "limit": "The only source is an MLB.com account, so the numbers for attendance and fans outside are not independently confirmed. The page does not report injuries or arrests, and none are stated here. The date, 12 July 1979, follows from the Teen Night note on the page. Claims that the event ended disco or that it had racial or other motives are not in the source and are not made.",
+   "sources": [
+    [
+     "MLB.com · Disco Demolition Night at Comiskey Park",
+     "https://www.mlb.com/news/disco-demolition-night-chicago-comiskey-park"
+    ]
+   ]
+  }
+ ]
+}
