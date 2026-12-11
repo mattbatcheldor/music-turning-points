@@ -1303,6 +1303,79 @@ def edition09_cover():
     return frame('Platforms, fans and viral music, 2012 to 2019', 'A phone with a play button at left and rising bars with a heart outline at right.', b)
 
 
+# ---------------------------------------------------------------- Edition 10
+def mus089():
+    b = _tiles([('Original video', '35m+', 'views, per NPR'), ('Tributes', '134,000', 'per TikTok'), ('Tribute views', '~0.5bn', 'combined'), ('Dreams', 'x3', 'sales, per NPR')], size=36, label=21, sub=19)
+    b += t(375, 372, 'A 1977 single returns to the charts', 31, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'NPR gives no chart positions or sales totals', 25, GOLD, 'middle')
+    b += t(375, 462, 'Figures are TikTok’s and NPR’s, October 2020', 22, MUTED, 'middle')
+    return frame('Dreams on TikTok', 'Four tiles: over 35 million views, 134,000 tribute videos, about half a billion combined tribute views and sales tripled.', b)
+
+
+def mus090():
+    b = _tiles([('Epic’s record', '12.3m', 'players'), ('Set length', '~10 min', 'plus encores'), ('Year before', '10m+', 'Marshmello set'), ('Five events', '27.7m', 'unique players')], size=34, label=21, sub=19)
+    b += t(375, 372, 'Every figure comes from Epic Games', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'How concurrency was measured is not stated', 25, GOLD, 'middle')
+    b += t(375, 462, 'NPR and Game Developer, April 2020', 22, MUTED, 'middle')
+    return frame('A concert inside a game', 'Four tiles: 12.3 million players, a set of about ten minutes, over 10 million for the previous year and 27.7 million unique players across five events.', b)
+
+
+def mus091():
+    b = _steps('', [('2018', 'contract ends', 'Universal deal'), ('2019', 'label sold', 'to Braun'), ('2021', 'first redo', 'Fearless'), ('2025', 'masters back', 'a Friday')], y=110, h=190, size=24, sub=19)
+    b += t(375, 372, 'Swift called the 2019 sale her worst case scenario', 27, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'No prices are given for any of the sales', 24, GOLD, 'middle')
+    b += t(375, 462, 'NPR, 30 May 2025', 22, MUTED, 'middle')
+    return frame('Owning the master', 'Four steps: contract ends in 2018, label sold in 2019, first re-recording in 2021 and masters regained in 2025.', b)
+
+
+def mus092():
+    b = _tiles([('First week', '356.66m', 'streams'), ('Billboard 200', '13 weeks', 'at number one'), ('Hot 100', '22 songs', 'from the album'), ('Spotify', '#1', 'most streamed')], size=32, label=21, sub=18)
+    b += t(375, 372, 'Sung in Spanish by a Puerto Rican artist', 30, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 420, 'It replaced Divide as the most streamed on Spotify', 25, PAPER, 'middle')
+    b += t(375, 462, 'Digital Music News, July 2023; counter not named', 22, MUTED, 'middle')
+    return frame('Un Verano Sin Ti in numbers', 'Four tiles: 356.66 million first week streams, 13 weeks at number one, 22 Hot 100 songs and top of Spotify.', b)
+
+
+def mus093():
+    b = _steps('', [('April 2023', 'shared', 'first on TikTok'), ('Days later', 'removal sought', 'by Universal Music'), ('Statement', '“deep fakes, fraud”', 'urged stakeholders')], y=110, h=180, size=24, sub=20)
+    b += t(375, 362, 'The maker is known only as Ghostwriter', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'How the voices were made is not explained', 24, GOLD, 'middle')
+    b += t(375, 452, 'No play counts in The Ringer’s piece', 22, MUTED, 'middle')
+    return frame('A song with borrowed voices', 'Three steps: shared in April 2023 on TikTok, removal sought by Universal Music, and a statement about deep fakes and fraud.', b)
+
+
+def mus094():
+    b = _steps('', [('Late 1970s', 'home demo', 'recorded on a boombox'), ('Mid 1990s', 'tried and shelved', 'hiss and background TV'), ('2023', 'released', 'voice split out')], y=110, h=180, size=26, sub=20)
+    b += t(375, 362, 'Billed as the last Beatles single', 29, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 410, 'The tool and the team are not named', 24, GOLD, 'middle')
+    b += t(375, 452, 'NPR review; no release date on the page', 22, MUTED, 'middle')
+    return frame('Rescuing a demo', 'Three steps: a home demo in the late 1970s, a shelved attempt in the mid 1990s and a 2023 release with the voice separated by software.', b)
+
+
+def mus095():
+    b = box(20, 80, 330, 170, PANEL, LINE) + t(185, 130, 'Plaintiffs', 28, GOLD, 'middle', weight=700) + t(185, 172, 'Universal, Sony, Warner', 24, PAPER, 'middle') + t(185, 208, 'with the RIAA', 22, MUTED, 'middle')
+    b += box(400, 80, 330, 170, PANEL, COPPER) + t(565, 130, 'Defendants', 28, GOLD, 'middle', weight=700) + t(565, 172, 'Suno and Udio', 26, PAPER, 'middle') + t(565, 208, 'AI music generators', 22, MUTED, 'middle')
+    b += arrow(356, 165, 394, 165)
+    b += t(375, 316, 'Alleged: copying recordings at scale to train models', 26, PAPER, 'middle', SERIF, style='italic')
+    b += t(375, 366, 'Damages sought: up to $150,000 per work', 25, PAPER, 'middle')
+    b += t(375, 414, 'Everything shown is an allegation', 28, GOLD, 'middle')
+    b += t(375, 458, 'Engadget reports no ruling', 22, MUTED, 'middle')
+    return frame('Labels sue AI generators', 'Two boxes: three major labels with the RIAA on one side and Suno and Udio on the other, with a note that everything is alleged.', b)
+
+
+def edition10_cover():
+    import math
+    b = ''
+    for i in range(40):
+        h = 18 + 90 * abs(math.sin(i / 4.0) * math.cos(i / 9.0))
+        b += f'<rect x="{40 + i * 17}" y="{170 - h / 2:.0f}" width="9" height="{h:.0f}" fill="{COPPER}"/>'
+    b += f'<circle cx="150" cy="340" r="90" fill="{PANEL}" stroke="{COPPER}" stroke-width="4"/><circle cx="150" cy="340" r="26" fill="{INKB}" stroke="{COPPER}" stroke-width="3"/><circle cx="150" cy="340" r="60" fill="none" stroke="{LINE}" stroke-width="2"/>'
+    b += f'<rect x="330" y="270" width="150" height="150" rx="18" fill="{PANEL}" stroke="{GOLD}" stroke-width="4"/><polygon points="380,300 380,390 450,345" fill="{GOLD}"/>'
+    b += f'<path d="M 560 300 q 30 -60 60 0 q 30 60 60 0" fill="none" stroke="{PAPER}" stroke-width="5"/><path d="M 560 380 q 30 -60 60 0 q 30 60 60 0" fill="none" stroke="{MUTED}" stroke-width="5" stroke-dasharray="10 8"/>'
+    b += t(40, 478, '2020', 52, GOLD, font=SERIF, style='italic') + t(710, 56, '2024', 52, GOLD, 'end', SERIF, style='italic')
+    return frame('Pandemic, short form video and AI, 2020 to 2024', 'A row of sound bars above a vinyl master disc, a video play button and two wave lines, one dashed.', b)
+
+
 SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 'mus-017': mus017, 'mus-018': mus018,
                        'mus-019': mus019, 'mus-020': mus020, 'mus-021': mus021, 'mus-022': mus022, 'mus-096': mus096, 'edition-02': edition02_cover},
         'edition_03': {'mus-002': mus002, 'mus-023': mus023, 'mus-024': mus024, 'mus-025': mus025, 'mus-026': mus026,
@@ -1314,7 +1387,8 @@ SETS = {'edition_02': {'mus-014': mus014, 'mus-015': mus015, 'mus-016': mus016, 
         'edition_06': {'mus-004': mus004, 'mus-009': mus009, 'mus-053': mus053, 'mus-054': mus054, 'mus-055': mus055, 'mus-056': mus056, 'mus-057': mus057, 'mus-058': mus058, 'mus-059': mus059, 'mus-060': mus060, 'mus-061': mus061, 'mus-062': mus062, 'mus-063': mus063, 'edition-06': edition06_cover},
         'edition_07': {'mus-064': mus064, 'mus-065': mus065, 'mus-066': mus066, 'mus-010': mus010, 'mus-067': mus067, 'mus-068': mus068, 'mus-098': mus098, 'mus-069': mus069, 'mus-070': mus070, 'mus-071': mus071, 'mus-072': mus072, 'mus-005': mus005, 'edition-07': edition07_cover},
         'edition_08': {'mus-073': mus073, 'mus-006': mus006, 'mus-074': mus074, 'mus-075': mus075, 'mus-076': mus076, 'mus-077': mus077, 'mus-078': mus078, 'mus-079': mus079, 'mus-099': mus099, 'mus-007': mus007, 'mus-080': mus080, 'mus-100': mus100, 'edition-08': edition08_cover},
-        'edition_09': {'mus-081': mus081, 'mus-082': mus082, 'mus-083': mus083, 'mus-084': mus084, 'mus-085': mus085, 'mus-086': mus086, 'mus-087': mus087, 'mus-088': mus088, 'edition-09': edition09_cover}}
+        'edition_09': {'mus-081': mus081, 'mus-082': mus082, 'mus-083': mus083, 'mus-084': mus084, 'mus-085': mus085, 'mus-086': mus086, 'mus-087': mus087, 'mus-088': mus088, 'edition-09': edition09_cover},
+        'edition_10': {'mus-089': mus089, 'mus-090': mus090, 'mus-091': mus091, 'mus-092': mus092, 'mus-093': mus093, 'mus-094': mus094, 'mus-095': mus095, 'edition-10': edition10_cover}}
 
 if __name__ == '__main__':
     out = Path(sys.argv[2])

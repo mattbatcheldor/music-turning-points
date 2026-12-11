@@ -1,0 +1,402 @@
+{
+ "number": "10",
+ "title": "Pandemic, short form video and AI",
+ "headline": "When a clip, a game or a model could make a hit.",
+ "intro": "A skateboarder revived a 1977 single, and a rapper played a concert inside a game. An artist recorded her old albums again to own them, and a Spanish language album topped the streaming charts. Then a song borrowed two voices, software finished a Beatles demo, and the labels went to court.",
+ "arc": "From 2020 to 2024 short video, game worlds and generative software changed how songs spread, who owned them and whose voice could be used.",
+ "cover_image": {
+  "image": "edition-10.svg",
+  "kind": "Original illustration",
+  "alt": "Illustration for Edition 10: a row of sound bars above a vinyl disc, a video play button and two wave lines, one solid and one dashed, with the years 2020 and 2024 at the corners.",
+  "caption": "Sound bars, a disc, a play button and two waves, 2020 to 2024.",
+  "credit": "Drawn for this archive with AI assistance. No third party imagery."
+ },
+ "cases": [
+  {
+   "id": "MUS-089",
+   "title": "Fleetwood Mac’s Dreams revival",
+   "year": "2020",
+   "country": "United Kingdom; United States",
+   "image": "mus-089.svg",
+   "kind": "Original diagram",
+   "verb": "Riding a skateboard back to the charts",
+   "alt": "Four tiles: over 35 million views, 134,000 tribute videos, about half a billion combined tribute views and sales of the 1977 single tripled.",
+   "caption": "The figures NPR gives, which it attributes to TikTok where it says so.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A warehouse worker whose truck broke down lip synced to a 1977 single, and the single returned to the charts.",
+   "people": [
+    "Nathan Apodaca",
+    "Mick Fleetwood",
+    "Stevie Nicks"
+   ],
+   "topics": [
+    "TikTok",
+    "Fleetwood Mac",
+    "viral video",
+    "catalogue revival"
+   ],
+   "sections": [
+    [
+     "The video",
+     "NPR reports that Nathan Apodaca, a 37 year old Idaho potato warehouse worker known on TikTok as 420doggface208, was stranded when his truck broke down about two miles from work. He longboarded the rest of the way, drinking cranberry raspberry juice and lip syncing Fleetwood Mac’s Dreams. The video reached over 35 million views."
+    ],
+    [
+     "The effects",
+     "NPR says that according to TikTok about 134,000 tribute videos were made, with almost half a billion views combined. It says the 1977 single Dreams returned to the charts, tripled in sales and gave the band its best week ever on streaming. It gives no chart positions or sales totals. Mick Fleetwood recorded his own skateboard tribute and said it could have been any song, but it was theirs."
+    ],
+    [
+     "Who gained",
+     "The juice maker gave Apodaca a new truck, according to NPR, which is the only reward for him that the page reports. The page includes no reaction from Stevie Nicks, and it does not say what the band or its label earned from the renewed sales."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a catalogue song being revived by a stranger’s clip with no promotion by its owners. That is our reading. The page documents the clip, the scale of the tributes and a rise in sales, and it does not say how much of the rise came from the clip rather than from the surrounding months, so we say no more than that the timing matches."
+    ]
+   ],
+   "limit": "One NPR news report was opened. The tripling of sales and the best streaming week are stated without figures or period. The viewing numbers are TikTok’s as NPR reports them. The page gives the date of the original clip only as the previous month.",
+   "sources": [
+    [
+     "NPR · A skateboarder, cranberry juice and Fleetwood Mac",
+     "https://www.npr.org/2020/10/11/922554253"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-090",
+   "title": "Travis Scott’s Astronomical concert in Fortnite",
+   "year": "2020",
+   "country": "United States",
+   "image": "mus-090.svg",
+   "kind": "Original diagram",
+   "verb": "Playing the concert inside a game",
+   "alt": "Four tiles: 12.3 million players, a set of about ten minutes, over 10 million for the previous year’s Marshmello set and 27.7 million unique players across five events.",
+   "caption": "Every figure comes from Epic Games, reported by NPR and Game Developer.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Epic Games said 12.3 million players saw a rapper perform as a giant avatar inside its game.",
+   "people": [
+    "Travis Scott",
+    "Kid Cudi"
+   ],
+   "topics": [
+    "Fortnite",
+    "virtual concert",
+    "Epic Games",
+    "live music"
+   ],
+   "sections": [
+    [
+     "The event",
+     "NPR, dated 24 April 2020, says Travis Scott’s Astronomical performance lasted about ten minutes, with encores that weekend, and debuted a collaboration with Kid Cudi called The Scotts."
+    ],
+    [
+     "The numbers",
+     "Epic Games said 12.3 million players attended, which it called an all time record for an in game event. Game Developer says the figure comes from a post by the official Fortnite account and calls the players concurrent, a word NPR does not use. It reports that a later post gave 27.7 million unique players and 45.8 million participations across five events, and that Marshmello’s set the year before drew over ten million players. The table sets the figures out with their caveats."
+    ],
+    [
+     "What is claimed",
+     "NPR says Epic claims more than 250 million players for the game. The pages give no independent check of the counts. The over 10 million figure for the Marshmello set comes from Game Developer, not NPR."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the venue: a game with a global audience hosting a live set that could not be held in an arena during the pandemic. The pandemic is our context, not a claim in these two sources. They document the event, the avatars and Epic’s figures. They do not show how Scott or his label were paid, or how the audience compared with a conventional concert’s."
+    ]
+   ],
+   "limit": "Every number is Epic Games’ own and has not been independently verified. The sources differ on whether 12.3 million was concurrent or a total. The pandemic context is the archive’s framing and is not stated in either source.",
+   "sources": [
+    [
+     "NPR · Travis Scott’s Fortnite event draws record audience",
+     "https://www.npr.org/sections/coronavirus-live-updates/2020/04/24/843631981/travis-scotts-fortnite-event-draws-record-audience"
+    ],
+    [
+     "Game Developer · Fortnite’s virtual Travis Scott gig attracted a record 12.3 million concurrent players",
+     "https://gamedeveloper.com/business/-i-fortnite-s-i-virtual-travis-scott-gig-attracted-a-record-12-3-million-concurrent-players"
+    ]
+   ],
+   "table": {
+    "after": 1,
+    "caption": "Fortnite audience figures for the Astronomical event. All are Epic Games’ own.",
+    "head": [
+     "Source",
+     "Figure",
+     "Described as",
+     "Caveat"
+    ],
+    "rows": [
+     [
+      "NPR, 24 April 2020",
+      "12.3 million",
+      "Players, per Epic Games",
+      "NPR does not say concurrent"
+     ],
+     [
+      "Game Developer, 24 April 2020",
+      "12.3 million",
+      "Concurrent players, a record",
+      "Measurement method not stated"
+     ],
+     [
+      "Game Developer, citing a later post",
+      "27.7 million",
+      "Unique players across five events",
+      "Post dated 27 April 2020"
+     ],
+     [
+      "Game Developer, citing a later post",
+      "45.8 million",
+      "Participations across five events",
+      "Not the same as people"
+     ],
+     [
+      "Game Developer",
+      "Over 10 million",
+      "Players for a Marshmello set the year before",
+      "Prior record as Epic describes it"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MUS-091",
+   "title": "Taylor Swift’s re-recordings",
+   "year": "2021",
+   "country": "United States",
+   "image": "mus-091.svg",
+   "kind": "Original diagram",
+   "verb": "Recording the albums again",
+   "alt": "Four steps: contract ends in 2018, label sold in 2019 to Braun, first re-recording Fearless in 2021, and masters regained in 2025.",
+   "caption": "The sequence as NPR gives it. No prices are stated for any of the sales.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Taylor Swift recorded her early albums again after her original recordings were sold to others.",
+   "people": [
+    "Taylor Swift",
+    "Scooter Braun"
+   ],
+   "topics": [
+    "masters",
+    "re-recording",
+    "Big Machine",
+    "copyright"
+   ],
+   "sections": [
+    [
+     "The dispute",
+     "NPR says Swift’s contract with Big Machine expired in 2018, that she alleged the label offered to let her buy back her masters if she re signed and earned the early albums back one at a time with each new one, and that the label said it was working on a new type of deal for a streaming world. She signed a multi album deal with Universal Music Group in late 2018. Swift has said she was about fifteen when she signed the Big Machine deal."
+    ],
+    [
+     "The sales",
+     "The page says Scooter Braun bought the masters in 2019 when he acquired Big Machine Label Group, which Swift called her worst case scenario in a Tumblr post. In 2020 a private equity firm the page calls Shamrock Capitol bought the masters of her first six albums from Braun. No prices are given for either sale."
+    ],
+    [
+     "The re-recordings",
+     "NPR says the re-recordings began in 2021 with Fearless (Taylor’s Version), followed by Red, Speak Now and 1989, and that Reputation and her debut were planned. On a Friday in late May 2025, according to the page’s date, Swift announced that she had acquired her masters. It does not name who sold them back or on what terms."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is an artist using a second recording as a way to compete with her own earlier ones. That is our reading. The page documents the dispute, the sales and the re-recordings. It does not show what the re-recordings earned or whether listeners chose them, and it does not give the other side of the 2019 sale beyond the label’s reported statement."
+    ]
+   ],
+   "limit": "One NPR page was opened. It gives no prices and no exact announcement date other than the day of the week and the page’s own date. The April 2021 release date of the first re-recording is not stated. The firm is named as Shamrock Capitol by the page and we use that name. Braun’s response is not covered.",
+   "sources": [
+    [
+     "NPR · Taylor Swift buys back her masters",
+     "https://www.npr.org/2025/05/30/nx-s1-5418039/taylor-swift-masters-rights-big-machine"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-092",
+   "title": "Bad Bunny’s Un Verano Sin Ti",
+   "year": "2022",
+   "country": "Puerto Rico",
+   "image": "mus-092.svg",
+   "kind": "Original diagram",
+   "verb": "Topping the list in Spanish",
+   "alt": "Four tiles: 356.66 million first week streams, 13 weeks at number one, 22 songs on the Hot 100 and the most streamed album on Spotify.",
+   "caption": "Figures as Digital Music News reports them. It does not name who counted the streams.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "A Spanish language album by a Puerto Rican artist replaced Ed Sheeran’s Divide as the most streamed album on Spotify.",
+   "people": [
+    "Bad Bunny",
+    "Ed Sheeran"
+   ],
+   "topics": [
+    "Spanish language pop",
+    "streaming records",
+    "Spotify",
+    "Billboard 200"
+   ],
+   "sections": [
+    [
+     "The claim",
+     "Digital Music News, dated 10 July 2023, says Un Verano Sin Ti, released in May 2022, became the most streamed album in the history of Spotify, replacing Ed Sheeran’s Divide. It reports 356.66 million on demand streams for the album’s songs in its first week, which it calls the largest streaming week ever for a Latin music album, and 274,000 equivalent album units in the United States, attributed to Luminate."
+    ],
+    [
+     "The chart record",
+     "The article says the album debuted at number one on the Billboard 200 and spent 13 non consecutive weeks there, that 22 of its songs charted on the Hot 100, and that it was the first non English album to top the year end Billboard 200. It adds that it was the first Spanish language album nominated for Album of the Year at the Grammys."
+    ],
+    [
+     "What is not stated",
+     "The page does not name who counted the Spotify total, give the lifetime streams for either album, quote Spotify or give the date the record was reached. It does not give the window used to compare the two albums."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is a Spanish language release topping the main English language streaming and sales measures. That reading is ours. The article’s facts are chart and streaming records, and it offers no evidence on why the album appealed, so we do not explain its success."
+    ]
+   ],
+   "limit": "One trade article was opened. The Spotify record is reported without a stated source or method, and no statement from Spotify was found. The first week streaming figure is not attributed.",
+   "sources": [
+    [
+     "Digital Music News · Bad Bunny’s Un Verano Sin Ti becomes the most streamed album in Spotify history",
+     "https://www.digitalmusicnews.com/2023/07/10/bad-bunny-un-verano-sin-ti-becomes-most-streamed-album-in-spotify-history/"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-093",
+   "title": "Heart on My Sleeve AI track",
+   "year": "2023",
+   "country": "United States",
+   "image": "mus-093.svg",
+   "kind": "Original diagram",
+   "verb": "Borrowing the voices",
+   "alt": "Three steps: shared in April 2023 on TikTok, removal sought by Universal Music, and a statement about deep fakes and fraud.",
+   "caption": "The sequence as The Ringer describes it. It gives no play counts.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Listeners met a track that sounded like Drake and the Weeknd, made by someone neither artist had named.",
+   "people": [
+    "Drake",
+    "The Weeknd"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "voice cloning",
+    "Universal Music Group",
+    "deep fakes"
+   ],
+   "sections": [
+    [
+     "The song",
+     "The Ringer, on 21 April 2023, says the song Heart on My Sleeve was shared that month, first on TikTok, by a figure known only as Ghostwriter. It says it is unclear whether the voices were generated entirely by AI or were altered versions of the real artists’ voices. The critic calls it a passable imitation."
+    ],
+    [
+     "The response",
+     "The article says Universal Music Group, spent several days trying to remove the song from every last corner of the internet. A statement from the company urged all stakeholders to choose the side of artists, not the side of deep fakes, fraud and denying artists their due compensation. The article notes the label’s own work on music related AI."
+    ],
+    [
+     "What is not known",
+     "The page gives no play counts, no exact release date and no platforms beyond TikTok. It does not say whether Drake or the Weeknd consented, and it does not give the maker’s identity or method."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the sound of a named artist being reproduced without that artist. That is our reading. The article documents the release, the maker’s anonymity and the label’s response. It does not give the legal basis for the takedown, so we make no claim about the law."
+    ]
+   ],
+   "limit": "One article was opened. It states the voices may have been generated or modified, and does not settle which. The label’s statement is quoted in part.",
+   "sources": [
+    [
+     "The Ringer · The Drake and Weeknd AI song",
+     "https://www.theringer.com/music/2023/4/21/23691860/drake-the-weeknd-ai-song-heart-of-my-sleeve-artificial-intelligence"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-094",
+   "title": "The Beatles’ Now and Then",
+   "year": "2023",
+   "country": "United Kingdom",
+   "image": "mus-094.svg",
+   "kind": "Original diagram",
+   "verb": "Finishing a demo with software",
+   "alt": "Three steps: a home demo in the late 1970s, a shelved attempt in the mid 1990s and a 2023 release with the voice split out by software.",
+   "caption": "The story as NPR’s review tells it. The page gives no release date.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "The last Beatles single began as a demo John Lennon recorded on a boombox at home.",
+   "people": [
+    "John Lennon",
+    "George Harrison",
+    "Paul McCartney",
+    "Ringo Starr",
+    "Peter Jackson"
+   ],
+   "topics": [
+    "The Beatles",
+    "AI",
+    "audio restoration",
+    "demo"
+   ],
+   "sections": [
+    [
+     "The demo",
+     "NPR’s review says John Lennon recorded the song at home in the late 1970s on a boombox with a television on in the background. Work began in the mid 1990s during the sessions that produced Free as a Bird and Real Love, and George Harrison recorded a guitar part before he died in 2001. The song was shelved because tape hiss, the background television and the difficulty of separating the vocal from the piano made it unusable."
+    ],
+    [
+     "The method",
+     "The reviewer says artificial intelligence was used, with the same technology Peter Jackson used for the 2021 series The Beatles: Get Back, to separate Lennon’s voice and piano from the background. The page does not name the tool or the team, and notes there had been hand wringing about the technology."
+    ],
+    [
+     "What the page does not say",
+     "It gives no release date, no chart positions, no writing credits and no quotations from Paul McCartney or Ringo Starr. It also does not name the engineers who did the separating, or describe how the technology works beyond saying that it isolates the voice and piano from the rest of the recording."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is that software, not a new performance, rescued a recording that technology had earlier failed to repair. That is our reading. The review supports the account of the demo, the shelved attempt and the method in general terms. We make no claim about how the separation works."
+    ]
+   ],
+   "limit": "One review was opened. The 2023 date is the supplied label and is not given on the page. The word artificial intelligence is the reviewer’s and the page does not discuss whether the tool uses machine learning.",
+   "sources": [
+    [
+     "NPR · The Beatles’ Now and Then",
+     "https://www.npr.org/2023/11/02/1210202273/the-beatles-now-and-then"
+    ]
+   ]
+  },
+  {
+   "id": "MUS-095",
+   "title": "Record labels sue AI music generators",
+   "year": "2024",
+   "country": "United States",
+   "image": "mus-095.svg",
+   "kind": "Original diagram",
+   "verb": "Taking AI companies to court",
+   "alt": "Two boxes: Universal, Sony and Warner with the RIAA on one side, Suno and Udio on the other, with a note that everything shown is an allegation.",
+   "caption": "The claims as Engadget reports them. No court has ruled in anything it describes.",
+   "credit": "Drawn for this archive with AI assistance. No third party imagery.",
+   "lead": "Three major labels sued two AI music companies in June 2024 over how their models were trained.",
+   "people": [
+    "Mikey Shulman"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "copyright",
+    "Suno",
+    "Udio",
+    "RIAA"
+   ],
+   "sections": [
+    [
+     "The suits",
+     "Engadget, in a report dated around 24 June 2024, says Universal Music Group, Warner Music Group and Sony Music Group, with the Recording Industry Association of America, sued Suno and Udio in United States federal court. The page names no specific court or judge. Udio is run by Uncharted Labs. The suits allege infringement on a massive scale, with the companies scraping copyrighted recordings from the internet to train their systems."
+    ],
+    [
+     "The allegations",
+     "The article says the plaintiffs seek injunctions and, as it reports it, damages of up to 150,000 dollars per infringed work. It does not say how that was calculated or give a total."
+    ],
+    [
+     "The other side",
+     "Engadget quotes Suno co founder Mikey Shulman telling Bloomberg in April 2024 that the company’s practices are legal. It does not report a formal court response from either company."
+    ],
+    [
+     "The editorial reading",
+     "The turning point is the industry choosing litigation, not licensing, as its first answer to music made by trained models. That reading is ours. Every claim of infringement here is an allegation, and the page reports no finding, ruling or admission. We make no claim about whether the suits will succeed."
+    ]
+   ],
+   "limit": "One news report was opened. The filing date, court names and case numbers are not given. The damages figure is the article’s report of what is sought. No court has made a finding in anything reported, and the later course of the cases is not covered.",
+   "sources": [
+    [
+     "Engadget · Record labels sue AI music generators for massive infringement",
+     "https://www.engadget.com/record-labels-sue-ai-music-generators-for-massive-infringement-of-recorded-music-172915925.html"
+    ]
+   ]
+  }
+ ]
+}
